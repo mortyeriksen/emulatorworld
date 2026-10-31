@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "DOSBox Staging",
+  "systems": ["dos"],
+  "description": "A modernised DOSBox fork focused on gaming, with adaptive CRT shaders, MT-32 and FluidSynth MIDI, sensible defaults and regular releases.",
+  "website": "https://www.dosbox-staging.org/",
+  "repository": "https://github.com/dosbox-staging/dosbox-staging",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2020,
+  "features": ["fast-forward", "crt-shaders", "recording"],
+  "requiresSystemRoms": false,
+  "basedOn": "dosbox",
+  "authors": ["The DOSBox Staging team"],
+  "mobile": {
+    "support": "none"
+  },
+  "links": {
+    "discord": "https://discord.gg/WwAg3Xf"
+  },
+  "peripherals": ["midi", "networking", "modem"],
+  "input": ["gamepad", "mouse"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/io.github.dosbox-staging"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/dosbox-staging"}
+  ],
+  "lastVerified": "2026-10-30"
+}

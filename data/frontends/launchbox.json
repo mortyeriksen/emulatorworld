@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/frontend.schema.json",
+  "name": "LaunchBox",
+  "kind": "launcher",
+  "description": "A Windows game library and launcher for emulated and PC games, with a free edition and a paid Big Box mode for TV and cabinet setups.",
+  "website": "https://www.launchbox-app.com/",
+  "licenseType": "commercial",
+  "license": "Proprietary",
+  "platforms": ["windows", "android"],
+  "status": "active",
+  "authors": ["Unbroken Software"],
+  "lastVerified": "2026-10-30"
+}

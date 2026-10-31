@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA SNES",
+  "systems": ["snes"],
+  "description": "A port of the MiSTer SNES core to the Analogue Pocket, including the expansion chips the MiSTer core supports, such as the SA-1, Super FX and Satellaview.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/agg23/openfpga-SNES",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["Adam Gastineau (agg23)"],
+  "lastVerified": "2026-10-31"
+}

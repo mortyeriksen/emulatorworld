@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA Genesis",
+  "systems": ["mega-drive"],
+  "description": "A Mega Drive/Genesis core for the Analogue Pocket, ported from the MiSTer version of the fpgagen core. Its author describes it as incomplete, without PAL support.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/opengateware/openFPGA-Genesis",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["Eric Lewis"],
+  "lastVerified": "2026-10-31"
+}

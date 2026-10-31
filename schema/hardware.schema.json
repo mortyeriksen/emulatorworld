@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emulatorworld.org/schema/hardware.schema.json",
+  "title": "Hardware",
+  "description": "A physical product that plays a classic system's software: mini consoles that emulate in software, and FPGA hardware. The file name is the slug.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "systems",
+    "description",
+    "manufacturer",
+    "released",
+    "technology",
+    "formFactor",
+    "status"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "systems": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "description": "Systems whose software it plays."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 300,
+      "description": "One or two neutral sentences on what makes this emulator distinct. No marketing copy."
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 2
+    },
+    "released": {
+      "type": "integer",
+      "minimum": 1990,
+      "maximum": 2100,
+      "description": "Year it went on sale, or is due to go on sale."
+    },
+    "technology": {
+      "enum": [
+        "software-emulation",
+        "fpga"
+      ],
+      "description": "software-emulation: an emulator running on a small computer inside. fpga: the original chips re-created in hardware logic."
+    },
+    "formFactor": {
+      "enum": [
+        "mini",
+        "full-size",
+        "handheld"
+      ],
+      "description": "mini: smaller than the original. full-size: original size, often with a working keyboard. handheld: portable with a built-in screen."
+    },
+    "includedGames": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of built-in games."
+    },
+    "originalMedia": {
+      "type": "boolean",
+      "description": "true if it plays original cartridges, disks or tapes."
+    },
+    "ownFiles": {
+      "type": "boolean",
+      "description": "true if it officially loads your own ROM or disk image files, e.g. from USB or SD card."
+    },
+    "outputs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "hdmi",
+          "analog-video",
+          "built-in-screen"
+        ]
+      }
+    },
+    "status": {
+      "enum": [
+        "upcoming",
+        "available",
+        "discontinued"
+      ],
+      "description": "upcoming: announced or on pre-order, not shipping yet. available: made and sold new. discontinued: no longer made."
+    },
+    "price": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Launch price.",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "download": {
+          "type": "string",
+          "format": "uri"
+        },
+        "documentation": {
+          "type": "string",
+          "format": "uri"
+        },
+        "forum": {
+          "type": "string",
+          "format": "uri"
+        },
+        "discord": {
+          "type": "string",
+          "format": "uri"
+        },
+        "mastodon": {
+          "type": "string",
+          "format": "uri"
+        },
+        "funding": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "lastVerified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "When a person last checked this entry (YYYY-MM-DD)."
+    },
+    "image": {
+      "$ref": "#/$defs/image",
+      "description": "A photo of the product. Put the file in data/images/hardware/."
+    }
+  },
+  "$defs": {
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "credit",
+        "license",
+        "source"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\.(png|jpg|webp)$",
+          "description": "File name in data/images/<kind>/, named after the entry, e.g. vice.png."
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Who made the image."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Must start with a free license, e.g. \"CC BY-SA 4.0\", \"Public domain\" or \"GPL-2.0 (project repository)\". Only freely licensed images are accepted."
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where the image came from, so the license can be checked."
+        }
+      }
+    }
+  }
+}

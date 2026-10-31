@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "C64 core",
+  "systems": ["c64"],
+  "description": "The MiSTer core for the Commodore 64, with 1541 drive support, cartridges and tape loading.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/C64_MiSTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

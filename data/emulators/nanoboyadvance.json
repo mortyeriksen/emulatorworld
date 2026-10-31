@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "NanoBoyAdvance",
+  "systems": ["game-boy-advance"],
+  "description": "A cycle-accurate Game Boy Advance emulator, the first to pass all AGS aging cartridge tests. It adds an enhanced audio mixer, colour correction and graphics viewers. Development has moved from GitHub to Codeberg.",
+  "website": "https://codeberg.org/nba-emu/NanoBoyAdvance",
+  "repository": "https://codeberg.org/nba-emu/NanoBoyAdvance",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states"],
+  "requiresSystemRoms": true,
+  "authors": ["fleroviux"],
+  "input": ["gamepad"],
+  "firmware": "original-required",
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["gba"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

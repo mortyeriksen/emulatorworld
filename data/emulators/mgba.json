@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "mGBA",
+  "systems": ["game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "A fast and accurate Game Boy Advance emulator that also runs Game Boy and Game Boy Color games, with Lua scripting, GDB debugging, link cable support and ports to the 3DS, Switch, Wii and Vita.",
+  "website": "https://mgba.io/",
+  "repository": "https://github.com/mgba-emu/mgba",
+  "licenseType": "open-source",
+  "license": "MPL-2.0",
+  "platforms": ["windows", "macos", "linux", "bsd", "other"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2014,
+  "accuracy": "high",
+  "features": ["save-states", "rewind", "fast-forward", "recording", "cheats"],
+  "requiresSystemRoms": false,
+  "libretroCore": "mgba",
+  "authors": ["endrift"],
+  "devTools": ["debugger", "memory-viewer", "scripting"],
+  "peripherals": ["printer"],
+  "input": ["gamepad"],
+  "firmware": "not-needed",
+  "hleBios": true,
+  "frontends": ["openemu"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/io.mgba.mGBA"}
+  ],
+  "mediaFormats": ["gb", "gbc", "gba"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

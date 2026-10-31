@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Caprice32",
+  "systems": ["amstrad-cpc"],
+  "description": "A cross-platform Amstrad CPC emulator, originally from 1997 and now maintained on GitHub, with mostly complete CPC Plus support, a debugger and a built-in memory tool.",
+  "website": "https://github.com/ColinPitrat/caprice32",
+  "repository": "https://github.com/ColinPitrat/caprice32",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "high",
+  "features": ["save-states"],
+  "requiresSystemRoms": false,
+  "libretroCore": "cap32",
+  "authors": ["Ulrich Doewich", "Colin Pitrat"],
+  "devTools": ["debugger", "memory-viewer", "disassembler"],
+  "peripherals": ["printer", "networking"],
+  "input": ["gamepad", "keyboard-overlay"],
+  "firmware": "original-bundled",
+  "mediaFormats": ["dsk", "cdt", "sna", "cpr"],
+  "models": ["CPC464", "CPC664", "CPC6128", "464 Plus", "6128 Plus"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "caprice32.png",
+    "credit": "Caprice32 project",
+    "license": "GPL-2.0 (project repository)",
+    "source": "https://github.com/ColinPitrat/caprice32/blob/master/test/integrated/scripted_operations_timing/model/screenshot.png"
+  }
+}

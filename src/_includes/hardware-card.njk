@@ -1,0 +1,38 @@
+{%- set firstSystem = systems | findBy("id", hw.systems[0]) -%}
+<article class="emu-card hardware-card" id="{{ hw.slug }}" style="--accent: {{ firstSystem.accentColor or 'var(--brand)' }}">
+  <figure class="shot emu-card__shot hardware-card__photo">
+    {%- if hw.image %}
+    <img src="{{ hw.image.src }}" srcset="{{ hw.image.srcset }}" sizes="(min-width: 760px) 360px, 100vw" width="{{ hw.image.width }}" height="{{ hw.image.height }}" alt="{{ hw.name }}" loading="lazy" decoding="async">
+    {%- else %}
+    <span class="shot__empty"><svg class="shot__icon" aria-hidden="true" viewBox="0 0 24 24"><use href="/assets/icons.svg#missing-photo"/></svg><span class="sr-only">No photo yet</span></span>
+    {%- endif %}
+  </figure>
+  {%- if hw.image %}
+  <p class="credit hardware-card__credit">Photo: {{ hw.image.credit }} · {{ hw.image.license | licenseLink | safe }} · <a href="{{ hw.image.source }}">source</a></p>
+  {%- endif %}
+  <header class="emu-card__head">
+    <h3 class="emu-card__title">{% if hw.website %}<a href="{{ hw.website }}">{{ hw.name }}</a>{% else %}{{ hw.name }}{% endif %}</h3>
+    {% set statusClass = {"available": "active", "upcoming": "inactive", "discontinued": "discontinued"} %}<span class="status status--{{ statusClass[hw.status] }}">{{ hw.status | label(labels.hardwareStatus) }}</span>
+  </header>
+  <ul class="chips" aria-label="Details">
+    {%- set shown = hw.systems if hw.systems.length <= 4 else hw.systems.slice(0, 3) %}
+    {%- for id in shown %}{% set s = systems | findBy("id", id) %}
+    <li class="chip chip--system" style="--chip: {{ s.accentColor or 'var(--brand)' }}">{{ s.shortName or id }}</li>
+    {%- endfor %}
+    {%- if hw.systems.length > 4 %}
+    <li class="chip" title="{% for id in hw.systems %}{% set s = systems | findBy('id', id) %}{{ s.shortName or id }}{% if not loop.last %}, {% endif %}{% endfor %}">+{{ hw.systems.length - 3 }} more</li>
+    {%- endif %}
+    <li class="chip">{{ hw.technology | label(labels.hardwareTech) }}</li>
+    <li class="chip">{{ hw.formFactor | label(labels.formFactor) }}</li>
+  </ul>
+  <p class="emu-card__desc">{{ hw.description }}</p>
+  <dl class="emu-card__specs">
+    <div class="spec"><dt>{{ "Due" if hw.status == "upcoming" else "Released" }}</dt><dd>{{ hw.released }}</dd></div>
+    {%- if hw.includedGames is defined %}<div class="spec"><dt>Built-in games</dt><dd>{{ hw.includedGames }}</dd></div>{% endif %}
+    {%- if hw.price and hw.price.amount is defined %}<div class="spec"><dt>Launch price</dt><dd>{{ hw.price.amount }} {{ hw.price.currency }}</dd></div>{% endif %}
+  </dl>
+  <footer class="emu-card__foot">
+    <span>{{ hw.manufacturer }}</span>
+    <span>{% if hw.originalMedia %}Plays original media{% elif hw.ownFiles === false %}Built-in games only{% endif %}</span>
+  </footer>
+</article>

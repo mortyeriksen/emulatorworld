@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Frontends
+description: "Frontends, launchers, installers and distributions that run emulators for you."
+permalink: /frontends/
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Frontends</h1>
+    <p class="lede">You don't have to set up each emulator yourself. These tools run emulators for you, from a single app to a whole operating system. Emulator pages list which ones they work with.</p>
+  </div>
+</section>
+{% for kind, kindName in labels.frontendKind %}{% set group = frontends | where("kind", kind) %}{% if group | length %}
+<section class="section">
+  <div class="wrap">
+    <h2 class="section__title">{{ kindName }}s</h2>
+    <div class="emu-grid">
+    {% for f in group %}{% set users = emulators | whereIncludes("frontends", f.slug) %}
+      <article class="emu-card" id="{{ f.slug }}" style="--accent: var(--brand)">
+        <header class="emu-card__head">
+          <h3 class="emu-card__title"><a href="{{ f.website }}">{{ f.name }}</a></h3>
+          <span class="status status--{{ f.status }}">{{ f.status | label(labels.status) }}</span>
+        </header>
+        <ul class="chips"><li class="chip">{{ f.licenseType | label(labels.licenseType) }}</li>{% if f.github %}<li class="chip">★ {{ f.github.stars | compactNumber }}</li>{% endif %}</ul>
+        <p class="emu-card__desc">{{ f.description }}</p>
+        {% if users | length %}<p class="small">Works with {{ users | length }} emulator{{ "s" if users | length != 1 }} listed here{% if users | length <= 6 %}: {% for u in users %}<a href="/emulators/{{ u.slug }}/">{{ u.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}.</p>{% endif %}
+        <footer class="emu-card__foot">
+          <span class="platforms">{% for p in f.platforms %}{{ p | label(labels.platforms) }}{% if not loop.last %} · {% endif %}{% endfor %}</span>
+          {% if f.stores %}<span>{% for st in f.stores %}<a href="{{ st.url }}">{{ st.store | label(labels.stores) }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}
+        </footer>
+      </article>
+    {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}{% endfor %}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA Jaguar",
+  "systems": ["atari-jaguar"],
+  "description": "An Analogue Pocket port of the MiSTer Jaguar core that plays cartridge games.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/mmnbass/openfpga-Jaguar",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "active",
+  "models": ["Jaguar"],
+  "mediaFormats": ["j64"],
+  "authors": ["mmnbass"],
+  "lastVerified": "2026-10-31"
+}

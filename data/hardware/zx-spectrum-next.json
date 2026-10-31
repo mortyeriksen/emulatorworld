@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "ZX Spectrum Next",
+  "systems": ["zx-spectrum"],
+  "description": "An FPGA-based ZX Spectrum in a keyboard case designed by Rick Dickinson, with faster CPU modes, more memory and new graphics modes. Sold through Kickstarter campaigns.",
+  "manufacturer": "SpecNext",
+  "released": 2020,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "discontinued",
+  "website": "https://www.specnext.com/",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "zx-spectrum-next.jpg",
+    "credit": "Gareth Halfacree (uncased Issue 2A board)",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ZX_Spectrum_Next_(39999881671).png"
+  }
+}

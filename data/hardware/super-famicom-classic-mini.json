@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Nintendo Classic Mini Super Famicom",
+  "systems": ["snes"],
+  "description": "Nintendo's miniature Super Famicom for Japan with 21 built-in games, including the previously unreleased Star Fox 2, and two full-size controllers.",
+  "manufacturer": "Nintendo",
+  "released": 2017,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 21,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 7980,
+    "currency": "JPY",
+    "notes": "Japanese launch price, before consumption tax."
+  },
+  "website": "https://www.nintendo.co.jp/clvs/index.html",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "super-famicom-classic-mini.jpg",
+    "credit": "Solomon203",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Classic_Mini_Super_Famicom_20210313.jpg"
+  }
+}

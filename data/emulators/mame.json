@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "MAME",
+  "systems": [
+    "arcade",
+    "amstrad-cpc",
+    "bbc-micro",
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "tape-recordings"], "lacks": ["hardware-sid", "sid-player", "assembly64"]},
+    "dos",
+    "game-boy",
+    "game-boy-color",
+    "game-boy-advance",
+    {"id": "mega-drive", "notes": "Mega-CD and 32X drivers are marked not working."},
+    "nes",
+    "sharp-mz-700",
+    "snes",
+    "tiki-100",
+    "vic-20",
+    "zx-spectrum",
+    "msx",
+    {"id": "playstation", "support": "experimental", "notes": "The PlayStation drivers are marked not working."}
+  ],
+  "description": "The Multiple Arcade Machine Emulator, a long-running project to document and preserve arcade hardware that covers thousands of boards and, since absorbing MESS, many computers and consoles as well.",
+  "website": "https://www.mamedev.org/",
+  "repository": "https://github.com/mamedev/mame",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 1997,
+  "features": ["save-states", "crt-shaders", "recording", "cheats"],
+  "libretroCore": "mame",
+  "authors": ["MAMEdev team"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "trace-logger", "scripting"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/org.mamedev.MAME"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/mame"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "mame.png",
+    "credit": "FrakogeneX",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MAME_0.262_2024-11-02.png"
+  }
+}

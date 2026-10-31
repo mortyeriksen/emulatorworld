@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Steem SSE",
+  "systems": ["atari-st"],
+  "description": "A continuation of Steem Engine with much improved hardware accuracy, aimed at demanding demos and copy-protected games.",
+  "website": "https://sourceforge.net/projects/steemsse/",
+  "repository": "https://sourceforge.net/projects/steemsse/",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "crt-shaders"],
+  "requiresSystemRoms": false,
+  "basedOn": "steem",
+  "authors": ["Steven Seagal"],
+  "devTools": ["debugger"],
+  "peripherals": ["hard-disk", "midi"],
+  "video": ["black-frame-insertion"],
+  "input": ["gamepad", "mouse"],
+  "firmware": "open-replacement-bundled",
+  "architectures": ["x86-64", "x86"],
+  "mediaFormats": ["st", "msa", "stx", "ipf", "dim"],
+  "models": ["520ST", "1040ST", "Mega ST", "STE", "Mega STE"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

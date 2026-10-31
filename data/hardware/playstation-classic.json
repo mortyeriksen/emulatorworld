@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "PlayStation Classic",
+  "systems": ["playstation"],
+  "description": "Sony's miniature PlayStation with 20 built-in games and two wired controllers. It runs the games in a fork of the open-source PCSX ReARMed emulator.",
+  "manufacturer": "Sony Interactive Entertainment",
+  "released": 2018,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 20,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 99.99,
+    "currency": "USD",
+    "notes": "US launch price; €99.99 in Europe and ¥9,980 in Japan."
+  },
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "playstation-classic.jpg",
+    "credit": "MarcelBuehner",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PlayStation_Classic_Konsole_%2B_Controller_(wei%C3%9Fer_Hintergrund).jpg"
+  }
+}

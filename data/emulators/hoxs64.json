@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Hoxs64",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "multi-sid", "reu", "freezer", "easyflash", "sid-player"], "lacks": ["ntsc", "sid-models", "hardware-sid", "drives-1571-1581", "tape-recordings", "tape-restoration", "assembly64"]}
+  ],
+  "description": "A cycle-exact Commodore 64 emulator for Windows with a strong focus on demo compatibility and a graphical debugger.",
+  "website": "https://www.hoxs64.net/",
+  "repository": "https://github.com/davidhorrocks/hoxs64",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2001,
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward"],
+  "requiresSystemRoms": false,
+  "input": ["gamepad"],
+  "devTools": ["debugger"],
+  "authors": ["David Horrocks"],
+  "peripherals": ["ram-expansion"],
+  "video": ["vrr", "high-refresh"],
+  "firmware": "original-bundled",
+  "architectures": ["x86-64", "x86"],
+  "mediaFormats": ["d64", "g64", "p64", "tap", "prg", "p00", "t64", "crt"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

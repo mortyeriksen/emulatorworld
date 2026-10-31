@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "WebMSX",
+  "systems": [
+    {"id": "msx", "features": ["scc", "msx-music", "v9990"]}
+  ],
+  "description": "An MSX emulator for the browser covering MSX1, MSX2, MSX2+ and turbo R machines. Software can be started from a single link, and it has touch controls for phones and a shared-machine netplay mode.",
+  "website": "https://webmsx.org/",
+  "repository": "https://github.com/ppeccin/WebMSX",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "platforms": ["browser"],
+  "languages": ["JavaScript"],
+  "status": "active",
+  "features": ["save-states", "netplay", "fast-forward"],
+  "authors": ["Paulo Augusto Peccin"],
+  "input": ["gamepad", "mouse", "touch-controls", "keyboard-overlay"],
+  "mediaFormats": ["rom", "dsk", "cas"],
+  "models": ["MSX", "MSX2", "MSX2+", "MSX turbo R"],
+  "mobile": {
+    "support": "full",
+    "features": ["mobile-browser", "touch-controls", "on-screen-keyboard", "installable", "offline"],
+    "notes": "Installs as a web app on iPhone and iPad. NetPlay may not work on iOS."
+  },
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "VICE",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "sid-player"], "lacks": ["tape-recordings", "tape-restoration", "assembly64"]},
+    "vic-20"
+  ],
+  "description": "The Versatile Commodore Emulator. It covers the C64, C128, VIC-20, PET, Plus/4 and CBM-II, with true drive emulation, a built-in monitor and a large set of peripherals.",
+  "website": "https://vice-emu.sourceforge.io/",
+  "repository": "https://github.com/VICE-Team/svn-mirror",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 1993,
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "netplay", "crt-shaders", "recording"],
+  "requiresSystemRoms": false,
+  "libretroCore": "vice_x64sc",
+  "authors": ["The VICE Team"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "command-line"],
+  "peripherals": ["hard-disk", "midi", "printer", "networking", "ram-expansion", "accelerator-cards"],
+  "input": ["gamepad", "light-gun", "mouse", "positional-keyboard", "symbolic-keyboard"],
+  "onlinePlay": ["delay"],
+  "firmware": "original-bundled",
+  "stores": [
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/vice"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["d64", "g64", "p64", "d71", "d81", "t64", "tap", "prg", "p00", "crt", "sid"],
+  "models": ["C64", "C64C", "SX-64", "C64 GS", "MAX Machine", "VIC-20"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "documentation": "https://vice-emu.sourceforge.io/vice_toc.html",
+    "download": "https://vice-emu.sourceforge.io/index.html#download"
+  },
+  "screenshot": {
+    "file": "vice.png",
+    "credit": "DASHBot (English Wikipedia)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vice-c64.png"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "VisualBoyAdvance-M",
+  "systems": ["game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "The maintained continuation of VisualBoyAdvance, emulating the Game Boy, Game Boy Color and Game Boy Advance with link cable support, video filters and a wxWidgets interface.",
+  "website": "https://visualboyadvance-m.org/",
+  "repository": "https://github.com/visualboyadvance-m/visualboyadvance-m",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "libretroCore": "vbam",
+  "authors": ["The VBA-M team"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "features": ["save-states", "fast-forward", "rewind", "cheats", "recording"],
+  "input": ["gamepad"],
+  "onlinePlay": ["link-cable"],
+  "devTools": ["debugger", "disassembler", "memory-viewer"],
+  "peripherals": ["printer"],
+  "requiresSystemRoms": false,
+  "hleBios": true,
+  "mediaFormats": ["gb", "gbc", "gba"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/com.vba_m.visualboyadvance-m"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/cask/visualboyadvance-m"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "links": {
+    "discord": "https://discord.gg/EpfxEuGMKH",
+    "download": "https://github.com/visualboyadvance-m/visualboyadvance-m/releases"
+  }
+}

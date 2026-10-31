@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/frontend.schema.json",
+  "name": "RetroPie",
+  "kind": "distribution",
+  "description": "Turns a Raspberry Pi or Linux PC into a retro gaming machine, combining EmulationStation, RetroArch and standalone emulators.",
+  "website": "https://retropie.org.uk/",
+  "repository": "https://github.com/RetroPie/RetroPie-Setup",
+  "licenseType": "open-source",
+  "license": "Mixed, see repository",
+  "platforms": ["raspberry-pi", "linux"],
+  "status": "active",
+  "authors": ["The RetroPie team"],
+  "lastVerified": "2026-10-30"
+}

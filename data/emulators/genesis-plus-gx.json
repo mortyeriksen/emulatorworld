@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Genesis Plus GX",
+  "systems": ["mega-drive"],
+  "description": "An accuracy-focused Sega 8/16-bit emulator covering the Mega Drive, Mega-CD, Master System, Game Gear and SG-1000. It began as a GameCube/Wii port and is now mostly used as a libretro core and inside other frontends.",
+  "website": "https://github.com/ekeeke/Genesis-Plus-GX",
+  "repository": "https://github.com/ekeeke/Genesis-Plus-GX",
+  "licenseType": "source-available",
+  "license": "Genesis Plus GX license (non-commercial)",
+  "platforms": ["other"],
+  "languages": ["C"],
+  "status": "active",
+  "accuracy": "high",
+  "features": ["save-states", "cheats"],
+  "libretroCore": "genesis_plus_gx",
+  "authors": ["Eke-Eke", "Charles MacDonald"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "frontends": ["openemu"],
+  "mediaFormats": ["md", "bin", "gen", "smd"],
+  "models": ["Mega Drive", "Genesis", "Mega Drive II", "Mega-CD / Sega CD"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

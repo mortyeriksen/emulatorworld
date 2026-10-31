@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sega Mega Drive / Genesis",
+  "shortName": "Mega Drive",
+  "manufacturer": "Sega",
+  "type": "console",
+  "released": 1988,
+  "cpu": "Motorola 68000 @ 7.67 MHz (NTSC) / 7.60 MHz (PAL), Zilog Z80 @ 3.58 MHz",
+  "variants": ["Mega Drive", "Genesis", "Mega Drive II", "Mega-CD / Sega CD", "32X"],
+  "bits": 16,
+  "aliases": ["Sega Genesis", "Genesis"],
+  "description": "Sega's 16-bit console, sold as the Genesis in North America. It introduced Sonic the Hedgehog, took on Nintendo in the console wars and still has an active homebrew and demo scene.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sega_Genesis",
+  "accentColor": "#1f5fbf",
+  "mediaFormats": {
+    "md": "Cartridge image",
+    "bin": "Cartridge image",
+    "gen": "Cartridge image",
+    "smd": "Interleaved cartridge image"
+  },
+  "image": {
+    "file": "mega-drive.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega-Mega-Drive-EU-Mk1-wController-FL.jpg"
+  }
+}

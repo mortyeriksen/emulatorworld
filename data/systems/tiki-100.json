@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Tiki Data Tiki 100",
+  "shortName": "Tiki 100",
+  "manufacturer": "Tiki Data",
+  "type": "computer",
+  "released": 1984,
+  "cpu": "Zilog Z80 @ 4 MHz",
+  "bits": 8,
+  "region": ["Norway"],
+  "description": "A Norwegian Z80 desktop computer, launched as the Kontiki-100 and widely used in Norwegian schools. It ran TIKO, a CP/M 2.2-compatible operating system, and had colour graphics and three-channel sound.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tiki-100",
+  "accentColor": "#00205b",
+  "image": {
+    "file": "tiki-100.jpg",
+    "credit": "Mjaavatt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kontiki-100_at_Science_Library_Informatics,_University_of_Oslo.jpg"
+  }
+}

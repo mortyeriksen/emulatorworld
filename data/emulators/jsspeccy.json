@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "JSSpeccy 3",
+  "systems": ["zx-spectrum"],
+  "description": "A ZX Spectrum emulator for the browser whose core runs as WebAssembly compiled from AssemblyScript, designed to be embedded in web pages, with 48K, 128K and Pentagon models.",
+  "website": "https://jsspeccy.zxdemo.org/",
+  "repository": "https://github.com/gasman/jsspeccy3",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["browser"],
+  "languages": ["JavaScript", "AssemblyScript"],
+  "status": "active",
+  "firstRelease": 2021,
+  "input": ["symbolic-keyboard"],
+  "requiresSystemRoms": false,
+  "authors": ["Matt Westcott"],
+  "mediaFormats": ["tap", "tzx", "z80", "sna", "szx"],
+  "models": ["48K", "128K"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser"],
+    "lacks": ["official-app", "touch-controls", "on-screen-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "notes": "A desktop page that runs in a phone browser, but has no touch keyboard or controls, so it needs a Bluetooth keyboard."
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "jsspeccy.png",
+    "credit": "Emulator World (captured from jsspeccy.zxdemo.org)",
+    "license": "GPL-3.0 (screenshot of the project's own web build)",
+    "source": "https://jsspeccy.zxdemo.org/"
+  }
+}

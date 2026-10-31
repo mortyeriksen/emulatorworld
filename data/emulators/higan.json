@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "higan",
+  "systems": ["nes", "snes", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive"],
+  "description": "Near's accuracy-first multi-system emulator, which grew out of bsnes. It now only gets occasional maintenance commits; development of its cores continues in ares.",
+  "website": "https://github.com/higan-emu/higan",
+  "repository": "https://github.com/higan-emu/higan",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux", "bsd"],
+  "languages": ["C++"],
+  "status": "inactive",
+  "accuracy": "cycle-exact",
+  "features": ["save-states"],
+  "input": ["gamepad"],
+  "authors": ["Near"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "higan.png",
+    "credit": "Computer program: byuu et al.; screenshot: SolarStarSpire",
+    "license": "GPL-3.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:Library_menu_in_the_higan_emulator.png"
+  }
+}

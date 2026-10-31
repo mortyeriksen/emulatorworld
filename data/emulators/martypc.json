@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "MartyPC",
+  "systems": ["dos"],
+  "description": "A cycle-accurate emulator of the IBM PC 5150, XT 5160 and PCjr and the Tandy 1000, written in Rust and accurate enough to run 8088 MPH and Area 5150. It includes extensive debugging tools and a browser version.",
+  "website": "https://github.com/dbalsom/martypc",
+  "repository": "https://github.com/dbalsom/martypc",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["windows", "macos", "linux", "browser"],
+  "languages": ["Rust"],
+  "status": "active",
+  "firstRelease": 2023,
+  "accuracy": "cycle-exact",
+  "features": ["crt-shaders"],
+  "requiresSystemRoms": false,
+  "authors": ["Daniel Balsom"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "trace-logger"],
+  "peripherals": ["hard-disk", "ram-expansion"],
+  "input": ["gamepad", "mouse", "keyboard-overlay"],
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["img", "vhd"],
+  "models": ["IBM PC 5150", "PC/XT", "Tandy 1000"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser", "on-screen-keyboard", "gamepad", "installable"],
+    "lacks": ["official-app", "touch-controls", "portrait-layout", "landscape-layout"],
+    "notes": "The web build uses the desktop egui interface. Its Model F on-screen keyboard is too big for a phone, and the menu bar is cut off."
+  },
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Evercade VS-R",
+  "systems": ["c64", "amiga", "arcade"],
+  "description": "A TV console for Evercade's licensed cartridges, which collect emulated arcade, console and home computer games, including C64 and Amiga collections. It has two cartridge slots, 1080p HDMI output and four-player support.",
+  "manufacturer": "Blaze Entertainment",
+  "released": 2024,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "originalMedia": false,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 89.99,
+    "currency": "GBP",
+    "notes": "UK launch price."
+  },
+  "website": "https://evercade.co.uk/vs-r/",
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA GBC",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "A port of the MiSTer Game Boy core to the Analogue Pocket, with Super Game Boy borders and palettes, real-time clock, fast-forward and save states.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/budude2/openfpga-GBC",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["budude2"],
+  "lastVerified": "2026-10-31"
+}

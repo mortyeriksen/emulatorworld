@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Mupen64Plus",
+  "systems": ["n64"],
+  "description": "A cross-platform, plugin-based N64 emulator whose core is used by many frontends, including Rosalie's Mupen GUI, RetroArch and BizHawk. Its own interface is a command-line program.",
+  "website": "https://mupen64plus.org/",
+  "repository": "https://github.com/mupen64plus/mupen64plus-core",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "features": ["save-states", "fast-forward", "cheats"],
+  "libretroCore": "mupen64plus_next",
+  "authors": ["The Mupen64Plus team"],
+  "input": ["gamepad"],
+  "stores": [
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/mupen64plus"}
+  ],
+  "mediaFormats": ["z64", "n64", "v64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "mupen64plus.png",
+    "credit": "Alex Buzeta",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mupen64plus_snap.png"
+  }
+}

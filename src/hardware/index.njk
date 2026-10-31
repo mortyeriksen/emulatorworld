@@ -1,0 +1,26 @@
+---
+layout: base.njk
+title: Hardware
+eleventyComputed:
+  description: "{{ hardware | length }} mini consoles, replicas and FPGA machines that play classic computer and console software, from THEC64 to Analogue Pocket."
+permalink: /hardware/
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Hardware</h1>
+    <p class="lede">Things you can plug into a TV: mini consoles that run an emulator inside a small box, and FPGA hardware that rebuilds the original chips in logic. Each one is listed under the systems it plays.</p>
+  </div>
+</section>
+{% for tech, techName in labels.hardwareTech %}{% set group = hardware | where("technology", tech) %}{% if group | length %}
+<section class="section">
+  <div class="wrap">
+    <h2 class="section__title">{{ "Mini consoles and replicas" if tech == "software-emulation" else "FPGA hardware" }}</h2>
+    <div class="emu-grid">
+      {% for hw in group %}{% include "hardware-card.njk" %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}{% endfor %}
+{% if not hardware | length %}
+<section class="section"><div class="wrap"><p class="empty">No hardware listed yet. <a href="/contribute/#add-hardware">Add a product</a>.</p></div></section>
+{% endif %}

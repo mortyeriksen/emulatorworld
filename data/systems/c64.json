@@ -1,0 +1,96 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Commodore 64",
+  "shortName": "C64",
+  "manufacturer": "Commodore",
+  "type": "computer",
+  "released": 1982,
+  "cpu": "MOS 6510 @ 0.985 MHz (PAL) / 1.023 MHz (NTSC)",
+  "variants": ["C64", "C64C", "SX-64", "C64G", "C64 GS", "MAX Machine"],
+  "bits": 8,
+  "discontinued": 1994,
+  "description": "The best-selling single home computer model of all time, remembered for the SID sound chip, VIC-II sprites and a scene that still releases games and demos today.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Commodore_64",
+  "accentColor": "#7869c4",
+  "mediaFormats": {
+    "d64": "1541 disk image",
+    "g64": "GCR disk image, keeps copy protection",
+    "p64": "Flux-level disk image",
+    "nbz": "Compressed nibble dump from the Preservation Project",
+    "d71": "1571 double-sided disk image",
+    "d81": "1581 3.5\" disk image",
+    "t64": "Tape archive",
+    "tap": "Tape signal image",
+    "wav": "Audio recording of a cassette",
+    "dmp": "DC2N raw tape dump",
+    "prg": "Single program file",
+    "p00": "Single program file in PC64 format",
+    "crt": "Cartridge image",
+    "reu": "RAM Expansion Unit memory image",
+    "sid": "SID music file"
+  },
+  "features": {
+    "true-drive": {
+      "label": "True drive emulation",
+      "description": "Runs the 1541's own CPU and code, needed for custom fast loaders and copy protection."
+    },
+    "pal": {
+      "label": "PAL machines",
+      "description": "European timing; most demos and many games need it."
+    },
+    "ntsc": {
+      "label": "NTSC machines",
+      "description": "North American timing, needed for NTSC-only software."
+    },
+    "sid-models": {
+      "label": "6581 and 8580 SID",
+      "description": "Choice between the original and the later SID chip, which sound different."
+    },
+    "multi-sid": {
+      "label": "Two or more SIDs",
+      "description": "Stereo and multi-SID music."
+    },
+    "hardware-sid": {
+      "label": "Output to a real SID chip",
+      "description": "Plays sound through a physical SID chip connected over USB (HardSID, SIDBlaster, USBSID-Pico). This is about hardware output, not how the SID is emulated."
+    },
+    "drives-1571-1581": {
+      "label": "1571 and 1581 drives",
+      "description": "True emulation of the later drives, including software that runs code in them."
+    },
+    "reu": {
+      "label": "REU",
+      "description": "RAM Expansion Unit, used by demos and GEOS."
+    },
+    "freezer": {
+      "label": "Freezer cartridges",
+      "description": "Action Replay and Final Cartridge III with a working freeze button."
+    },
+    "easyflash": {
+      "label": "EasyFlash",
+      "description": "The modern cartridge format used for many new releases and conversions."
+    },
+    "tape-recordings": {
+      "label": "Real cassette recordings",
+      "description": "Loads .wav recordings of real tapes directly, without converting them first."
+    },
+    "tape-restoration": {
+      "label": "Tape restoration",
+      "description": "Recovers worn cassettes: compares several readings of a recording and mends damaged files only where the tape proves the fix."
+    },
+    "sid-player": {
+      "label": "SID music player",
+      "description": "Plays .sid music files with tune information."
+    },
+    "assembly64": {
+      "label": "Assembly64 catalog",
+      "description": "Search and start software from the Assembly64 scene database inside the emulator."
+    }
+  },
+  "image": {
+    "file": "c64.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg"
+  }
+}

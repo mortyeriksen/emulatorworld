@@ -1,0 +1,41 @@
+---
+layout: base.njk
+title: Image credits
+description: "Who made every photo and screenshot on Emulator World, and under what license."
+permalink: /credits/
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Image credits</h1>
+    <p class="lede">Every image on this site, who made it and under what terms. Every image is freely licensed: photos and screenshots from Wikimedia Commons, screenshots from the projects' own repositories under their open-source licenses, and our own captures of open-source emulators. Entries without a freely licensed image show a missing-photo icon. If you own an image and want it changed or removed, <a href="{{ site.repo }}/issues">open an issue</a>. The text data on this site is available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; images keep the licenses shown below.</p>
+  </div>
+</section>
+<div class="wrap prose prose--wide">
+  <h2>Systems</h2>
+  <table>
+    <thead><tr><th>System</th><th>Credit</th><th>License</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for s in systems %}{% if s.image %}
+      <tr><td><a href="/systems/{{ s.id }}/">{{ s.name }}</a></td><td>{{ s.image.credit }}</td><td>{{ s.image.license | licenseLink | safe }}</td><td><a href="{{ s.image.source }}">link</a></td></tr>
+    {% endif %}{% endfor %}
+    </tbody>
+  </table>
+  <h2>Emulator screenshots</h2>
+  <table>
+    <thead><tr><th>Emulator</th><th>Credit</th><th>License</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for e in emulators %}{% if e.screenshot %}
+      <tr><td><a href="/emulators/{{ e.slug }}/">{{ e.name }}</a></td><td>{{ e.screenshot.credit }}</td><td>{{ e.screenshot.license | licenseLink | safe }}</td><td><a href="{{ e.screenshot.source }}">link</a></td></tr>
+    {% endif %}{% endfor %}
+    </tbody>
+  </table>
+  <h2>Hardware photos</h2>
+  <table>
+    <thead><tr><th>Hardware</th><th>Credit</th><th>License</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for h in hardware %}{% if h.image %}
+      <tr><td><a href="/hardware/#{{ h.slug }}">{{ h.name }}</a></td><td>{{ h.image.credit }}</td><td>{{ h.image.license | licenseLink | safe }}</td><td><a href="{{ h.image.source }}">link</a></td></tr>
+    {% endif %}{% endfor %}
+    </tbody>
+  </table>
+</div>

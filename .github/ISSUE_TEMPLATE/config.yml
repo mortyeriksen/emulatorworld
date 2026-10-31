@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://emulatorworld.org/contribute/
+    about: Field reference and examples for adding or correcting entries yourself.

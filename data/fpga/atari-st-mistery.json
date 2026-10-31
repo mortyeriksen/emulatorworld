@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "MiSTery",
+  "systems": ["atari-st"],
+  "description": "Gyorgy Szombathelyi's Atari ST/STE core, with a cycle-accurate STE GLUE and MMU re-created from the original schematics, the FX68K CPU core and a cycle-accurate blitter.",
+  "boards": ["mist", "sidi"],
+  "repository": "https://github.com/gyurco/MiSTery",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "inactive",
+  "authors": ["Gyorgy Szombathelyi"],
+  "lastVerified": "2026-10-31"
+}

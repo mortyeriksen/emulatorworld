@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Arculator",
+  "systems": ["acorn-archimedes"],
+  "description": "An Acorn Archimedes emulator covering the original ARM2 machines through the ARM3 and ARM250 models, including the A4 laptop. It emulates podules, IDE and SCSI hard discs and Ethernet cards, and has a built-in debugger.",
+  "website": "http://b-em.bbcmicro.com/arculator/",
+  "repository": "https://github.com/sarah-walker-pcem/arculator",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2005,
+  "models": ["A305", "A310", "A440", "A3000", "A540", "A5000", "A3010", "A3020", "A4000", "A4"],
+  "mediaFormats": ["adf", "hdf"],
+  "devTools": ["debugger"],
+  "peripherals": ["hard-disk", "midi", "networking"],
+  "requiresSystemRoms": true,
+  "firmware": "original-required",
+  "authors": ["Sarah Walker"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "FS-UAE",
+  "systems": ["amiga"],
+  "description": "A cross-platform Amiga emulator built on WinUAE's emulation core, with a gamepad-friendly fullscreen interface, a launcher and netplay.",
+  "website": "https://fs-uae.net/",
+  "repository": "https://github.com/FrodeSolheim/fs-uae",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "inactive",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "netplay", "crt-shaders"],
+  "input": ["gamepad"],
+  "peripherals": ["hard-disk"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "basedOn": "winuae",
+  "authors": ["Frode Solheim"],
+  "video": ["vrr"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/net.fsuae.FS-UAE"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["adf", "hdf"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

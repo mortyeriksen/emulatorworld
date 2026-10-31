@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ares",
+  "systems": [
+    "nes",
+    "snes",
+    "mega-drive",
+    "n64",
+    "game-boy",
+    "game-boy-color",
+    "game-boy-advance",
+    {"id": "zx-spectrum", "support": "experimental"},
+    {"id": "arcade", "support": "partial", "notes": "A small set of arcade boards, not a general arcade emulator"},
+    "msx",
+    "playstation"
+  ],
+  "description": "A multi-system emulator focused on accuracy and preservation, continuing the work of higan. It covers Nintendo, Sega, NEC, SNK and other consoles with a simpler interface.",
+  "website": "https://ares-emu.net/",
+  "repository": "https://github.com/ares-emulator/ares",
+  "licenseType": "open-source",
+  "license": "ISC",
+  "platforms": ["windows", "macos"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "rewind", "fast-forward", "run-ahead", "crt-shaders", "cheats"],
+  "basedOn": "higan",
+  "authors": ["Near", "The ares team"],
+  "devTools": ["memory-viewer", "trace-logger"],
+  "input": ["gamepad"],
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["nes", "unf", "fds", "sfc", "smc", "bs", "md", "bin", "gen", "z64", "n64", "v64", "ndd", "gb", "gbc", "gba"],
+  "models": ["Famicom", "NES", "Famicom Disk System", "Super Famicom", "SNES", "Mega Drive", "Genesis", "Mega-CD / Sega CD", "32X", "Nintendo 64", "64DD", "Game Boy", "Super Game Boy", "Game Boy Advance", "MSX", "MSX2", "PlayStation"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

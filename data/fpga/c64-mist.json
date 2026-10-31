@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "C64 core (MiST)",
+  "systems": ["c64"],
+  "description": "The C64 core for MiST and SiDi, based on Peter Wendrich's FPGA64 with Dar's 1541 drive implementation.",
+  "boards": ["mist", "sidi"],
+  "repository": "https://github.com/mist-devel/c64",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "mediaFormats": ["crt", "prg", "d64", "g64", "tap", "reu"],
+  "authors": ["Peter Wendrich", "Dar", "mist-devel community"],
+  "lastVerified": "2026-10-31"
+}

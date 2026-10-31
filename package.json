@@ -1,0 +1,33 @@
+{
+  "name": "emulatorworld",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A community-curated index of emulators, FPGA cores and hardware for classic computers and consoles.",
+  "license": "MIT",
+  "homepage": "https://emulatorworld.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mortyeriksen/emulatorworld.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mortyeriksen/emulatorworld/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.js",
+    "build": "npm run validate && eleventy",
+    "dev": "eleventy --serve",
+    "start": "eleventy --serve",
+    "test": "npm run validate"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.7",
+    "@11ty/eleventy-fetch": "^6.0.1",
+    "@11ty/eleventy-img": "^7.1.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

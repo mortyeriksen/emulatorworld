@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "BGB",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "A freeware Game Boy, Game Boy Color and Super Game Boy emulator for Windows, valued by homebrew developers for its precise emulation and debugger with reverse stepping, VRAM viewer and TCP/IP link cable.",
+  "website": "https://bgb.bircd.org/",
+  "licenseType": "freeware",
+  "platforms": ["windows"],
+  "status": "inactive",
+  "models": ["Game Boy", "Super Game Boy"],
+  "mediaFormats": ["gb", "gbc"],
+  "features": ["save-states", "rewind", "cheats", "netplay", "recording"],
+  "input": ["gamepad"],
+  "onlinePlay": ["link-cable"],
+  "devTools": ["debugger", "disassembler", "memory-viewer"],
+  "architectures": ["x86-64", "x86"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

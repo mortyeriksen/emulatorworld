@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ClownMDEmu",
+  "systems": ["mega-drive"],
+  "description": "A Mega Drive/Genesis and Mega CD emulator by Clownacy with a standalone frontend built on SDL3 and Dear ImGui, including debugging views. A web build runs in the browser.",
+  "website": "https://github.com/Clownacy/clownmdemu-frontend",
+  "repository": "https://github.com/Clownacy/clownmdemu-frontend",
+  "licenseType": "open-source",
+  "license": "AGPL-3.0-or-later",
+  "platforms": ["windows", "linux", "browser"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "features": ["save-states", "rewind", "fast-forward"],
+  "libretroCore": "clownmdemu",
+  "authors": ["Clownacy"],
+  "links": {
+    "documentation": "https://clownacy.wordpress.com/tag/clownmdemu/"
+  },
+  "devTools": ["debugger"],
+  "input": ["gamepad"],
+  "architectures": ["x86", "x86-64", "arm64", "wasm"],
+  "mediaFormats": ["md", "bin", "gen"],
+  "models": ["Mega Drive", "Genesis", "Mega-CD / Sega CD"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser", "gamepad"],
+    "lacks": ["official-app", "touch-controls", "portrait-layout", "installable", "offline"],
+    "notes": "The web build is the desktop Dear ImGui front end. It loads on a phone, but has no touch controls or mobile layout."
+  },
+  "lastVerified": "2026-10-30"
+}

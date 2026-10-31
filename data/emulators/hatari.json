@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Hatari",
+  "systems": ["atari-st", "atari-falcon"],
+  "description": "Emulates the Atari ST, STE, TT and Falcon, with an integrated debugger and profiler. Ships with EmuTOS, so you can start without an original TOS ROM.",
+  "website": "https://www.hatari-emu.org/",
+  "repository": "https://github.com/hatari/hatari",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2001,
+  "accuracy": "high",
+  "models": ["520ST", "1040ST", "Mega ST", "STE", "Mega STE"],
+  "features": ["save-states", "fast-forward", "recording"],
+  "input": ["gamepad"],
+  "devTools": ["debugger", "profiler"],
+  "peripherals": ["hard-disk", "midi", "printer"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "libretroCore": "hatari",
+  "authors": ["Nicolas Pomarede", "Thomas Huth", "The Hatari team"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "links": {
+    "documentation": "https://www.hatari-emu.org/doc/manual.html"
+  },
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/org.tuxfamily.hatari"}
+  ],
+  "mediaFormats": ["st", "msa", "stx", "ipf", "dim"],
+  "screenshot": {
+    "file": "hatari.png",
+    "credit": "MJaap",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hatari-system-settings.png"
+  }
+}

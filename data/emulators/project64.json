@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Project64",
+  "systems": ["n64"],
+  "description": "A long-running N64 and 64DD emulator for Windows, first released in 2001, with a plugin architecture for graphics, audio, input and RSP emulation and built-in debugging tools.",
+  "website": "https://www.pj64-emu.com/",
+  "repository": "https://github.com/project64/project64",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2001,
+  "features": ["save-states", "cheats"],
+  "authors": ["Zilmar", "The Project64 team"],
+  "mobile": {
+    "support": "none"
+  },
+  "links": {
+    "download": "https://www.pj64-emu.com/windows-downloads",
+    "discord": "https://discord.gg/Cg3zquF"
+  },
+  "devTools": ["debugger", "scripting"],
+  "input": ["gamepad"],
+  "architectures": ["x86"],
+  "mediaFormats": ["z64", "n64", "v64", "ndd"],
+  "models": ["Nintendo 64", "64DD"],
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "project64.png",
+    "credit": "Project64",
+    "license": "GPL-2.0-only",
+    "source": "https://commons.wikimedia.org/wiki/File:Project64_screenshot_july_2014.png"
+  }
+}

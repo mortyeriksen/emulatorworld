@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "C64.emu",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "drives-1571-1581", "reu", "easyflash"], "lacks": ["multi-sid", "hardware-sid", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
+    "vic-20"
+  ],
+  "description": "A VICE-based Commodore emulator for Android, part of the EmuEx family, with modules for the C64, C128, VIC-20, Plus/4 and PET, configurable on-screen controls and Bluetooth/USB gamepad support.",
+  "website": "https://www.explusalpha.com/contents/c64-emu",
+  "repository": "https://github.com/Rakashazi/emu-ex-plus-alpha",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["android"],
+  "languages": ["C++", "C"],
+  "status": "active",
+  "features": ["save-states", "fast-forward"],
+  "requiresSystemRoms": true,
+  "basedOn": "vice",
+  "authors": ["Robert Broglia"],
+  "input": ["gamepad", "touch-controls"],
+  "stores": [
+    {"store": "google-play", "url": "https://play.google.com/store/apps/details?id=com.explusalpha.C64Emu"}
+  ],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "on-screen-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["mobile-browser"],
+    "notes": "Paid Android app for phones, tablets and Android TV, with configurable on-screen controls and a C64 virtual keyboard."
+  },
+  "lastVerified": "2026-10-30"
+}

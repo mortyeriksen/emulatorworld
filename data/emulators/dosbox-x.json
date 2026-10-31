@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "DOSBox-X",
+  "systems": ["dos"],
+  "description": "A DOSBox fork that aims for completeness over gaming focus. It also emulates PC-98, runs Windows 3.x and 9x, and adds save states, IDE emulation and a debugger.",
+  "website": "https://dosbox-x.com/",
+  "repository": "https://github.com/joncampbell123/dosbox-x",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux", "dos"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "features": ["save-states", "fast-forward", "recording"],
+  "requiresSystemRoms": false,
+  "basedOn": "dosbox",
+  "authors": ["Jonathan Campbell", "DOSBox-X contributors"],
+  "devTools": ["debugger"],
+  "peripherals": ["hard-disk", "midi", "printer", "networking", "modem"],
+  "video": ["integer-scaling"],
+  "input": ["gamepad", "mouse"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/com.dosbox_x.DOSBox-X"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/dosbox-x"}
+  ],
+  "architectures": ["x86", "x86-64", "arm64", "arm32"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

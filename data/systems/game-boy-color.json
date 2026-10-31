@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo Game Boy Color",
+  "shortName": "GBC",
+  "manufacturer": "Nintendo",
+  "type": "handheld",
+  "released": 1998,
+  "cpu": "Sharp SM83 @ 4.19 / 8.39 MHz",
+  "bits": 8,
+  "family": "game-boy",
+  "description": "The colour successor to the Game Boy, with a faster CPU and more memory. It plays original Game Boy cartridges, optionally colourised, alongside its own colour games.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+  "accentColor": "#7b3fa0",
+  "mediaFormats": {
+    "gbc": "Cartridge image",
+    "gb": "Original Game Boy cartridge image"
+  },
+  "image": {
+    "file": "game-boy-color.png",
+    "credit": "Evan-Amos, modified by Gunnar.offel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-FL.png"
+  }
+}

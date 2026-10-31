@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Analogue 3D",
+  "systems": ["n64"],
+  "description": "An FPGA console for Nintendo 64 cartridges with 4K HDMI output and display modes that imitate CRT televisions.",
+  "manufacturer": "Analogue",
+  "released": 2025,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 249.99,
+    "currency": "USD",
+    "notes": "US dollar launch price on Analogue's own store. Pre-order price; restocks from November 2025 cost $269.99."
+  },
+  "website": "https://www.analogue.co/3d",
+  "lastVerified": "2026-10-30"
+}

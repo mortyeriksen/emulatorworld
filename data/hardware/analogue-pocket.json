@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Analogue Pocket",
+  "systems": ["game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "A handheld that plays Game Boy, Game Boy Color and Game Boy Advance cartridges in FPGA. A dock, sold separately, adds HDMI output, and cartridge adapters add other handheld systems.",
+  "manufacturer": "Analogue",
+  "released": 2021,
+  "technology": "fpga",
+  "formFactor": "handheld",
+  "originalMedia": true,
+  "outputs": ["built-in-screen", "hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 199.99,
+    "currency": "USD",
+    "notes": "US dollar launch price on Analogue's own store. Analogue raised it to $219.99 shortly before the first units shipped in December 2021."
+  },
+  "website": "https://www.analogue.co/pocket",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "analogue-pocket.jpg",
+    "credit": "ThisDoesNotComp",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Analogue_Pocket.jpg"
+  }
+}

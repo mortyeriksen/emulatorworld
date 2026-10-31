@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "MyC64",
+  "systems": ["c64"],
+  "description": "An independently written C64 core for the Analogue Pocket, still a work in progress. It loads PRG files, G64 disk images, and Magic Desk and EasyFlash cartridges.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/markus-zzz/myc64-pocket",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "mediaFormats": ["prg", "crt", "g64"],
+  "authors": ["markus-zzz"],
+  "lastVerified": "2026-10-31"
+}

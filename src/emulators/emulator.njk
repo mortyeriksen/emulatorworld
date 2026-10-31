@@ -1,0 +1,110 @@
+---
+layout: base.njk
+pagination:
+  data: emulators
+  size: 1
+  addAllPagesToCollections: true
+  alias: emu
+permalink: "/emulators/{{ emu.slug }}/"
+eleventyComputed:
+  title: "{{ emu.metaTitle }}"
+  description: "{{ emu.metaDescription }}"
+  ogImageAlt: "Screenshot of {{ emu.name }}"
+---
+{% macro checklist(title, options, values, hideEmpty, lacks, threeState, partial) %}
+{%- if not hideEmpty or (values and values.length) %}
+<h2 class="section__title">{{ title }}</h2>
+<ul class="feature-list{% if threeState %} feature-list--states{% endif %}">
+  {%- for key, opt in options %}
+  {%- if values and key in values %}{% set state = "yes" %}{% set said = "Has" %}
+  {%- elif threeState and partial and partial[key] %}{% set state = "partial" %}{% set said = "Partly:" %}
+  {%- elif threeState and lacks and key in lacks %}{% set state = "lacks" %}{% set said = "Does not have" %}
+  {%- elif threeState %}{% set state = "unknown" %}{% set said = "Unknown:" %}
+  {%- else %}{% set state = "no" %}{% set said = "Not listed:" %}{% endif %}
+  <li class="{{ state }}"{% if opt.description %} title="{{ opt.description }}"{% endif %}><span class="sr-only">{{ said }}</span>{{ opt.label or opt }}{% if state == "partial" %}<span class="feature-note">{{ partial[key] }}</span>{% endif %}</li>
+  {%- endfor %}
+</ul>
+{%- if threeState %}<p class="legend small"><span class="yes">Has it</span>{% if partial %} <span class="partial">Partly</span>{% endif %} <span class="lacks">Doesn't have it</span> <span class="unknown">Not known yet</span></p>{% endif %}
+{%- endif %}
+{% endmacro %}
+
+{%- set firstSystem = systems | findBy("id", emu.systems[0]) -%}
+<article class="detail" style="--accent: {{ firstSystem.accentColor or 'var(--brand)' }}">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="crumbs mono">
+        {% for id in emu.systems %}{% set s = systems | findBy("id", id) %}<a href="/systems/{{ s.id }}/">{{ s.name }}</a> / {% endfor %}
+      </p>
+      <h1>{{ emu.name }} <span class="status status--{{ emu.status }}">{{ emu.status | label(labels.status) }}</span></h1>
+      <p class="lede">{{ emu.description }}</p>
+      <p class="detail__links">
+        <a class="button" href="{{ emu.website }}">Website</a>
+        {% if emu.repository and emu.repository != emu.website %}<a class="button button--ghost" href="{{ emu.repository }}">Source code</a>{% endif %}
+        {% if emu.links %}{% for key, url in emu.links %}{% if key != "funding" %}<a class="button button--ghost" href="{{ url }}">{{ key | capitalize }}</a>{% endif %}{% endfor %}{% endif %}
+      </p>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <figure class="shot detail__shot">
+      {%- if emu.screenshot %}
+      <img src="{{ emu.screenshot.src }}" srcset="{{ emu.screenshot.srcset }}" sizes="(min-width: 1160px) 1100px, 100vw" width="{{ emu.screenshot.width }}" height="{{ emu.screenshot.height }}" alt="Screenshot of {{ emu.name }}">
+      <figcaption class="credit">{{ emu.screenshot.credit }} · {{ emu.screenshot.license | licenseLink | safe }} · <a href="{{ emu.screenshot.source }}">source</a></figcaption>
+      {%- else %}
+      <span class="shot__empty"><svg class="shot__icon" aria-hidden="true" viewBox="0 0 24 24"><use href="/assets/icons.svg#missing-photo"/></svg><span>No screenshot yet. <a href="{{ site.repo }}/blob/{{ site.branch }}/CONTRIBUTING.md#images">Add one</a></span></span>
+      {%- endif %}
+    </figure>
+  </div>
+
+  <div class="wrap detail__body">
+    <section>
+      <h2 class="section__title">Facts</h2>
+      <dl class="facts">
+        <div><dt>Systems</dt><dd>{% for d in emu.systemDetails %}{% set s = systems | findBy("id", d.id) %}<a href="/systems/{{ d.id }}/">{{ s.name }}</a>{% if d.support %} <span class="tag tag--{{ d.support }}">{{ d.support | label(labels.support) }}</span>{% endif %}{% if d.accuracy %} <span class="muted">({{ d.accuracy | label(labels.accuracy) }})</span>{% endif %}{% if d.notes %} <span class="muted">{{ d.notes }}</span>{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</dd></div>
+        <div><dt>Runs on</dt><dd>{% set natives = emu.platforms | nativePlatforms %}{% for p in emu.platforms | effectivePlatforms %}{{ p | label(labels.platforms) }}{% if not loop.last %}, {% endif %}{% endfor %}
+          {%- if "browser" in emu.platforms %}<br><span class="muted">Browser based{% if natives.length %}, with native apps for {% for p in natives %}{{ p | label(labels.platforms) }}{% if not loop.last %}, {% endif %}{% endfor %}{% endif %}</span>
+          {%- elif emu.architectures %}<br><span class="muted">Native: {% for a in emu.architectures %}{{ a | label(labels.architectures) }}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}</dd></div>
+        {% if emu.stores and emu.stores.length %}<div><dt>Install from</dt><dd>{% for st in emu.stores %}<a href="{{ st.url }}">{{ st.store | label(labels.stores) }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+        {% if emu.frontends and emu.frontends.length %}<div><dt>Works with</dt><dd>{% for f in emu.frontends %}{% set fe = frontends | findBy("slug", f) %}<a href="/frontends/#{{ f }}">{{ fe.name }}</a>{% if f == "retroarch" and emu.libretroCore %} <span class="mono muted">({{ emu.libretroCore }})</span>{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+        <div><dt>License</dt><dd>{{ emu.licenseType | label(labels.licenseType) }}{% if emu.license %} <span class="mono muted">({{ emu.license }})</span>{% endif %}</dd></div>
+        {% if emu.price %}<div><dt>Price</dt><dd>{% if emu.price.amount is defined %}{{ emu.price.amount }} {{ emu.price.currency }}{% endif %}{% if emu.price.freeTier %}{% if emu.price.amount is defined %}, {% endif %}free edition available{% endif %}{% if emu.price.notes %} <span class="muted">{{ emu.price.notes }}</span>{% endif %}</dd></div>{% endif %}
+        {% if emu.accuracy %}<div><dt>Accuracy</dt><dd>{{ emu.accuracy | label(labels.accuracy) }}</dd></div>{% endif %}
+        {% if emu.hardwareDemand %}<div><dt>Hardware needed</dt><dd>{{ emu.hardwareDemand | label(labels.hardwareDemand) }}</dd></div>{% endif %}
+        {% if emu.firmware %}<div><dt>System ROMs</dt><dd>{{ emu.firmware | label(labels.firmware) }}</dd></div>
+        {% elif emu.requiresSystemRoms is defined %}<div><dt>System ROMs</dt><dd>{{ "You supply your own" if emu.requiresSystemRoms else "Not needed" }}</dd></div>{% endif %}
+        {% if emu.hleBios %}<div><dt>BIOS</dt><dd>Runs without the real BIOS</dd></div>{% endif %}
+        {% if emu.onlinePlay %}<div><dt>Online play</dt><dd>{% for o in emu.onlinePlay %}{{ o | label(labels.onlinePlay) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+        {% if emu.mobile %}<div><dt>Mobile</dt><dd>{{ emu.mobile.support | label(labels.mobileSupport) }}{% if emu.mobile.support == "none" %} <span class="muted">(no official phone or tablet version)</span>{% endif %}{% if emu.mobile.notes %} <span class="muted">{{ emu.mobile.notes }}</span>{% endif %}</dd></div>{% endif %}
+        {% if emu.retroAchievements %}<div><dt>RetroAchievements</dt><dd>Built in</dd></div>{% endif %}
+        {% if emu.models %}<div><dt>Models</dt><dd>{{ emu.models | join(", ") }}</dd></div>{% endif %}
+        {% if emu.mediaFormats %}<div><dt>Opens</dt><dd class="formats">{% for f in emu.mediaFormats %}<code>.{{ f }}</code>{% if not loop.last %} {% endif %}{% endfor %}</dd></div>{% endif %}
+        {% if emu.latestRelease %}<div><dt>Latest release</dt><dd>{% if emu.latestRelease.url %}<a href="{{ emu.latestRelease.url }}">{{ emu.latestRelease.version }}</a>{% else %}{{ emu.latestRelease.version }}{% endif %} <span class="muted">({{ emu.latestRelease.date | monthYear }})</span></dd></div>{% endif %}
+        {% if emu.languages %}<div><dt>Written in</dt><dd>{{ emu.languages | join(", ") }}</dd></div>{% endif %}
+        {% if emu.firstRelease %}<div><dt>First release</dt><dd>{{ emu.firstRelease }}</dd></div>{% endif %}
+        {% if emu.authors %}<div><dt>Authors</dt><dd>{{ emu.authors | join(", ") }}</dd></div>{% endif %}
+        {% if emu.uiLanguages %}<div><dt>Interface</dt><dd>{{ emu.uiLanguages | languageNames }}</dd></div>{% endif %}
+        {% if emu.basedOn %}{% set base = emulators | findBy("slug", emu.basedOn) %}<div><dt>Based on</dt><dd><a href="/emulators/{{ base.slug }}/">{{ base.name }}</a></dd></div>{% endif %}
+        {% if emu.derived | length %}<div><dt>Used by</dt><dd>{% for slug in emu.derived %}{% set d = emulators | findBy("slug", slug) %}<a href="/emulators/{{ d.slug }}/">{{ d.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+        {% if emu.github %}
+        <div><dt>GitHub</dt><dd><svg class="inline-icon" aria-hidden="true" viewBox="0 0 16 16"><use href="/assets/icons.svg#star"/></svg>{{ emu.github.stars | compactNumber }} stars · last push {{ emu.github.pushedAt | monthYear }}{% if emu.github.archived %} · archived{% endif %}</dd></div>
+        {% endif %}
+        {% if emu.lastVerified %}<div><dt>Last checked</dt><dd>{{ emu.lastVerified | monthYear }}</dd></div>{% endif %}
+      </dl>
+    </section>
+
+    <section>
+      {% for d in emu.systemDetails %}{% set s = systems | findBy("id", d.id) %}{% if s.features %}
+      {{ checklist(s.shortName + " features", s.features, d.features, false, d.lacks, true, d.partial) }}
+      {% endif %}{% endfor %}
+      {% if emu.mobile and emu.mobile.support != "none" %}
+      {{ checklist("Mobile", labels.mobileFeatures, emu.mobile.features, false, emu.mobile.lacks, true) }}
+      {% endif %}
+      {{ checklist("Features", labels.features, emu.features) }}
+      {{ checklist("Video", labels.video, emu.video, true) }}
+      {{ checklist("Input", labels.input, emu.input, true) }}
+      {{ checklist("For developers", labels.devTools, emu.devTools, true) }}
+      {{ checklist("Emulated hardware", labels.peripherals, emu.peripherals, true) }}
+      <p class="muted small">Features not listed may still exist. <a href="{{ site.repo }}/edit/{{ site.branch }}/{{ emu.path }}">Edit this entry</a> if something is missing or wrong.{% if emu.links and emu.links.funding %} <a href="{{ emu.links.funding }}">Support the developers</a>.{% endif %}</p>
+    </section>
+  </div>
+</article>

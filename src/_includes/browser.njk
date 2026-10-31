@@ -1,0 +1,59 @@
+{# Expects: list (emulators), showSystemFilter (bool), optional defaultStatus ("active") #}
+<div class="browser" data-browser>
+  <form class="filters" data-filters hidden role="search" aria-label="Filter emulators">
+    <label class="filters__search">
+      <span class="sr-only">Search</span>
+      <input type="search" name="q" placeholder="Search by name, author, language…" autocomplete="off">
+    </label>
+    {% if showSystemFilter %}
+    <label><span class="sr-only">System</span>
+      <select name="systems"><option value="">All systems</option>
+        {% for s in systems %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}
+      </select>
+    </label>
+    {% endif %}
+    <label><span class="sr-only">Host platform</span>
+      <select name="platforms"><option value="">Any platform</option>
+        {% for v in list | presentValues("platforms", labels.platforms) %}<option value="{{ v }}">{{ v | label(labels.platforms) }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">License</span>
+      <select name="licenseType"><option value="">Any license</option>
+        {% for v in list | presentValues("licenseType", labels.licenseType) %}<option value="{{ v }}">{{ v | label(labels.licenseType) }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">Status</span>
+      <select name="status"{% if defaultStatus %} data-default="{{ defaultStatus }}"{% endif %}><option value="">Any status</option>
+        {% for v in list | presentValues("status", labels.status) %}<option value="{{ v }}">{{ v | label(labels.status) }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">Feature</span>
+      <select name="features"><option value="">Any feature</option>
+        {% for v in list | presentValues("features", labels.features) %}<option value="{{ v }}">{{ v | label(labels.features) }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">Input</span>
+      <select name="input"><option value="">Any input</option>
+        {% for v in list | presentValues("input", labels.input) %}<option value="{{ v }}">{{ v | label(labels.input) }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">Mobile support</span>
+      <select name="mobile"><option value="">Any mobile support</option>
+        {% for v in list | presentValues("mobileSupport", labels.mobileSupport) %}<option value="{{ v }}">Mobile: {{ v | label(labels.mobileSupport) | lower }}</option>{% endfor %}
+      </select>
+    </label>
+    <label><span class="sr-only">Sort</span>
+      <select name="sort">
+        <option value="name">Sort: Name</option>
+        <option value="stars">Sort: GitHub stars</option>
+        <option value="oldest">Sort: Oldest first</option>
+        <option value="newest">Sort: Newest first</option>
+      </select>
+    </label>
+  </form>
+  <p class="results mono" data-results aria-live="polite">{{ list | length }} emulators</p>
+  <div class="emu-grid" data-grid>
+    {% for emu in list %}{% include "card.njk" %}{% endfor %}
+  </div>
+  <p class="empty" data-empty hidden>Nothing matches those filters. Know one we're missing? <a href="/contribute/">Add it</a>.</p>
+</div>

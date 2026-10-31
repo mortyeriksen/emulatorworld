@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Super Nt",
+  "systems": ["snes"],
+  "description": "An FPGA console for SNES and Super Famicom cartridges with HDMI output up to 1080p. Analogue announced the Super Nt+ as its successor in 2026.",
+  "manufacturer": "Analogue",
+  "released": 2018,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "includedGames": 2,
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 189.99,
+    "currency": "USD",
+    "notes": "US dollar launch price on Analogue's own store."
+  },
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "super-nt.jpg",
+    "credit": "StroggPicker",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SuperNT_(cropped).jpg"
+  }
+}

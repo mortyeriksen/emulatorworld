@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Archimedes Live!",
+  "systems": ["acorn-archimedes"],
+  "description": "Arculator compiled to WebAssembly with a browser front end. It offers preset machines from an Arthur-era A310 to the A5000 and A3020, a disc picker, a BASIC V editor and links that boot software directly.",
+  "website": "https://archi.medes.live/",
+  "repository": "https://github.com/pdjstone/arculator-wasm",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["browser"],
+  "languages": ["C", "JavaScript"],
+  "status": "active",
+  "models": ["A310", "A3000", "A5000", "A3020"],
+  "mediaFormats": ["adf"],
+  "input": ["mouse"],
+  "basedOn": "arculator",
+  "authors": ["Paul Stone"],
+  "architectures": ["wasm"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser"],
+    "lacks": ["official-app", "touch-controls", "on-screen-keyboard", "installable", "offline"],
+    "notes": "The page fits a phone screen, but there is no touch keyboard or on-screen controls, and RISC OS needs a mouse and keyboard."
+  },
+  "lastVerified": "2026-10-30"
+}

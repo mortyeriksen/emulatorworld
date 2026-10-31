@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "ModRetro Chromatic",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "A Game Boy and Game Boy Color handheld built around an FPGA. It plays original cartridges only and has no slot for ROM files.",
+  "manufacturer": "ModRetro",
+  "released": 2024,
+  "technology": "fpga",
+  "formFactor": "handheld",
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["built-in-screen"],
+  "status": "available",
+  "price": {
+    "amount": 199,
+    "currency": "USD",
+    "notes": "US launch price, bundled with a Tetris cartridge."
+  },
+  "website": "https://modretro.com/",
+  "lastVerified": "2026-10-30"
+}

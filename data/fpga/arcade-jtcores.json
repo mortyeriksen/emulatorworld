@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "JTCORES",
+  "systems": ["arcade"],
+  "description": "Jose Tejada's collection of arcade cores built on his JTFRAME framework, covering more than 1,250 titles on boards from Capcom, Konami, Sega, Taito and others.",
+  "boards": ["mister", "analogue-pocket", "mist", "sidi"],
+  "repository": "https://github.com/jotego/jtcores",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["Jose Tejada (Jotego)"],
+  "links": {
+    "download": "https://github.com/jotego/jtbin",
+    "documentation": "https://github.com/jotego/jtbin/blob/master/game_list.md",
+    "funding": "https://patreon.com/jotego"
+  },
+  "lastVerified": "2026-10-31"
+}

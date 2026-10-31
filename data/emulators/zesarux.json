@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ZEsarUX",
+  "systems": [
+    "zx-spectrum",
+    "amstrad-cpc",
+    {"id": "msx", "notes": "MSX1 only."}
+  ],
+  "description": "A ZX machines emulator covering the ZX80/81, every Spectrum model, the QL, Z88, Spectrum Next and many clones, plus the Amstrad CPC, MSX and Sega Master System, with a very extensive debugger.",
+  "website": "https://github.com/chernandezba/zesarux",
+  "repository": "https://github.com/chernandezba/zesarux",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["linux", "macos", "windows", "raspberry-pi", "bsd", "other"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2013,
+  "accuracy": "high",
+  "features": ["save-states", "fast-forward", "recording", "rewind", "cheats", "netplay"],
+  "requiresSystemRoms": false,
+  "authors": ["César Hernández Bañó"],
+  "devTools": ["debugger", "disassembler", "memory-viewer", "trace-logger"],
+  "peripherals": ["hard-disk", "printer", "networking", "ram-expansion"],
+  "input": ["gamepad", "light-gun", "mouse", "keyboard-overlay"],
+  "onlinePlay": ["delay"],
+  "firmware": "original-bundled",
+  "architectures": ["x86-64", "x86", "arm64", "arm32"],
+  "mediaFormats": ["tap", "tzx", "z80", "sna", "dsk", "rzx", "cdt"],
+  "models": ["16K", "48K", "Spectrum+", "128K", "+2", "+2A", "+3", "CPC464", "CPC664", "CPC6128", "MSX"],
+  "uiLanguages": ["en", "es", "ca"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ARAnyM",
+  "systems": [
+    {"id": "atari-st", "support": "partial", "notes": "Runs ST software through TOS/EmuTOS on Falcon-style hardware; no ST Shifter emulation"},
+    "atari-falcon"
+  ],
+  "description": "Atari Running on Any Machine: a virtual machine for running TOS-compatible operating systems and GEM software at modern speeds, modelled on the Falcon rather than cycle-exact ST hardware.",
+  "website": "https://aranym.github.io/",
+  "repository": "https://github.com/aranym/aranym",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "accuracy": "moderate",
+  "peripherals": ["hard-disk", "networking"],
+  "requiresSystemRoms": false,
+  "authors": ["The ARAnyM team"],
+  "stores": [
+    {"store": "snap", "url": "https://snapcraft.io/aranym"}
+  ],
+  "architectures": ["x86-64", "x86", "arm32"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

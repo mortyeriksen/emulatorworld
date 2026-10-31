@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "CCS64",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "hardware-sid", "reu", "freezer", "easyflash"], "lacks": ["drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+  ],
+  "description": "One of the longest-running C64 emulators for Windows. It began as a university thesis in 1995 and is still updated.",
+  "website": "https://www.ccs64.com/",
+  "licenseType": "shareware",
+  "license": "Shareware (30 USD registration)",
+  "platforms": ["windows"],
+  "status": "active",
+  "firstRelease": 1995,
+  "features": ["save-states", "rewind", "fast-forward", "netplay", "crt-shaders"],
+  "authors": ["Per Håkan Sundell"],
+  "devTools": ["debugger"],
+  "peripherals": ["printer", "ram-expansion"],
+  "input": ["gamepad", "mouse"],
+  "onlinePlay": ["delay"],
+  "architectures": ["x86", "x86-64"],
+  "mediaFormats": ["prg", "p00", "t64", "tap", "d64", "g64", "crt"],
+  "price": {
+    "amount": 30,
+    "currency": "USD",
+    "freeTier": true,
+    "notes": "Free to use; registration is requested for regular use."
+  },
+  "latestRelease": {
+    "version": "4.1",
+    "date": "2026-07-27"
+  },
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

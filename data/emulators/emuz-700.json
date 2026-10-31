@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "EmuZ-700",
+  "systems": ["sharp-mz-700"],
+  "description": "Takeda Toshiya's Windows emulator for the Sharp MZ-700, part of his Common Source Code Project, with sibling builds for the MZ-800 and MZ-1500 and support for many Sharp and third-party expansions.",
+  "website": "http://takeda-toshiya.my.coocan.jp/mz700/index.html",
+  "repository": "http://takeda-toshiya.my.coocan.jp/common/index.html",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2008,
+  "features": ["save-states"],
+  "authors": ["Takeda Toshiya"],
+  "input": ["gamepad"],
+  "mediaFormats": ["mzt"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

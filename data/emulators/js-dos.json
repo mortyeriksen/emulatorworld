@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "js-dos",
+  "systems": ["dos"],
+  "description": "DOSBox and DOSBox-X compiled to WebAssembly, packaged as a JavaScript player for embedding DOS and Windows 9x programs in web pages, with on-screen controls, IPX multiplayer and disk streaming.",
+  "website": "https://js-dos.com/",
+  "repository": "https://github.com/caiiiycuk/js-dos",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["browser"],
+  "languages": ["TypeScript", "C++"],
+  "status": "active",
+  "features": ["save-states", "fast-forward", "netplay"],
+  "input": ["touch-controls", "mouse", "keyboard-overlay"],
+  "requiresSystemRoms": false,
+  "basedOn": "dosbox",
+  "authors": ["Alexander Guryanov"],
+  "peripherals": ["networking"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser", "touch-controls", "on-screen-keyboard"],
+    "lacks": ["official-app"],
+    "notes": "Has a soft keyboard and per-game touch controls, but its README calls mobile support in v8 a work in progress."
+  },
+  "lastVerified": "2026-10-30"
+}

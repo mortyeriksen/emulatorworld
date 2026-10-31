@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Irem M72 core",
+  "systems": ["arcade"],
+  "description": "The MiSTer core for Irem's M72 and M84 arcade boards, running games such as R-Type, Image Fight and Hammerin' Harry.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "active",
+  "authors": ["Martin Donlon"],
+  "lastVerified": "2026-10-31"
+}

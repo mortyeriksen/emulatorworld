@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "MiSTer Pi",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-jaguar", "atari-st", "bbc-micro", "c64", "dos", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive", "msx", "n64", "nes", "playstation", "sharp-mz-700", "snes", "vic-20", "zx-spectrum"],
+  "description": "A low-cost FPGA board from Retro Remake that is compatible with the DE10-Nano used by the MiSTer project. It is sold in production batches, bundled with SDRAM and, in larger packs, an analog I/O board and USB hub.",
+  "manufacturer": "Retro Remake",
+  "released": 2024,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "available",
+  "website": "https://retroremake.co/",
+  "lastVerified": "2026-10-31"
+}

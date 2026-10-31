@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "THEC64",
+  "systems": ["c64", "vic-20"],
+  "description": "A full-size Commodore 64 replica with a working keyboard. Its emulator can switch between C64 and VIC-20 modes.",
+  "manufacturer": "Retro Games Ltd",
+  "released": 2019,
+  "technology": "software-emulation",
+  "formFactor": "full-size",
+  "includedGames": 64,
+  "originalMedia": false,
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 109.99,
+    "currency": "GBP",
+    "notes": "UK launch price."
+  },
+  "website": "https://retrogames.biz/products/thec64/",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "thec64.jpg",
+    "credit": "M.Strohmeier",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_C64.jpeg"
+  }
+}

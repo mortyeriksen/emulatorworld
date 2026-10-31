@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "GBA core",
+  "systems": ["game-boy-advance"],
+  "description": "The MiSTer core for the Game Boy Advance.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/GBA_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

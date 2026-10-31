@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "MiST",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-st", "bbc-micro", "c64", "game-boy", "mega-drive", "nes", "snes", "vic-20", "zx-spectrum"],
+  "description": "An FPGA board designed by Till Harbaum to re-create the Amiga and Atari ST, later joined by many 8-bit computer, console and arcade cores. It loads software from an SD card and has analog video output.",
+  "manufacturer": "Lotharek",
+  "released": 2013,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["analog-video"],
+  "status": "available",
+  "price": {
+    "amount": 190,
+    "currency": "EUR",
+    "notes": "Price at Lotharek's shop in Poland in June 2013 with a metal case, plus shipping, as reported by amiga-news. A revised MiST 1.6 followed in 2025."
+  },
+  "website": "https://github.com/mist-devel/mist-board/wiki",
+  "lastVerified": "2026-10-31"
+}

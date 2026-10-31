@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Jaguar core",
+  "systems": ["atari-jaguar"],
+  "description": "The MiSTer core for the Atari Jaguar.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/Jaguar_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

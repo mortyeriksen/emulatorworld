@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ArcEm",
+  "systems": ["acorn-archimedes"],
+  "description": "A portable open-source Archimedes emulator with builds for Windows, macOS, AmigaOS 4 and RISC OS, plus source for Unix/X11, and HostFS for sharing a host folder as a RISC OS drive. The last release was in 2017.",
+  "website": "https://arcem.sourceforge.net/",
+  "repository": "https://sourceforge.net/projects/arcem/",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "amiga", "other"],
+  "languages": ["C"],
+  "status": "inactive",
+  "mediaFormats": ["adf"],
+  "authors": ["The ArcEm team"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

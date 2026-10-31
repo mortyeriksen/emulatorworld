@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "1chipMSX",
+  "systems": ["msx"],
+  "description": "An FPGA re-implementation of an MSX2 with MSX-MUSIC and SCC+ sound, designed by ESE Artists' Factory and sold in Japan by D4 Enterprise. It has two cartridge slots and an SD card slot for disk images, but no floppy drive.",
+  "manufacturer": "D4 Enterprise",
+  "released": 2006,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "originalMedia": true,
+  "ownFiles": true,
+  "outputs": ["analog-video"],
+  "status": "discontinued",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "1chipmsx.jpg",
+    "credit": "Grauw (Dutch Wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1chipMSX_(White_background).jpg"
+  }
+}

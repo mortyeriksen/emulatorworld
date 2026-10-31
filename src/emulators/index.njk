@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: All emulators
+eleventyComputed:
+  description: "Browse {{ emulators | length }} emulators for {{ systems | length }} classic computers and consoles. Filter by system, platform, license, features, input and mobile support."
+permalink: /emulators/
+---
+<section class="section catalog">
+  <div class="wrap">
+    <h1 class="catalog__title">Emulators</h1>
+    {% set list = emulators %}{% set showSystemFilter = true %}{% set defaultStatus = "active" %}
+    {% include "browser.njk" %}
+  </div>
+</section>

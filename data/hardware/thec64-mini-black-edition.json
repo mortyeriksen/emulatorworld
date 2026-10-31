@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "THEC64 Mini Black Edition",
+  "systems": ["c64"],
+  "description": "A black version of the half-size THEC64 Mini that ships with 25 modern C64 games instead of classic titles. Like the original, it loads your own programs from a USB stick.",
+  "manufacturer": "Retro Games Ltd",
+  "released": 2025,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 25,
+  "originalMedia": false,
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 89.99,
+    "currency": "GBP",
+    "notes": "UK launch price, 24 October 2025."
+  },
+  "website": "https://retrogames.biz/products/thec64-mini-black/",
+  "lastVerified": "2026-10-31"
+}

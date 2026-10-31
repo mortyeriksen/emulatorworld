@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "ZX Spectrum core",
+  "systems": ["zx-spectrum"],
+  "description": "The MiSTer core for the ZX Spectrum family.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/ZX-Spectrum_MISTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "C64 Forever",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "freezer"]},
+    "vic-20"
+  ],
+  "description": "Cloanto's Windows distribution built on VICE, with an integrated player, title editor and single-file RP9 packaging, legal ROMs for the C64 and other Commodore 8-bit machines, and over 200 preinstalled games and demos.",
+  "website": "https://www.c64forever.com/",
+  "licenseType": "commercial",
+  "license": "Proprietary",
+  "platforms": ["windows"],
+  "status": "active",
+  "features": ["save-states"],
+  "requiresSystemRoms": false,
+  "basedOn": "vice",
+  "authors": ["Cloanto"],
+  "peripherals": ["printer", "modem", "ram-expansion"],
+  "input": ["gamepad", "touch-controls", "mouse", "keyboard-overlay"],
+  "firmware": "licensed-bundled",
+  "architectures": ["x86", "x86-64"],
+  "mediaFormats": ["d64", "t64", "prg"],
+  "models": ["C64", "MAX Machine"],
+  "price": {
+    "amount": 9.95,
+    "currency": "USD",
+    "freeTier": true,
+    "notes": "(Plus Edition; the free Express Edition has limited features)"
+  },
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "download": "https://www.c64forever.com/download/"
+  }
+}

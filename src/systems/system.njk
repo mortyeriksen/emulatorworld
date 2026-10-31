@@ -1,0 +1,110 @@
+---
+layout: base.njk
+pagination:
+  data: systems
+  size: 1
+  addAllPagesToCollections: true
+  alias: system
+permalink: "/systems/{{ system.id }}/"
+eleventyComputed:
+  title: "{{ system.name }} emulators compared"
+  description: "Compare {{ emulators | whereIncludes('systems', system.id) | length }} {{ system.name }} emulators side by side: accuracy, features, platforms and mobile support, plus FPGA cores and hardware."
+  ogImageAlt: "{{ system.name }}"
+---
+{% set list = emulators | whereIncludes("systems", system.id) %}
+<section class="page-head" style="--accent: {{ system.accentColor or 'var(--brand)' }}">
+  <div class="wrap page-head__split">
+    <div>
+    <p class="crumbs mono"><a href="/systems/">Systems</a> /</p>
+    <h1>{{ system.name }} emulators</h1>
+    {% if system.aliases %}<p class="muted">Also known as {{ system.aliases | join(", ") }}</p>{% endif %}
+    <p class="lede">{{ system.description }}</p>
+    <dl class="facts facts--inline">
+      <div><dt>Manufacturer</dt><dd>{{ system.manufacturer }}</dd></div>
+      <div><dt>{{ "Years" if system.discontinued else "Released" }}</dt><dd>{{ system.released }}{% if system.discontinued %}–{{ system.discontinued }}{% endif %}</dd></div>
+      {% if system.bits %}<div><dt>Generation</dt><dd>{{ system.bits }}-bit</dd></div>{% endif %}
+      {% if system.region %}<div><dt>Sold in</dt><dd>{{ system.region | join(", ") }}</dd></div>{% endif %}
+      {% if system.family %}{% set parent = systems | findBy("id", system.family) %}<div><dt>Family</dt><dd><a href="/systems/{{ parent.id }}/">{{ parent.name }}</a></dd></div>{% endif %}
+      {% set children = systems | where("family", system.id) %}{% if children | length %}<div><dt>Related</dt><dd>{% for c in children %}<a href="/systems/{{ c.id }}/">{{ c.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+      {% if system.cpu %}<div><dt>CPU</dt><dd>{{ system.cpu }}</dd></div>{% endif %}
+      {% if system.variants %}<div><dt>Models</dt><dd>{{ system.variants | join(", ") }}</dd></div>{% endif %}
+      {% if system.wikipedia %}<div><dt>More</dt><dd><a href="{{ system.wikipedia }}">Wikipedia</a></dd></div>{% endif %}
+    </dl>
+    </div>
+    {% if system.image %}
+    <figure class="system-photo">
+      <img src="{{ system.image.src }}" srcset="{{ system.image.srcset }}" sizes="(min-width: 900px) 420px, 100vw" width="{{ system.image.width }}" height="{{ system.image.height }}" alt="{{ system.name }}">
+      <figcaption class="credit">Photo: {{ system.image.credit }} · {{ system.image.license | licenseLink | safe }} · <a href="{{ system.image.source }}">source</a></figcaption>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {% set showSystemFilter = false %}
+    {% include "browser.njk" %}
+  </div>
+</section>
+{% if system.features %}
+{% set rated = [] %}{% for e in list %}{% for d in e.systemDetails %}{% if d.id == system.id and (d.features or d.lacks or d.partial) %}{% set rated = (rated.push(e), rated) %}{% endif %}{% endfor %}{% endfor %}
+{% if rated | length %}
+<section class="section" id="compare">
+  <div class="wrap">
+    <h2 class="section__title">Compare {{ system.shortName }} features</h2>
+    <div class="table-scroll">
+      <table class="compare">
+        <thead><tr><th scope="col">Feature</th>{% for e in rated %}<th scope="col"><a href="/emulators/{{ e.slug }}/">{{ e.name }}</a></th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for key, f in system.features %}
+          <tr><th scope="row" title="{{ f.description }}">{{ f.label }}</th>
+          {% for e in rated %}{% set d = e.systemDetails | findBy("id", system.id) %}
+            {%- if d.features and key in d.features %}<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only">Has it</span></td>
+            {%- elif d.partial and d.partial[key] %}<td class="partial" title="{{ d.partial[key] }}"><span aria-hidden="true">◐</span><span class="sr-only">Partly: {{ d.partial[key] }}</span></td>
+            {%- elif d.lacks and key in d.lacks %}<td class="lacks"><span aria-hidden="true">✗</span><span class="sr-only">Doesn't have it</span></td>
+            {%- else %}<td class="unknown"><span aria-hidden="true">?</span><span class="sr-only">Not known yet</span></td>{% endif %}
+          {% endfor %}</tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="legend small"><span class="yes">Has it</span> <span class="partial">Partly (hover for details)</span> <span class="lacks">Doesn't have it</span> <span class="unknown">Not known yet</span></p>
+    <p class="muted small">Only emulators with {{ system.shortName }} feature data are shown. Know the answer to a “?”? <a href="/contribute/#system-features">Fill it in</a>.</p>
+  </div>
+</section>
+{% endif %}
+{% endif %}
+{% set products = hardware | whereIncludes("systems", system.id) %}
+{% if products | length %}
+<section class="section" id="hardware">
+  <div class="wrap">
+    <h2 class="section__title">{{ system.shortName }} hardware</h2>
+    <p class="muted">Mini consoles and FPGA hardware that play {{ system.shortName }} software. <a href="/hardware/">About hardware</a></p>
+    <div class="emu-grid">
+      {% for hw in products %}{% include "hardware-card.njk" %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% set cores = fpga | whereIncludes("systems", system.id) %}
+{% if cores | length %}
+<section class="section" id="fpga">
+  <div class="wrap">
+    <h2 class="section__title">FPGA cores</h2>
+    <p class="muted">Hardware re-creations for FPGA boards such as MiSTer. <a href="/fpga/">What's an FPGA core?</a></p>
+    <ul class="plain-list">
+      {% for c in cores %}<li><a href="{{ c.repository or c.website }}">{{ c.name }}</a> <span class="muted">for {% for b in c.boards %}{{ b | label(labels.boards) }}{% if not loop.last %}, {% endif %}{% endfor %}</span> · {{ c.description }}</li>{% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+{% if system.mediaFormats %}
+<section class="section" id="formats">
+  <div class="wrap">
+    <h2 class="section__title">{{ system.shortName }} file formats</h2>
+    <table class="compare formats-table">
+      <thead><tr><th scope="col">Format</th><th scope="col">What it is</th></tr></thead>
+      <tbody>{% for ext, desc in system.mediaFormats %}<tr><td><code>.{{ ext }}</code></td><td>{{ desc }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+</section>
+{% endif %}

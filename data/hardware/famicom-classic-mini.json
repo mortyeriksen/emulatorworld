@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Nintendo Classic Mini Family Computer",
+  "systems": ["nes"],
+  "description": "Nintendo's miniature Famicom for Japan, about 60% of the original's size, with 30 built-in games. As on the original, its two controllers are wired to the console.",
+  "manufacturer": "Nintendo",
+  "released": 2016,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 30,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 5980,
+    "currency": "JPY",
+    "notes": "Japanese launch price, before consumption tax."
+  },
+  "website": "https://www.nintendo.co.jp/clv/index.html",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "famicom-classic-mini.jpg",
+    "credit": "MiNe",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_CLV-101_20170617.jpg"
+  }
+}

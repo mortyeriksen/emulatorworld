@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "B-em",
+  "systems": ["bbc-micro"],
+  "description": "A BBC Micro emulator originally written by Sarah Walker and now maintained by the Stardot community. It covers several BBC models along with a range of second processors.",
+  "website": "https://github.com/stardot/b-em",
+  "repository": "https://github.com/stardot/b-em",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "models": ["Model A", "Model B", "Model B+", "Master 128", "Master Compact"],
+  "mediaFormats": ["ssd", "dsd", "uef"],
+  "features": ["save-states"],
+  "input": ["gamepad", "mouse"],
+  "devTools": ["debugger", "trace-logger"],
+  "peripherals": ["hard-disk", "midi"],
+  "requiresSystemRoms": false,
+  "firmware": "original-bundled",
+  "authors": ["Sarah Walker", "Stardot community"],
+  "architectures": ["x86-64", "x86"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "b-em.png",
+    "credit": "B-em project",
+    "license": "GPL-2.0 (project repository)",
+    "source": "https://github.com/stardot/b-em/blob/master/docs/m5000sysg.png"
+  }
+}

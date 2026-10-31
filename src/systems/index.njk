@@ -1,0 +1,30 @@
+---
+layout: base.njk
+title: Systems
+eleventyComputed:
+  description: "The {{ systems | length }} classic computers and consoles we cover, from the Commodore 64 and Amiga to the NES and Mega Drive, each with its emulators, FPGA cores and hardware."
+permalink: /systems/
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Systems</h1>
+    <p class="lede">Home computers, consoles, handhelds and arcade machines. Pick one to compare its emulators side by side, and to find the FPGA cores and hardware that play its software.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <ul class="system-list">
+      {% for s in systems %}{% set count = emulators | whereIncludes("systems", s.id) | length %}
+      <li class="system-row" style="--accent: {{ s.accentColor or 'var(--brand)' }}">
+        {% if s.image %}<span class="system-row__img"><img src="{{ s.image.src }}" srcset="{{ s.image.srcset }}" sizes="220px" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="" loading="lazy" decoding="async"></span>{% endif %}
+        <div class="system-row__body">
+          <h2><a class="system-row__link" href="/systems/{{ s.id }}/">{{ s.name }}</a></h2>
+          <p class="mono muted">{{ s.manufacturer }} · {{ s.released }} · {{ s.type | label(labels.systemType) }}</p>
+          <p>{{ s.description }}</p>
+        </div>
+        <span class="system-row__count"><b>{{ count }}</b> emulator{{ "s" if count != 1 }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

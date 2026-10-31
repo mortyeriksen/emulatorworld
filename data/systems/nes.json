@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo Entertainment System",
+  "shortName": "NES",
+  "manufacturer": "Nintendo",
+  "type": "console",
+  "released": 1983,
+  "cpu": "Ricoh 2A03 (6502-based) @ 1.79 MHz (NTSC)",
+  "variants": ["Famicom", "NES", "Famicom Disk System", "AV Famicom", "NES-101"],
+  "bits": 8,
+  "aliases": ["Famicom"],
+  "description": "Nintendo's 8-bit console, launched as the Famicom in Japan in 1983. It revived the home console market after the 1983 crash and introduced Mario, Zelda and Metroid.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+  "accentColor": "#e4002b",
+  "mediaFormats": {
+    "nes": "iNES cartridge image",
+    "unf": "UNIF cartridge image",
+    "fds": "Famicom Disk System image",
+    "nsf": "NES music file"
+  },
+  "image": {
+    "file": "nes.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg"
+  }
+}

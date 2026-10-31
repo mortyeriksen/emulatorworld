@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Amiga Forever",
+  "systems": ["amiga"],
+  "description": "Cloanto's packaged Amiga distribution built on WinUAE, with officially licensed Kickstart ROMs and Workbench, preconfigured models and bundled games.",
+  "website": "https://www.amigaforever.com/",
+  "licenseType": "commercial",
+  "license": "Proprietary",
+  "platforms": ["windows"],
+  "status": "inactive",
+  "features": ["save-states"],
+  "input": ["gamepad", "touch-controls", "keyboard-overlay"],
+  "peripherals": ["hard-disk", "printer"],
+  "requiresSystemRoms": false,
+  "firmware": "licensed-bundled",
+  "basedOn": "winuae",
+  "authors": ["Cloanto"],
+  "price": {
+    "amount": 19.95,
+    "currency": "USD",
+    "notes": "Value Edition; Plus Edition $39.95, Premium Edition (DVDs) $59.95"
+  },
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

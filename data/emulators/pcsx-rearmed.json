@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PCSX-ReARMed",
+  "systems": ["playstation"],
+  "description": "A PCSX fork originally built for ARM handhelds, with a dynamic recompiler and NEON-optimised GPU. It runs most games without a BIOS through HLE, and a fork of it powers the PlayStation Classic.",
+  "website": "https://notaz.gp2x.de/pcsx_rearmed.php",
+  "repository": "https://github.com/notaz/pcsx_rearmed",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["raspberry-pi", "other"],
+  "languages": ["C"],
+  "status": "active",
+  "requiresSystemRoms": false,
+  "hleBios": true,
+  "libretroCore": "pcsx_rearmed",
+  "authors": ["notaz", "Ari64", "Exophase"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31"
+}

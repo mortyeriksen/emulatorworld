@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/frontend.schema.json",
+  "name": "ES-DE",
+  "kind": "launcher",
+  "description": "EmulationStation Desktop Edition: a controller-friendly game library that starts the right emulator for each system, with scraped artwork and themes.",
+  "website": "https://es-de.org/",
+  "repository": "https://gitlab.com/es-de/emulationstation-de",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "status": "active",
+  "authors": ["Leon Styhre"],
+  "lastVerified": "2026-10-30"
+}

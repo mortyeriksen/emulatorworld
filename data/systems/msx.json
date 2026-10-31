@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "MSX",
+  "shortName": "MSX",
+  "manufacturer": "ASCII Corporation and Microsoft",
+  "type": "computer",
+  "released": 1983,
+  "cpu": "Zilog Z80A @ 3.58 MHz (turbo R: R800 @ 7.16 MHz)",
+  "variants": ["MSX", "MSX2", "MSX2+", "MSX turbo R"],
+  "bits": 8,
+  "aliases": ["MSX1"],
+  "description": "A shared home computer standard from ASCII and Microsoft, built by Sony, Panasonic, Philips, Yamaha and many other makers. It was big in Japan, Europe and South America and is home to Konami classics such as Metal Gear and Nemesis.",
+  "wikipedia": "https://en.wikipedia.org/wiki/MSX",
+  "accentColor": "#a0336b",
+  "mediaFormats": {
+    "rom": "Cartridge image",
+    "dsk": "Disk image",
+    "dmk": "Disk image with low-level track data",
+    "cas": "Cassette image",
+    "wav": "Audio recording of a cassette"
+  },
+  "features": {
+    "scc": {
+      "label": "Konami SCC sound",
+      "description": "The wavetable sound chip in Konami cartridges such as Nemesis 2 and Space Manbow."
+    },
+    "msx-music": {
+      "label": "MSX-MUSIC / FM-PAC",
+      "description": "Yamaha YM2413 FM sound, built into later Japanese machines and sold as the FM-PAC cartridge."
+    },
+    "msx-audio": {
+      "label": "MSX-AUDIO",
+      "description": "Yamaha Y8950 FM sound cartridges, such as the Philips Music Module."
+    },
+    "v9990": {
+      "label": "V9990 / GFX9000",
+      "description": "The V9990 video chip on the GFX9000 cartridge, used by a small set of later games and demos."
+    }
+  },
+  "image": {
+    "file": "msx.jpg",
+    "credit": "Doppelgangland, retouched by Ubcule",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sony_HitBit_HB-10P_(White_Background).jpg"
+  }
+}

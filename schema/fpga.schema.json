@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emulatorworld.org/schema/fpga.schema.json",
+  "title": "FPGA core",
+  "description": "A hardware re-creation of a system for an FPGA board such as MiSTer. The file name is the slug.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "systems",
+    "description",
+    "boards",
+    "licenseType",
+    "status"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "systems": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 300,
+      "description": "One or two neutral sentences on what makes this emulator distinct. No marketing copy."
+    },
+    "boards": {
+      "description": "FPGA boards it runs on.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "mister",
+          "analogue-pocket",
+          "mars",
+          "mist",
+          "sidi"
+        ]
+      }
+    },
+    "website": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://"
+    },
+    "repository": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Source code location. GitHub repositories get star counts and last-activity dates on the website."
+    },
+    "licenseType": {
+      "enum": [
+        "open-source",
+        "source-available",
+        "freeware",
+        "shareware",
+        "commercial"
+      ],
+      "description": "open-source: OSI-approved license. source-available: code is public but the license restricts use (e.g. non-commercial)."
+    },
+    "license": {
+      "type": "string",
+      "description": "SPDX identifier for open-source projects (e.g. \"GPL-2.0-or-later\"), otherwise a short name, e.g. \"Snes9x License (non-commercial)\"."
+    },
+    "status": {
+      "enum": [
+        "active",
+        "inactive",
+        "discontinued"
+      ],
+      "description": "active: releases or commits in the last 12 months. inactive: no visible activity for over a year. discontinued: officially ended."
+    },
+    "accuracy": {
+      "enum": [
+        "cycle-exact",
+        "high",
+        "moderate",
+        "basic"
+      ]
+    },
+    "requires": {
+      "description": "Extra hardware it needs beyond the base board.",
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "sdram",
+          "dual-sdram",
+          "io-board",
+          "usb-hub"
+        ]
+      }
+    },
+    "models": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Machine models it emulates, from the variants lists of its systems."
+    },
+    "mediaFormats": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+$"
+      },
+      "description": "File extensions it opens, from the mediaFormats lists of its systems."
+    },
+    "authors": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Main authors, team or company."
+    },
+    "links": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "download": {
+          "type": "string",
+          "format": "uri"
+        },
+        "documentation": {
+          "type": "string",
+          "format": "uri"
+        },
+        "forum": {
+          "type": "string",
+          "format": "uri"
+        },
+        "discord": {
+          "type": "string",
+          "format": "uri"
+        },
+        "mastodon": {
+          "type": "string",
+          "format": "uri"
+        },
+        "funding": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "latestRelease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "date"
+      ],
+      "description": "Latest release. Filled in automatically from GitHub releases at build time; set it by hand only for projects not on GitHub.",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "lastVerified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "When a person last checked this entry against its sources (YYYY-MM-DD)."
+    },
+    "screenshot": {
+      "$ref": "#/$defs/image"
+    }
+  },
+  "$defs": {
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "credit",
+        "license",
+        "source"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\.(png|jpg|webp)$",
+          "description": "File name in data/images/<kind>/, named after the entry, e.g. vice.png."
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Who made the image."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Must start with a free license, e.g. \"CC BY-SA 4.0\", \"Public domain\" or \"GPL-2.0 (project repository)\". Only freely licensed images are accepted."
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where the image came from, so the license can be checked."
+        }
+      }
+    }
+  }
+}

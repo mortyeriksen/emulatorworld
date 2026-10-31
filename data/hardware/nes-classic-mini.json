@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "NES Classic Mini",
+  "systems": ["nes"],
+  "description": "Nintendo's miniature NES with 30 built-in games. Sold as the NES Classic Edition in North America and the Nintendo Classic Mini in Europe.",
+  "manufacturer": "Nintendo",
+  "released": 2016,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 30,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 59.99,
+    "currency": "USD",
+    "notes": "US launch price. This model was not sold in Japan, where Nintendo released a Famicom-styled version instead."
+  },
+  "website": "https://www.nintendo.com/en-gb/Misc-/Nintendo-Classic-Mini-Nintendo-Entertainment-System/Nintendo-Classic-Mini-Nintendo-Entertainment-System-1124287.html",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "nes-classic-mini.jpg",
+    "credit": "DemonDays64",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NES_Classic_Edition_front_right_corner_view.jpg"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "mz700-js",
+  "systems": ["sharp-mz-700"],
+  "description": "A JavaScript MZ-700 emulator that runs in the browser, with register and memory views and a built-in Z80 assembler.",
+  "website": "https://takamin.github.io/mz700-js/emu.html",
+  "repository": "https://github.com/takamin/mz700-js",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["browser"],
+  "languages": ["TypeScript"],
+  "status": "inactive",
+  "firstRelease": 2016,
+  "input": ["keyboard-overlay"],
+  "requiresSystemRoms": false,
+  "authors": ["takamin"],
+  "devTools": ["debugger", "disassembler"],
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["mzt"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser", "on-screen-keyboard"],
+    "lacks": ["official-app", "touch-controls", "gamepad", "installable", "offline"],
+    "notes": "Tablets get a screen keyboard and controls, but on phones the control panel never appears, so there is no way to type."
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "mz700-js.png",
+    "credit": "Emulator World (captured from takamin.github.io)",
+    "license": "MIT (screenshot of the project's own web build)",
+    "source": "https://takamin.github.io/mz700-js/emu.html"
+  }
+}

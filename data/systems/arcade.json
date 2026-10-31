@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Arcade machines",
+  "shortName": "Arcade",
+  "manufacturer": "Various",
+  "type": "arcade",
+  "released": 1971,
+  "description": "Coin-operated video games, from Computer Space and Pong in the early 1970s to 3D boards of the 1990s and later. Most used custom hardware for each game or family of games, which is why arcade emulators cover thousands of boards.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arcade_video_game",
+  "accentColor": "#e84393",
+  "mediaFormats": {
+    "zip": "ROM set",
+    "7z": "ROM set",
+    "chd": "Hard disk, CD or laserdisc image"
+  },
+  "image": {
+    "file": "arcade.jpg",
+    "credit": "Chris Rand",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Signed_Pong_Cabinet.jpg"
+  }
+}

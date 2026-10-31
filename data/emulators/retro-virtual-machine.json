@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Retro Virtual Machine",
+  "systems": [
+    "zx-spectrum",
+    "amstrad-cpc",
+    {"id": "msx", "notes": "MSX1 only, PAL and NTSC."}
+  ],
+  "description": "A polished emulator for the ZX Spectrum, Amstrad CPC (including the Plus range and GX4000), MSX-1, ColecoVision, SG-1000 and Master System, with a modern interface and display effects. Version 2.0, still offered for developers, has an integrated debugger.",
+  "website": "https://retrovirtualmachine.org/",
+  "licenseType": "freeware",
+  "license": "Freeware",
+  "platforms": ["windows", "macos", "linux", "raspberry-pi"],
+  "status": "inactive",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward"],
+  "requiresSystemRoms": false,
+  "authors": ["Juan Carlos González Amestoy"],
+  "devTools": ["debugger"],
+  "input": ["gamepad"],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

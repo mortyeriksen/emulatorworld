@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "openMSX",
+  "systems": [
+    {"id": "msx", "features": ["scc", "msx-music", "msx-audio", "v9990"]}
+  ],
+  "description": "An MSX emulator that aims for exact emulation of real machines, with configurations for hundreds of specific models and extensions. It ships with the free C-BIOS so it starts without original ROMs, and has a built-in debugger and Tcl scripting.",
+  "website": "https://openmsx.org/",
+  "repository": "https://github.com/openMSX/openMSX",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++", "Tcl"],
+  "status": "active",
+  "features": ["save-states", "rewind", "fast-forward", "recording"],
+  "requiresSystemRoms": false,
+  "authors": ["The openMSX Team"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "trace-logger", "scripting", "command-line"],
+  "firmware": "open-replacement-bundled",
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["rom", "dsk", "dmk", "cas", "wav"],
+  "models": ["MSX", "MSX2", "MSX2+", "MSX turbo R"],
+  "mobile": {
+    "support": "none",
+    "notes": "Android builds stopped after 0.15.0 (2018)."
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "documentation": "https://openmsx.org/manual/",
+    "download": "https://github.com/openMSX/openMSX/releases"
+  }
+}

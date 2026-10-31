@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Minimig AGA (MiST)",
+  "systems": ["amiga"],
+  "description": "The Minimig Amiga core for MiST, SiDi128 and other boards, with OCS, ECS and AGA chipsets, 68000 to 68020 CPUs and basic RTG graphics.",
+  "boards": ["mist", "sidi"],
+  "repository": "https://github.com/minimig-dev/MinimigAGA-MiST-TC64",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "status": "inactive",
+  "mediaFormats": ["adf", "hdf"],
+  "authors": ["Rok Krajnc", "Alastair M. Robinson", "Gyorgy Szombathelyi"],
+  "lastVerified": "2026-10-31"
+}

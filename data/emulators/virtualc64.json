@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "VirtualC64",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "freezer", "easyflash"], "lacks": ["hardware-sid", "drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+  ],
+  "description": "A native macOS C64 emulator with a Metal-based renderer, built-in debugger and snapshot browser. Its core is shared with the vc64web browser port.",
+  "website": "https://dirkwhoffmann.github.io/VirtualC64/",
+  "repository": "https://github.com/dirkwhoffmann/virtualc64",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["macos"],
+  "languages": ["C++", "Swift"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "crt-shaders"],
+  "input": ["gamepad", "mouse"],
+  "devTools": ["debugger", "memory-viewer", "disassembler"],
+  "peripherals": ["ram-expansion"],
+  "authors": ["Dirk W. Hoffmann"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["d64", "g64", "t64", "tap", "prg", "p00", "crt"]
+}

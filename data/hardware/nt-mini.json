@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Nt mini",
+  "systems": ["nes"],
+  "description": "An FPGA console for NES and Famicom cartridges with both HDMI and analog RGB output. A Nt mini Noir edition followed in 2020.",
+  "manufacturer": "Analogue",
+  "released": 2017,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "includedGames": 0,
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "discontinued",
+  "price": {
+    "amount": 449,
+    "currency": "USD",
+    "notes": "US dollar launch price on Analogue's own store."
+  },
+  "website": "https://www.analogue.co/nt-mini",
+  "lastVerified": "2026-10-30"
+}

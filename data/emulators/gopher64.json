@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "gopher64",
+  "systems": ["n64"],
+  "description": "A cross-platform N64 emulator written in Rust by the author of simple64, with netplay, upscaling, a CRT shader, CPU overclocking, cheats and RetroAchievements.",
+  "website": "https://gopher64.com/",
+  "repository": "https://github.com/gopher64/gopher64",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "languages": ["Rust"],
+  "status": "active",
+  "features": ["save-states", "netplay", "crt-shaders", "cheats", "achievements"],
+  "input": ["gamepad"],
+  "authors": ["loganmc10"],
+  "links": {
+    "documentation": "https://github.com/gopher64/gopher64/wiki",
+    "discord": "https://discord.gg/9RGXq8W8JQ"
+  },
+  "video": ["internal-resolution"],
+  "stores": [
+    {"store": "itch", "url": "https://loganmc10.itch.io/gopher64"},
+    {"store": "google-play", "url": "https://play.google.com/store/apps/details?id=io.github.gopher64.gopher64"},
+    {"store": "flathub", "url": "https://flathub.org/apps/io.github.gopher64.gopher64"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/cask/gopher64"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["z64", "n64", "v64"],
+  "retroAchievements": true,
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad", "landscape-layout", "installable", "offline"],
+    "lacks": ["mobile-browser", "portrait-layout"],
+    "notes": "Free Android app (Android 13+, Vulkan). Touch controls arrived in October 2026 and only show in landscape."
+  },
+  "lastVerified": "2026-10-30"
+}

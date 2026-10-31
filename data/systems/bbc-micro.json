@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Acorn BBC Micro",
+  "shortName": "BBC Micro",
+  "manufacturer": "Acorn Computers",
+  "type": "computer",
+  "released": 1981,
+  "cpu": "MOS 6502 @ 2 MHz",
+  "variants": ["Model A", "Model B", "Model B+", "Master 128", "Master Compact"],
+  "bits": 8,
+  "discontinued": 1994,
+  "aliases": ["BBC Model B"],
+  "description": "Built by Acorn for the BBC Computer Literacy Project, it filled British classrooms in the 1980s. Known for its fast BBC BASIC, expandability and games such as Elite and Repton.",
+  "wikipedia": "https://en.wikipedia.org/wiki/BBC_Micro",
+  "accentColor": "#b5651d",
+  "mediaFormats": {
+    "ssd": "Single-sided disk image",
+    "dsd": "Double-sided disk image",
+    "uef": "Tape image"
+  },
+  "image": {
+    "file": "bbc-micro.jpg",
+    "credit": "Stuart Brady; derivative work by Ubcule",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BBC_Micro_Front_Restored.jpg"
+  }
+}

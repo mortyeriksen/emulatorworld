@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Virtual Jaguar",
+  "systems": ["atari-jaguar"],
+  "description": "The long-running open-source Atari Jaguar emulator, built on David Raingeard's code, which descends from MAME's CoJag driver. The last release on its website is 2.1.2 from 2014; development continues in the libretro fork.",
+  "website": "https://icculus.org/virtualjaguar/",
+  "repository": "https://github.com/mirror/virtualjaguar",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "inactive",
+  "authors": ["David Raingeard", "James L. Hammons", "Niels Wagenaar"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "requiresSystemRoms": false,
+  "models": ["Jaguar"],
+  "mediaFormats": ["j64", "jag"],
+  "architectures": ["x86-64", "x86"]
+}

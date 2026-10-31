@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Commodore 64 Ultimate",
+  "systems": ["c64"],
+  "description": "An FPGA-based Commodore 64 in a breadbin case, built on a version of the Ultimate 64 Elite-II board, with ports for original cartridges, disk drives and tape decks.",
+  "manufacturer": "Commodore International Corporation",
+  "released": 2025,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "available",
+  "price": {
+    "amount": 299.99,
+    "currency": "USD",
+    "notes": "Starting price for the base edition on Commodore's own store."
+  },
+  "website": "https://www.commodore.net/computer/",
+  "lastVerified": "2026-10-30"
+}

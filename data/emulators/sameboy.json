@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "SameBoy",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "A highly accurate Game Boy and Game Boy Color emulator by Lior Halphon, with a native macOS interface, SDL and iOS versions and a powerful debugger.",
+  "website": "https://sameboy.github.io/",
+  "repository": "https://github.com/LIJI32/SameBoy",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["windows", "macos", "ios"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2016,
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "rewind", "fast-forward", "crt-shaders", "cheats"],
+  "requiresSystemRoms": false,
+  "libretroCore": "sameboy",
+  "authors": ["Lior Halphon"],
+  "devTools": ["debugger", "disassembler", "memory-viewer"],
+  "peripherals": ["printer"],
+  "input": ["gamepad"],
+  "firmware": "open-replacement-bundled",
+  "stores": [
+    {"store": "app-store", "url": "https://apps.apple.com/us/app/sameboy/id6496971295"}
+  ],
+  "mediaFormats": ["gb", "gbc"],
+  "models": ["Game Boy", "Game Boy Pocket", "Game Boy Light", "Super Game Boy"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["mobile-browser"],
+    "notes": "Free iOS app for iPhone and iPad with dedicated portrait and landscape layouts, controller support and Files integration."
+  },
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ZSNES",
+  "systems": ["snes"],
+  "description": "The SNES emulator that defined late-90s emulation, written largely in x86 assembly and known for its distinctive interface and early netplay. Long discontinued and inaccurate by today's standards.",
+  "website": "https://www.zsnes.com/old",
+  "repository": "https://sourceforge.net/projects/zsnes/",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "dos", "linux"],
+  "languages": ["Assembly", "C", "C++"],
+  "status": "discontinued",
+  "firstRelease": 1997,
+  "accuracy": "moderate",
+  "features": ["save-states", "fast-forward", "rewind", "cheats", "recording"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "authors": ["zsKnight", "_Demo_", "pagefault", "Nach", "grinvader"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "zsnes.png",
+    "credit": "ZSNES authors; screenshot by DarkEvil (French Wikipedia)",
+    "license": "GPL-2.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:ZSNES_Interface_Windows.png"
+  },
+  "mediaFormats": ["sfc", "smc", "bs"],
+  "links": {
+    "download": "https://www.zsnes.com/old/index.php?page=files"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Sega System 1 core",
+  "systems": ["arcade"],
+  "description": "The MiSTer core for Sega's System 1 arcade board, running games such as Wonder Boy, Flicky and Pitfall II.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/Arcade-SEGASYS1_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["MiSTer-X"],
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Mega Drive core",
+  "systems": ["mega-drive"],
+  "description": "The MiSTer core for the Sega Mega Drive and Genesis.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/MegaDrive_MiSTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "BizHawk",
+  "systems": [
+    "nes",
+    "snes",
+    "mega-drive",
+    "n64",
+    "atari-jaguar",
+    "game-boy",
+    "game-boy-color",
+    "game-boy-advance",
+    "amiga",
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "easyflash"], "lacks": ["multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
+    "zx-spectrum",
+    "dos",
+    "arcade",
+    {"id": "msx", "support": "partial", "notes": "Cartridge .rom files only."},
+    "playstation"
+  ],
+  "description": "A multi-system emulator built for tool-assisted speedruns, with frame-perfect input recording, memory tools and Lua scripting across dozens of cores.",
+  "website": "https://tasvideos.org/BizHawk",
+  "repository": "https://github.com/TASEmulators/BizHawk",
+  "licenseType": "open-source",
+  "license": "MIT (frontend; cores vary)",
+  "platforms": ["windows", "linux"],
+  "languages": ["C#"],
+  "status": "active",
+  "features": ["save-states", "rewind", "fast-forward", "recording", "cheats", "achievements"],
+  "input": ["gamepad"],
+  "devTools": ["debugger", "memory-viewer", "trace-logger", "scripting"],
+  "retroAchievements": true,
+  "authors": ["The BizHawk team"],
+  "architectures": ["x86-64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "bizhawk.png",
+    "credit": "YoshiRulz (EmuHawk running the GPL homebrew game µCity)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GBC_homebrew_on_GSE_in_EmuHawk.png"
+  }
+}

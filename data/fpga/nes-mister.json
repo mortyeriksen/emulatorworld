@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "NES core",
+  "systems": ["nes"],
+  "description": "The MiSTer core for the NES and Famicom, including the Famicom Disk System.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/NES_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

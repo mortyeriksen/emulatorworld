@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Game Boy core",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "The MiSTer core for the Game Boy and Game Boy Color.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/Gameboy_MiSTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Mesen CE",
+  "systems": ["nes", "snes", "game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "The community-maintained continuation of Mesen, run by the NESdev community, with the same multi-system cores and debugging tools.",
+  "website": "https://www.mesen.ca/",
+  "repository": "https://github.com/nesdev-org/MesenCE",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++", "C#"],
+  "status": "active",
+  "firstRelease": 2026,
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "rewind", "fast-forward", "run-ahead", "netplay", "crt-shaders", "recording", "cheats"],
+  "basedOn": "mesen",
+  "authors": ["NESdev community"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "profiler", "trace-logger", "scripting"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "onlinePlay": ["delay"],
+  "architectures": ["x86-64", "arm64"],
+  "mediaFormats": ["nes", "unf", "fds", "nsf", "sfc", "smc", "bs", "spc", "gb", "gbc", "gba"],
+  "models": ["Famicom", "NES", "Famicom Disk System", "Super Game Boy"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

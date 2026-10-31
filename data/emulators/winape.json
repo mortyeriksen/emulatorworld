@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "WinAPE",
+  "systems": ["amstrad-cpc"],
+  "description": "A Windows emulator for the CPC and CPC Plus range, best known among CPC developers for its built-in assembler and debugger.",
+  "website": "https://www.winape.net/",
+  "licenseType": "freeware",
+  "license": "Freeware",
+  "platforms": ["windows"],
+  "status": "inactive",
+  "accuracy": "high",
+  "features": ["save-states", "recording", "cheats"],
+  "input": ["gamepad"],
+  "devTools": ["debugger", "disassembler", "memory-viewer"],
+  "peripherals": ["printer"],
+  "requiresSystemRoms": false,
+  "authors": ["Richard Wilson"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "models": ["CPC464", "CPC664", "CPC6128", "464 Plus", "6128 Plus"],
+  "mediaFormats": ["dsk", "cdt", "sna", "cpr"],
+  "links": {
+    "download": "https://www.winape.net/downloads",
+    "documentation": "https://www.winape.net/help/index.html",
+    "forum": "https://www.cpcwiki.eu/forum"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Amiberry",
+  "systems": ["amiga"],
+  "description": "An Amiga emulator built on the WinUAE core and tuned for ARM boards such as the Raspberry Pi, with builds for Linux, macOS, Windows, FreeBSD and Haiku.",
+  "website": "https://amiberry.com/",
+  "repository": "https://github.com/BlitterStudio/amiberry",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["linux", "macos", "windows", "raspberry-pi", "bsd", "other"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "models": ["A1000", "A500", "A500+", "A2000", "A600", "A1200", "A3000", "A4000"],
+  "mediaFormats": ["adf", "ipf", "dms", "adz", "hdf", "lha"],
+  "features": ["save-states", "fast-forward", "crt-shaders"],
+  "input": ["gamepad"],
+  "devTools": ["debugger"],
+  "peripherals": ["hard-disk"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "libretroCore": "amiberry",
+  "basedOn": "winuae",
+  "authors": ["Dimitris Panokostas"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/com.blitterstudio.amiberry"},
+    {"store": "homebrew", "url": "https://formulae.brew.sh/cask/amiberry"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

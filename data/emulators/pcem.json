@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PCem",
+  "systems": ["dos"],
+  "description": "A low-level emulator of specific PC motherboards and graphics cards from the IBM PC to the Pentium era. It is the project 86Box was forked from.",
+  "website": "https://pcem-emulator.co.uk/",
+  "repository": "https://github.com/sarah-walker-pcem/pcem",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "accuracy": "high",
+  "requiresSystemRoms": true,
+  "authors": ["Sarah Walker", "PCem contributors"],
+  "peripherals": ["hard-disk", "midi", "networking"],
+  "input": ["gamepad"],
+  "firmware": "original-required",
+  "mediaFormats": ["img", "iso", "vhd"],
+  "models": ["IBM PC 5150", "PC/XT", "PC/AT", "Tandy 1000", "386/486 clones", "Pentium-era PCs"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "pcem.png",
+    "credit": "IAmJefferson",
+    "license": "GPL-2.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:Screenshot_of_PCem_running_FreeDOS_1.0.png"
+  }
+}

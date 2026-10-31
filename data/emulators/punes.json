@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "puNES",
+  "systems": ["nes"],
+  "description": "An accurate NES/Famicom emulator and NSF player with very wide mapper and UNIF board support, shader presets, rewind, a cheat editor and a Qt interface.",
+  "website": "https://github.com/punesemu/puNES",
+  "repository": "https://github.com/punesemu/puNES",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "linux"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "accuracy": "high",
+  "features": ["save-states", "rewind", "fast-forward", "crt-shaders", "recording", "cheats"],
+  "authors": ["Fabio Cavallo (FHorse)"],
+  "input": ["gamepad", "light-gun", "keyboard-overlay"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/io.github.punesemu.puNES"}
+  ],
+  "architectures": ["x86-64", "x86"],
+  "mediaFormats": ["nes", "unf", "fds", "nsf"],
+  "models": ["Famicom", "NES", "Famicom Disk System"],
+  "uiLanguages": ["ar", "zh", "en", "fr", "de", "hu", "it", "pl", "pt", "ru", "es", "tr"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "punes.png",
+    "credit": "Gameposo",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PuNES_NTSC_main2.png"
+  }
+}

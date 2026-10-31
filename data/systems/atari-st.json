@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari ST",
+  "shortName": "Atari ST",
+  "manufacturer": "Atari Corporation",
+  "type": "computer",
+  "released": 1985,
+  "cpu": "Motorola 68000 @ 8 MHz",
+  "variants": ["520ST", "1040ST", "Mega ST", "STE", "Mega STE"],
+  "bits": 16,
+  "description": "A 16/32-bit home computer with the GEM desktop and built-in MIDI ports, which made it a fixture in music studios and home to a lively games and demo scene.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atari_ST",
+  "accentColor": "#3fa34d",
+  "mediaFormats": {
+    "st": "Raw disk image",
+    "msa": "Compressed disk image",
+    "stx": "Pasti disk image, keeps copy protection",
+    "ipf": "Preservation disk image",
+    "dim": "FastCopy disk image"
+  },
+  "image": {
+    "file": "atari-st.jpg",
+    "credit": "© Bill Bertram, 2006",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_1040STf.jpg"
+  }
+}

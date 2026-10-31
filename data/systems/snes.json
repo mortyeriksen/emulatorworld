@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Super Nintendo Entertainment System",
+  "shortName": "SNES",
+  "manufacturer": "Nintendo",
+  "type": "console",
+  "released": 1990,
+  "cpu": "Ricoh 5A22 (65C816-based) @ up to 3.58 MHz",
+  "variants": ["Super Famicom", "SNES", "SNS-101"],
+  "bits": 16,
+  "aliases": ["Super Famicom"],
+  "description": "Nintendo's 16-bit console, with Mode 7 scaling and rotation, a Sony-designed sound chip and enhancement chips like the Super FX inside the cartridges.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+  "accentColor": "#e9b949",
+  "mediaFormats": {
+    "sfc": "Cartridge image",
+    "smc": "Cartridge image with copier header",
+    "bs": "Satellaview image",
+    "spc": "SNES music file"
+  },
+  "image": {
+    "file": "snes.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.jpg"
+  }
+}

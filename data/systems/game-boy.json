@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo Game Boy",
+  "shortName": "Game Boy",
+  "manufacturer": "Nintendo",
+  "type": "handheld",
+  "released": 1989,
+  "cpu": "Sharp SM83 @ 4.19 MHz",
+  "variants": ["Game Boy", "Game Boy Pocket", "Game Boy Light", "Super Game Boy"],
+  "bits": 8,
+  "description": "Nintendo's monochrome handheld, which ran for hours on AA batteries and launched with Tetris. It popularised handheld gaming and later became home to Pokémon and a long-lived chiptune scene.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Game_Boy",
+  "accentColor": "#8bac0f",
+  "mediaFormats": {
+    "gb": "Cartridge image"
+  },
+  "image": {
+    "file": "game-boy.png",
+    "credit": "Evan-Amos; background removed by another Commons user",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.png"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA NES",
+  "systems": ["nes"],
+  "description": "A port of the MiSTer NES core to the Analogue Pocket, with the same mapper support except for VRC7 expansion audio.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/agg23/openfpga-NES",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["Adam Gastineau (agg23)"],
+  "lastVerified": "2026-10-31"
+}

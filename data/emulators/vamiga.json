@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "vAmiga",
+  "systems": ["amiga"],
+  "description": "A native macOS emulator of the Amiga 500, 1000 and 2000 that aims for cycle-exact accuracy, with a built-in debugger and a Metal renderer with CRT effects. Its core also powers vAmigaWeb.",
+  "website": "https://dirkwhoffmann.github.io/vAmiga/",
+  "repository": "https://github.com/dirkwhoffmann/vAmiga",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["macos"],
+  "languages": ["C++", "Swift"],
+  "status": "active",
+  "firstRelease": 2019,
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "crt-shaders", "recording"],
+  "requiresSystemRoms": false,
+  "authors": ["Dirk W. Hoffmann"],
+  "devTools": ["debugger"],
+  "peripherals": ["hard-disk", "ram-expansion"],
+  "input": ["gamepad", "mouse", "keyboard-overlay"],
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["adf", "dms", "hdf"],
+  "models": ["A500", "A1000", "A2000"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

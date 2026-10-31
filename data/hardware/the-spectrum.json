@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "The Spectrum",
+  "systems": ["zx-spectrum"],
+  "description": "A full-size ZX Spectrum replica with a working rubber-key keyboard, compatible with software for the 48K to 128K models.",
+  "manufacturer": "Retro Games Ltd",
+  "released": 2024,
+  "technology": "software-emulation",
+  "formFactor": "full-size",
+  "includedGames": 48,
+  "originalMedia": false,
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 89.99,
+    "currency": "GBP",
+    "notes": "UK launch price."
+  },
+  "website": "https://retrogames.biz/products/thespectrum/",
+  "lastVerified": "2026-10-30"
+}

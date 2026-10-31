@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "PocketCPC",
+  "systems": ["amstrad-cpc"],
+  "description": "An Amstrad CPC core for the Analogue Pocket, adapted from the MiSTer Amstrad core with AI assistance. Its author calls it an early release.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/stilvoid/PocketCPC",
+  "licenseType": "source-available",
+  "license": "Mixed; new files GPL-3.0-or-later",
+  "status": "active",
+  "models": ["CPC464", "CPC664", "CPC6128"],
+  "mediaFormats": ["dsk", "cdt", "sna"],
+  "authors": ["Steve Engledow"],
+  "lastVerified": "2026-10-31"
+}

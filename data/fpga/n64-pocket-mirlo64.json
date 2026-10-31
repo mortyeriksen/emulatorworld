@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "MIRLO 64",
+  "systems": ["n64"],
+  "description": "An N64 core written from scratch for the Analogue Pocket, with the RSP and RDP in hardware and a small runtime that loads the game. It is experimental and not every game works.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/tortugaveloz/MIRLO64",
+  "licenseType": "open-source",
+  "license": "Apache-2.0",
+  "status": "active",
+  "mediaFormats": ["z64"],
+  "authors": ["tortugaveloz"],
+  "lastVerified": "2026-10-31"
+}

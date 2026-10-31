@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "BeebEm",
+  "systems": ["bbc-micro"],
+  "description": "A BBC Micro and Master 128 emulator first written for Unix in 1994 by Dave Gilbert and later ported to Windows, where Chris Needham now maintains it. It runs most BBC software, including Elite and Exile.",
+  "website": "http://www.mkw.me.uk/beebem/",
+  "repository": "https://codeberg.org/chrisn/beebem-windows",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 1994,
+  "models": ["Model B", "Model B+", "Master 128"],
+  "mediaFormats": ["ssd", "dsd", "uef"],
+  "features": ["save-states", "recording"],
+  "input": ["gamepad", "mouse"],
+  "devTools": ["debugger", "disassembler"],
+  "peripherals": ["hard-disk", "printer", "networking"],
+  "requiresSystemRoms": false,
+  "firmware": "original-bundled",
+  "authors": ["Dave Gilbert", "Chris Needham"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

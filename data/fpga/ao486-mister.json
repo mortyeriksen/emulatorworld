@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "ao486 core",
+  "systems": ["dos"],
+  "description": "A 486-class PC on MiSTer, based on Aleksander Osman's ao486, running DOS and Windows 9x.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/ao486_MiSTer",
+  "licenseType": "open-source",
+  "license": "BSD-3-Clause (core); mixed",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "no$psx",
+  "systems": ["playstation"],
+  "description": "A PlayStation emulator and debugger by Martin Korth, the author of the widely used psx-spx hardware documentation. It includes its own BIOS clone, so no original BIOS is needed.",
+  "website": "https://problemkaputt.de/psx.htm",
+  "licenseType": "freeware",
+  "platforms": ["windows"],
+  "status": "active",
+  "requiresSystemRoms": false,
+  "authors": ["Martin Korth"],
+  "devTools": ["debugger", "disassembler", "profiler"],
+  "firmware": "open-replacement-bundled",
+  "hleBios": true,
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31"
+}

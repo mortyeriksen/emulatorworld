@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Steem Engine",
+  "systems": ["atari-st"],
+  "description": "The classic Atari ST/STE emulator for Windows and Linux. Development stopped in 2004 and the source was later released, forming the basis of Steem SSE.",
+  "website": "https://steem.atari.org/",
+  "repository": "https://github.com/steem-engine/steem-engine",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C++"],
+  "status": "discontinued",
+  "accuracy": "high",
+  "features": ["save-states", "fast-forward"],
+  "requiresSystemRoms": true,
+  "authors": ["Anthony Hayward", "Russell Hayward"],
+  "peripherals": ["hard-disk", "midi"],
+  "firmware": "original-required",
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

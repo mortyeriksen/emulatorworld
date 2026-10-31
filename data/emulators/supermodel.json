@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Supermodel",
+  "systems": ["arcade"],
+  "description": "An emulator for Sega's Model 3 arcade platform, running games such as Daytona USA 2, Scud Race, Fighting Vipers 2 and Star Wars Trilogy Arcade.",
+  "website": "https://github.com/trzy/Supermodel",
+  "repository": "https://github.com/trzy/Supermodel",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2011,
+  "features": ["save-states", "netplay"],
+  "authors": ["Bart Trzynadlowski", "The Supermodel Team"],
+  "mobile": {
+    "support": "none"
+  },
+  "links": {
+    "discord": "https://discord.gg/XDd7TMMUMz"
+  },
+  "video": ["internal-resolution", "widescreen-hacks"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "mediaFormats": ["zip"],
+  "lastVerified": "2026-10-30"
+}

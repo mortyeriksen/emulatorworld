@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "mz800emu",
+  "systems": ["sharp-mz-700"],
+  "description": "An open-source emulator for the Sharp MZ-800, MZ-700 and MZ-1500, built with SDL3 and Dear ImGui and including a debugger and disassembler.",
+  "website": "https://sourceforge.net/projects/mz800emu/",
+  "repository": "https://github.com/michalhucik/mz800emu",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C"],
+  "status": "active",
+  "features": ["save-states"],
+  "authors": ["Michal Hučík"],
+  "devTools": ["debugger", "memory-viewer", "disassembler"],
+  "peripherals": ["hard-disk", "ram-expansion"],
+  "input": ["keyboard-overlay"],
+  "mediaFormats": ["mzf", "mzt"],
+  "uiLanguages": ["cs", "de", "en", "es", "fr", "it", "ja", "nl", "pl", "sk", "uk"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

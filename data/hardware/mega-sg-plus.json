@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Mega Sg+",
+  "systems": ["mega-drive"],
+  "description": "Analogue's successor to the Mega Sg: an FPGA console for Mega Drive and Genesis cartridges with HDMI output and Bluetooth. A Master System cartridge adapter is included, and Mega-CD games need an original Mega-CD unit.",
+  "manufacturer": "Analogue",
+  "released": 2026,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "includedGames": 0,
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "upcoming",
+  "price": {
+    "amount": 219.99,
+    "currency": "USD",
+    "notes": "US dollar price on Analogue's own store. Announced 16 October 2026; pre-orders opened 19 October and units ship in December 2026."
+  },
+  "website": "https://www.analogue.co/mega-sg",
+  "lastVerified": "2026-10-31"
+}

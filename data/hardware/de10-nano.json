@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Terasic DE10-Nano",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-jaguar", "atari-st", "bbc-micro", "c64", "dos", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive", "n64", "nes", "sharp-mz-700", "snes", "vic-20", "zx-spectrum", "msx", "playstation"],
+  "description": "The Intel Cyclone V SoC development board that the MiSTer project is built on. Most MiSTer cores also need an add-on SDRAM board, and analog video needs an I/O board.",
+  "manufacturer": "Terasic",
+  "released": 2017,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 130,
+    "currency": "USD",
+    "notes": "Price on Terasic's product page in March 2017, $99 for academic buyers. Terasic listed it at $225 in October 2026."
+  },
+  "website": "https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=167&No=1046",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "de10-nano.jpg",
+    "credit": "sorgelig, MiSTer project (DE10-Nano with the MiSTer SDRAM and I/O boards)",
+    "license": "GPL-3.0 (project repository)",
+    "source": "https://github.com/MiSTer-devel/Main_MiSTer/blob/master/MiSTer.jpg"
+  }
+}

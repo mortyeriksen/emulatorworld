@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Analogue Amiga",
+  "systems": ["amiga"],
+  "description": "An Amiga core for the Analogue Pocket based on Minimig, with ECS and AGA chipsets, 68000 to 68020 CPUs and a RISC-V helper processor for floppy and hard disk access.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/Mazamars312/Analogue-Amiga",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "mediaFormats": ["adf", "hdf"],
+  "authors": ["Murray Aickin (Mazamars312)"],
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "simple64",
+  "systems": ["n64"],
+  "description": "An N64 emulator derived from Mupen64Plus with a streamlined interface. Its author archived it in February 2025 to focus on gopher64 and recommends gopher64 or RMG instead.",
+  "website": "https://github.com/simple64/simple64",
+  "repository": "https://github.com/simple64/simple64",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C", "C++"],
+  "status": "discontinued",
+  "basedOn": "mupen64plus",
+  "authors": ["loganmc10"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

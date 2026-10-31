@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "vAmigaWeb",
+  "systems": ["amiga"],
+  "description": "vAmiga compiled to WebAssembly. Runs in the browser and installs as a PWA, with touch controls for phones and tablets.",
+  "website": "https://vamigaweb.github.io/",
+  "repository": "https://github.com/vAmigaWeb/vAmigaWeb",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["browser"],
+  "languages": ["C++", "JavaScript"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward"],
+  "input": ["gamepad", "touch-controls", "mouse", "keyboard-overlay"],
+  "basedOn": "vamiga",
+  "authors": ["mithrendal", "Dirk W. Hoffmann"],
+  "mobile": {
+    "support": "full",
+    "features": ["mobile-browser", "touch-controls", "on-screen-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["official-app"],
+    "notes": "Installable web app that works offline, with a touch joystick, a touch mouse and an Amiga keyboard overlay."
+  },
+  "lastVerified": "2026-10-30",
+  "devTools": ["scripting"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["adf", "adz", "dms", "hdf"],
+  "architectures": ["wasm"]
+}

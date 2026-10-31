@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "TIKI-100_emul",
+  "systems": ["tiki-100"],
+  "description": "Asbjørn Djupdal's freeware emulator for the Tiki 100 Rev. C, with builds for Windows and AmigaOS and C source for Unix/X11. Last updated in 2001; commercial use is not permitted.",
+  "website": "http://www.djupdal.org/tiki/emulator/",
+  "repository": "http://www.djupdal.org/tiki/emulator/TIKI-100_emul_v1.1-src.tgz",
+  "licenseType": "source-available",
+  "license": "Freeware, non-commercial use only",
+  "platforms": ["windows", "amiga"],
+  "languages": ["C"],
+  "status": "inactive",
+  "firstRelease": 2000,
+  "requiresSystemRoms": false,
+  "authors": ["Asbjørn Djupdal"],
+  "peripherals": ["printer"],
+  "firmware": "original-bundled",
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

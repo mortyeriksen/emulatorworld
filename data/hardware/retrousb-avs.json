@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "RetroUSB AVS",
+  "systems": ["nes"],
+  "description": "An FPGA console with both NES and Famicom cartridge slots, four controller ports and 720p HDMI output. RetroUSB calls it the first FPGA NES console; it was discontinued in December 2025.",
+  "manufacturer": "RetroUSB",
+  "released": 2016,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "originalMedia": true,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 185,
+    "currency": "USD",
+    "notes": "US launch price, from press coverage at launch (Nintendo Life, 2016)."
+  },
+  "website": "https://www.retrousb.com/AVS",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "retrousb-avs.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:RetroUSB-AVS-Console-FL.jpg"
+  }
+}

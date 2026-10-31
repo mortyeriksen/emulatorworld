@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "vc64web",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "easyflash"], "lacks": ["hardware-sid", "drives-1571-1581", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+  ],
+  "description": "VirtualC64 compiled to WebAssembly. Runs in the browser and installs as a PWA on desktops, tablets and phones, with touch joystick support.",
+  "website": "https://vc64web.github.io/",
+  "repository": "https://github.com/vc64web/virtualc64web",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["browser"],
+  "languages": ["C++", "JavaScript"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward"],
+  "input": ["gamepad", "touch-controls", "mouse", "keyboard-overlay"],
+  "peripherals": ["ram-expansion"],
+  "basedOn": "virtualc64",
+  "authors": ["mithrendal", "Dirk W. Hoffmann"],
+  "mobile": {
+    "support": "full",
+    "features": ["mobile-browser", "touch-controls", "on-screen-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["official-app"],
+    "notes": "Installable web app that works offline, with a touch joystick, a touch mouse and a C64 keyboard overlay."
+  },
+  "lastVerified": "2026-10-30",
+  "devTools": ["scripting"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["d64", "g64", "t64", "tap", "prg", "crt"],
+  "architectures": ["wasm"],
+  "screenshot": {
+    "file": "vc64web.png",
+    "credit": "Emulator World (captured from vc64web.github.io, with the LGPL Open ROMs)",
+    "license": "GPL-3.0 (screenshot of the project's own web build)",
+    "source": "https://vc64web.github.io/"
+  }
+}

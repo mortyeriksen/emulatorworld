@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "SNES Classic Mini",
+  "systems": ["snes"],
+  "description": "Nintendo's miniature SNES with 21 built-in games, including the previously unreleased Star Fox 2. Sold as the Super NES Classic Edition in North America.",
+  "manufacturer": "Nintendo",
+  "released": 2017,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 21,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 79.99,
+    "currency": "USD",
+    "notes": "US launch price. This model was not sold in Japan, where Nintendo released a Super Famicom-styled version instead."
+  },
+  "website": "https://www.nintendo.com/en-gb/Misc-/Nintendo-Classic-Mini-Super-Nintendo-Entertainment-System/Nintendo-Classic-Mini-Super-Nintendo-Entertainment-System-1238330.html",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "snes-classic-mini.jpg",
+    "credit": "Uwe Reuter",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Classic_Mini_Super_Nintendo_Entertainment_System.jpg"
+  }
+}

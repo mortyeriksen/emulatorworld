@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/frontend.schema.json",
+  "name": "OpenEmu",
+  "kind": "frontend",
+  "description": "A native macOS frontend that runs its own emulator cores behind an iTunes-style game library.",
+  "website": "https://openemu.org/",
+  "repository": "https://github.com/OpenEmu/OpenEmu",
+  "licenseType": "open-source",
+  "license": "Mixed, see repository",
+  "platforms": ["macos"],
+  "status": "inactive",
+  "authors": ["The OpenEmu team"],
+  "lastVerified": "2026-10-31"
+}

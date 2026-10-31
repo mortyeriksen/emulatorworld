@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Clock Signal",
+  "systems": [
+    "amstrad-cpc",
+    "zx-spectrum",
+    "atari-st",
+    {"id": "amiga", "support": "partial"},
+    {"id": "dos", "support": "partial"},
+    {"id": "acorn-archimedes", "support": "partial"},
+    "vic-20",
+    "bbc-micro",
+    {"id": "msx", "notes": "MSX1 and MSX2."}
+  ],
+  "description": "A multi-machine emulator that aims to be invisible: open a disk or tape image and it picks the machine. The CPC, Spectrum and Atari ST are mature; Amiga and early PC support is less complete.",
+  "website": "https://github.com/TomHarte/CLK",
+  "repository": "https://github.com/TomHarte/CLK",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "high",
+  "features": ["crt-shaders"],
+  "authors": ["Thomas Harte"],
+  "input": ["gamepad"],
+  "stores": [
+    {"store": "snap", "url": "https://snapcraft.io/clock-signal"}
+  ],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

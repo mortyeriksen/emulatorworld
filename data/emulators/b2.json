@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "b2",
+  "systems": ["bbc-micro"],
+  "description": "Tom Seddon's emulator of the BBC Micro, BBC Master 128, Master Compact and Olivetti PC 128 S, with a separate debug build that adds a debugger for software development.",
+  "website": "https://github.com/tom-seddon/b2",
+  "repository": "https://github.com/tom-seddon/b2",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "macos"],
+  "languages": ["C++"],
+  "status": "active",
+  "models": ["Model B", "Model B+", "Master 128", "Master Compact"],
+  "mediaFormats": ["ssd", "dsd"],
+  "features": ["save-states", "recording"],
+  "input": ["gamepad", "mouse"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "trace-logger"],
+  "peripherals": ["hard-disk", "printer"],
+  "requiresSystemRoms": false,
+  "firmware": "original-bundled",
+  "libretroCore": "b2",
+  "authors": ["Tom Seddon"],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

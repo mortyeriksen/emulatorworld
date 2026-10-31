@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Commodore Amiga",
+  "shortName": "Amiga",
+  "manufacturer": "Commodore",
+  "type": "computer",
+  "released": 1985,
+  "cpu": "Motorola 68000 @ 7.09 MHz (PAL) / 7.16 MHz (NTSC)",
+  "variants": ["A1000", "A500", "A500+", "A2000", "A600", "A1200", "A3000", "A4000"],
+  "bits": 16,
+  "discontinued": 1996,
+  "description": "A multimedia computer far ahead of its time, with custom chips for graphics, sound and DMA. It defined the demoscene and a generation of games, music trackers and video work.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amiga",
+  "accentColor": "#3b7be0",
+  "mediaFormats": {
+    "adf": "Amiga disk image",
+    "ipf": "Preservation disk image, keeps copy protection",
+    "dms": "Compressed disk image",
+    "adz": "Gzipped disk image",
+    "hdf": "Hard disk image",
+    "lha": "Archive, often WHDLoad games"
+  },
+  "image": {
+    "file": "amiga.jpg",
+    "credit": "Bill Bertram",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Amiga500_system.jpg"
+  }
+}

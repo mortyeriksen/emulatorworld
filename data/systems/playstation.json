@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sony PlayStation",
+  "shortName": "PlayStation",
+  "manufacturer": "Sony Computer Entertainment",
+  "type": "console",
+  "released": 1994,
+  "cpu": "MIPS R3000A-compatible @ 33.87 MHz",
+  "variants": ["PlayStation", "PS one"],
+  "bits": 32,
+  "aliases": ["PS1", "PSX", "PSone", "PlayStation 1"],
+  "discontinued": 2006,
+  "description": "Sony's first console, a CD-based 3D machine that sold over 100 million units. Home of Final Fantasy VII, Metal Gear Solid, Gran Turismo and Resident Evil.",
+  "wikipedia": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+  "accentColor": "#0070d1",
+  "mediaFormats": {
+    "cue": "Cue sheet for a disc image",
+    "bin": "Raw disc image track",
+    "img": "Raw disc image",
+    "iso": "Single-track disc image",
+    "chd": "Compressed disc image (MAME CHD)",
+    "pbp": "PSP EBOOT disc image",
+    "ecm": "Disc image compressed with ECM",
+    "ccd": "CloneCD disc image",
+    "mds": "Media Descriptor disc image",
+    "toc": "cdrdao disc table of contents",
+    "m3u": "Playlist for multi-disc games",
+    "exe": "PS-X EXE program, mostly homebrew",
+    "psf": "PlayStation Sound Format music file"
+  },
+  "features": {
+    "pgxp": {
+      "label": "PGXP geometry correction",
+      "description": "Keeps sub-pixel vertex precision to stop wobbling polygons and warped textures."
+    },
+    "texture-filtering": {
+      "label": "Texture filtering",
+      "description": "Smooths the console's unfiltered textures with bilinear, xBR or similar filters."
+    },
+    "true-color": {
+      "label": "24-bit colour rendering",
+      "description": "Draws 3D graphics in full colour instead of dithered 15-bit colour."
+    },
+    "texture-replacement": {
+      "label": "Texture replacement",
+      "description": "Loads high-resolution texture packs in place of a game's own textures."
+    },
+    "memory-card-editor": {
+      "label": "Memory card management",
+      "description": "A built-in tool to copy, delete and import saves between memory card images."
+    },
+    "multitap": {
+      "label": "Multitap",
+      "description": "Up to eight controllers in games that support the Multitap adapter."
+    }
+  },
+  "image": {
+    "file": "playstation.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PSX-Console-wController.jpg"
+  }
+}

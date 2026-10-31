@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Ultimate 64",
+  "systems": ["c64"],
+  "description": "A replacement Commodore 64 motherboard that recreates the C64 in an FPGA and fits an original case. Later revisions are the Ultimate 64 Elite and Elite-II.",
+  "manufacturer": "Gideon's Logic",
+  "released": 2018,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "discontinued",
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "ultimate-64.jpg",
+    "credit": "Esprit01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ultimate64_Elite.jpg"
+  }
+}

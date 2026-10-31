@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "fMSX",
+  "systems": [
+    {"id": "msx", "features": ["scc", "msx-music"]}
+  ],
+  "description": "One of the oldest MSX emulators, developed by Marat Fayzullin since 1993. It emulates MSX, MSX2 and MSX2+ machines, and its source is available for non-commercial use.",
+  "website": "https://fms.komkon.org/fMSX/",
+  "repository": "https://fms.komkon.org/fMSX/fMSX60.zip",
+  "licenseType": "source-available",
+  "license": "fMSX license (non-commercial)",
+  "platforms": ["windows", "linux", "android"],
+  "languages": ["C"],
+  "status": "active",
+  "features": ["save-states", "netplay"],
+  "libretroCore": "fmsx",
+  "authors": ["Marat Fayzullin"],
+  "devTools": ["debugger"],
+  "input": ["gamepad", "mouse"],
+  "stores": [
+    {"store": "google-play", "url": "https://play.google.com/store/apps/details?id=com.fms.fmsx"}
+  ],
+  "mediaFormats": ["rom", "dsk", "cas"],
+  "models": ["MSX", "MSX2", "MSX2+"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad", "portrait-layout", "landscape-layout"],
+    "notes": "Free Android app with ads; fMSX Deluxe is the paid, ad-free version."
+  },
+  "lastVerified": "2026-10-31"
+}

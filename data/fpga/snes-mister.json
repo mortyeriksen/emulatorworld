@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "SNES core",
+  "systems": ["snes"],
+  "description": "The MiSTer core for the Super Nintendo, including many enhancement chips.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/SNES_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "blueMSX",
+  "systems": ["msx"],
+  "description": "A Windows MSX emulator that also covers the Spectravideo SVI, ColecoVision and Sega SG-1000. Development of the desktop version stopped years ago; the official site now hosts blueMSX Live, a browser port of its core.",
+  "website": "https://bluemsx.com/",
+  "repository": "https://sourceforge.net/projects/bluemsx/",
+  "licenseType": "open-source",
+  "license": "Zlib AND GPL-2.0",
+  "platforms": ["windows", "browser"],
+  "languages": ["C"],
+  "status": "inactive",
+  "features": ["save-states"],
+  "libretroCore": "bluemsx",
+  "authors": ["Daniel Vik"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser"],
+    "lacks": ["official-app"],
+    "notes": "blueMSX Live loads in a phone browser, but only in its desktop layout."
+  },
+  "lastVerified": "2026-10-31"
+}

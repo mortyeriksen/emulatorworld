@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "BlastEm",
+  "systems": ["mega-drive"],
+  "description": "A highly accurate Mega Drive/Genesis emulator that also covers the Sega CD, 32X, Master System and Game Gear. It was the first emulator to run the Titan Overdrive 2 demo properly and has an integrated debugger with GDB remote support.",
+  "website": "https://www.retrodev.com/blastem/",
+  "repository": "https://www.retrodev.com/repos/blastem",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux", "browser"],
+  "languages": ["C"],
+  "status": "active",
+  "accuracy": "high",
+  "features": ["save-states", "fast-forward", "crt-shaders", "recording"],
+  "libretroCore": "blastem",
+  "authors": ["Michael Pavone"],
+  "links": {
+    "download": "https://www.retrodev.com/blastem/downloads.html",
+    "discord": "https://discord.gg/wdhpQ6n"
+  },
+  "devTools": ["debugger", "scripting"],
+  "input": ["gamepad"],
+  "stores": [
+    {"store": "homebrew", "url": "https://formulae.brew.sh/formula/blastem"}
+  ],
+  "mediaFormats": ["md", "bin", "gen", "smd"],
+  "models": ["Mega Drive", "Genesis", "Mega-CD / Sega CD", "32X"],
+  "latestRelease": {
+    "version": "1.0.0",
+    "date": "2026-09-11"
+  },
+  "mobile": {
+    "support": "partial",
+    "features": ["gamepad"],
+    "lacks": ["official-app", "touch-controls", "installable", "offline"],
+    "notes": "Experimental web build with the desktop menu UI and no touch controls, so it needs a controller. It did not finish loading in our test."
+  },
+  "lastVerified": "2026-10-30"
+}

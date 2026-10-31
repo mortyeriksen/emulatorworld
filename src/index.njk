@@ -1,0 +1,46 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <div class="hero__stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <p class="eyebrow mono">READY.<span class="cursor" aria-hidden="true"></span></p>
+    <h1>Every emulator for every classic machine, in one place.</h1>
+    <p class="lede">A community-curated index of emulators for home computers and consoles. Compare them on the same attributes, then pick the right one for your hardware, OS and taste.</p>
+    {% set openCount = (emulators | where("licenseType", "open-source") | length) %}
+    <ul class="stats">
+      <li><a class="stat" href="/emulators/?status=any"><span class="stat__value">{{ emulators | length }}</span><span class="stat__label">Emulators</span></a></li>
+      <li><a class="stat" href="/systems/"><span class="stat__value">{{ systems | length }}</span><span class="stat__label">Systems</span></a></li>
+      <li><a class="stat" href="/emulators/?licenseType=open-source&amp;status=any"><span class="stat__value">{{ openCount }}</span><span class="stat__label">Open source</span></a></li>
+    </ul>
+    <p class="hero__cta">
+      <a class="button" href="/emulators/">Browse emulators</a>
+      <a class="button button--ghost" href="/contribute/">Submit an emulator</a>
+    </p>
+  </div>
+</section>
+
+<section class="section" id="systems">
+  <div class="wrap">
+    <h2 class="section__title">Systems</h2>
+    <ul class="system-grid">
+      {% for s in systems %}{% set count = emulators | whereIncludes("systems", s.id) | length %}
+      <li class="system-card" style="--accent: {{ s.accentColor or 'var(--brand)' }}">
+        <a href="/systems/{{ s.id }}/">
+          {% if s.image %}<img class="system-card__img" src="{{ s.image.src }}" srcset="{{ s.image.srcset }}" sizes="(min-width: 760px) 260px, 100vw" width="{{ s.image.width }}" height="{{ s.image.height }}" alt="{{ s.name }}" loading="lazy" decoding="async">{% endif %}
+          <span class="system-card__meta">{{ s.manufacturer }} · {{ s.released }}</span>
+          <span class="system-card__name">{{ s.name }}</span>
+          <span class="system-card__count">{{ count }} emulator{{ "s" if count != 1 }}</span>
+        </a>
+      </li>
+      {% endfor %}
+      <li class="system-card system-card--add">
+        <a href="/contribute/#add-a-system">
+          <span class="system-card__meta">Master System, PC Engine, Apple II, Atari 800…</span>
+          <span class="system-card__name">Add a system</span>
+          <span class="system-card__count">Help us add your favourite machine</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>

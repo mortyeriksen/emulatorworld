@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Apollo V4 Standalone",
+  "systems": ["amiga", "atari-st"],
+  "description": "An Amiga-compatible computer built around the Apollo 68080 CPU and SuperAGA chipset in an FPGA, with HDMI, USB and Ethernet. Later cores add an Atari ST mode that runs EmuTOS. The current model is the V4+.",
+  "manufacturer": "Apollo Team",
+  "released": 2019,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 549,
+    "currency": "EUR",
+    "notes": "Bundle price with case, power supply, keyboard and mouse at the Amiga34 show in Germany in September 2019, as reported by exec.pl."
+  },
+  "website": "https://www.apollo-computer.com/v4standalone.php",
+  "lastVerified": "2026-10-31"
+}

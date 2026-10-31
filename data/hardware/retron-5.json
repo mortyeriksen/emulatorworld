@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "RetroN 5",
+  "systems": ["nes", "snes", "mega-drive", "game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "A cartridge console from Hyperkin with slots for NES, Famicom, SNES, Super Famicom, Mega Drive and Game Boy cartridges, which it plays in software emulation over 720p HDMI, with save states and cheats.",
+  "manufacturer": "Hyperkin",
+  "released": 2014,
+  "technology": "software-emulation",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 99.99,
+    "currency": "USD",
+    "notes": "US list price at launch, from press reports. Hyperkin's site now gives an MSRP of $199.99."
+  },
+  "website": "https://hyperkin.com/products/hyperkin-retron-5-console-black",
+  "lastVerified": "2026-10-31",
+  "image": {
+    "file": "retron-5.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyperkin-Retron5-Console-01.jpg"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "SuperStation One",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-jaguar", "atari-st", "bbc-micro", "c64", "dos", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive", "msx", "n64", "nes", "playstation", "sharp-mz-700", "snes", "vic-20", "zx-spectrum"],
+  "description": "A MiSTer-compatible FPGA console from Retro Remake styled after the PSone, with ports for original PlayStation controllers and memory cards. It runs the MiSTer cores for other consoles and computers too.",
+  "manufacturer": "Retro Remake",
+  "released": 2025,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "available",
+  "price": {
+    "amount": 179.99,
+    "currency": "USD",
+    "notes": "Standard edition pre-order price in January 2025, from press reports; a limited Founders Edition cost $149.99. Retro Remake's 2026 batches cost $249."
+  },
+  "website": "https://retroremake.co/",
+  "lastVerified": "2026-10-31"
+}

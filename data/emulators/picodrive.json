@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PicoDrive",
+  "systems": ["mega-drive"],
+  "description": "A fast Sega emulator originally written for ARM handhelds, covering the Mega Drive, Mega-CD, 32X, Pico and Sega's 8-bit systems. It was the first to properly emulate Virtua Racing's SVP chip, and has official builds for many handhelds and consoles.",
+  "website": "https://github.com/irixxxx/picodrive",
+  "repository": "https://github.com/irixxxx/picodrive",
+  "licenseType": "source-available",
+  "license": "PicoDrive license (non-commercial)",
+  "platforms": ["windows", "other"],
+  "languages": ["C"],
+  "status": "active",
+  "features": ["save-states", "cheats"],
+  "libretroCore": "picodrive",
+  "authors": ["fDave", "notaz", "irixxxx"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "mediaFormats": ["md", "bin", "gen", "smd"],
+  "models": ["Mega Drive", "Genesis", "Mega-CD / Sega CD", "32X"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

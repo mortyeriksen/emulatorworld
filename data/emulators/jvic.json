@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "JVic",
+  "systems": ["vic-20"],
+  "description": "A VIC-20 emulator written in Java with libGDX, aimed mainly at the browser and mobile devices. It installs as a PWA, has a built-in games menu and can load programs straight from a URL.",
+  "website": "https://vic20.games/",
+  "repository": "https://github.com/lanceewing/jvic",
+  "licenseType": "source-available",
+  "license": "No license file (all rights reserved)",
+  "platforms": ["browser", "android"],
+  "languages": ["Java"],
+  "status": "active",
+  "features": ["fast-forward"],
+  "authors": ["Lance Ewing"],
+  "input": ["touch-controls", "keyboard-overlay"],
+  "mediaFormats": ["prg", "tap", "d64", "crt"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "mobile-browser", "touch-controls", "on-screen-keyboard", "portrait-layout", "landscape-layout", "installable"],
+    "lacks": ["gamepad"],
+    "notes": "Built for phones: an installable PWA with portrait and landscape layouts, a touch joystick and a VIC-20 keyboard. A signed APK is on GitHub."
+  },
+  "lastVerified": "2026-10-30"
+}

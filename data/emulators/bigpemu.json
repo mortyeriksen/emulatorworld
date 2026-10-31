@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "BigPEmu",
+  "systems": ["atari-jaguar"],
+  "description": "A free, closed-source Atari Jaguar emulator by Rich Whitehouse. It adds native rewind, saved states and input movies, network play for JagLink games and a scripting system for debugging and mods.",
+  "website": "https://www.richwhitehouse.com/jaguar/",
+  "licenseType": "freeware",
+  "platforms": ["windows", "linux", "ios"],
+  "status": "active",
+  "models": ["Jaguar", "Jaguar CD"],
+  "features": ["save-states", "rewind", "fast-forward", "netplay", "crt-shaders"],
+  "input": ["gamepad", "touch-controls"],
+  "devTools": ["scripting"],
+  "authors": ["Rich Whitehouse"],
+  "stores": [
+    {"store": "app-store", "url": "https://apps.apple.com/us/app/bigpemu/id6737359949"}
+  ],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["mobile-browser"],
+    "notes": "iOS app for iPhone and iPad with a customisable touch overlay and separate portrait and landscape profiles. There is no Android version."
+  },
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Acorn Archimedes",
+  "shortName": "Archimedes",
+  "manufacturer": "Acorn Computers",
+  "type": "computer",
+  "released": 1987,
+  "cpu": "Acorn ARM2 @ 8 MHz (later ARM3 and ARM250)",
+  "variants": ["A305", "A310", "A440", "A3000", "A540", "A5000", "A3010", "A3020", "A4000", "A4"],
+  "bits": 32,
+  "description": "Acorn's successor to the BBC Micro, built around Acorn's own ARM processor. Running Arthur and then RISC OS, it was a fast 32-bit machine popular in British schools.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+  "accentColor": "#2a9d8f",
+  "mediaFormats": {
+    "adf": "ADFS disk image",
+    "jfd": "Preservation disk image",
+    "hdf": "Hard disk image"
+  },
+  "image": {
+    "file": "acorn-archimedes.jpg",
+    "credit": "PaulVernon1974",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:AcornArchimedes-Wiki.jpg"
+  }
+}

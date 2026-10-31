@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "IBM PC & DOS compatibles",
+  "shortName": "DOS",
+  "manufacturer": "IBM and many others",
+  "type": "computer",
+  "released": 1981,
+  "cpu": "Intel 8088 @ 4.77 MHz (IBM PC 5150), later 286 to Pentium",
+  "variants": ["IBM PC 5150", "PC/XT", "PC/AT", "Tandy 1000", "386/486 clones", "Pentium-era PCs"],
+  "aliases": ["MS-DOS", "PC compatible"],
+  "description": "The IBM PC and its clones running MS-DOS and compatibles: home to CGA through SVGA graphics, AdLib and Sound Blaster music, and the shareware era of PC gaming.",
+  "wikipedia": "https://en.wikipedia.org/wiki/IBM_PC_compatible",
+  "accentColor": "#9aa3ad",
+  "mediaFormats": {
+    "img": "Floppy or hard disk image",
+    "ima": "Floppy disk image",
+    "iso": "CD-ROM image",
+    "cue": "CD image with audio tracks",
+    "vhd": "Virtual hard disk"
+  },
+  "image": {
+    "file": "dos.jpg",
+    "credit": "Boffy b",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IBM_PC_5150.jpg"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Rosalie's Mupen GUI",
+  "systems": ["n64"],
+  "description": "A Qt front end for Mupen64Plus with a ROM browser and netplay, distributed as a ready-to-run package for Windows and Linux.",
+  "website": "https://github.com/Rosalie241/RMG",
+  "repository": "https://github.com/Rosalie241/RMG",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2021,
+  "features": ["save-states", "netplay", "cheats"],
+  "basedOn": "mupen64plus",
+  "authors": ["Rosalie Wanders"],
+  "input": ["gamepad"],
+  "stores": [
+    {"store": "flathub", "url": "https://flathub.org/apps/com.github.Rosalie241.RMG"}
+  ],
+  "architectures": ["x86-64"],
+  "mediaFormats": ["z64", "n64", "v64", "ndd"],
+  "models": ["Nintendo 64", "64DD"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

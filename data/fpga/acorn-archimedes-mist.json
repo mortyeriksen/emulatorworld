@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Archimedes core (MiST)",
+  "systems": ["acorn-archimedes"],
+  "description": "Stephen J. Leary's Acorn Archimedes core for the MiST and SiDi boards.",
+  "boards": ["mist", "sidi"],
+  "repository": "https://github.com/mist-devel/archimedes",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "inactive",
+  "authors": ["Stephen J. Leary"],
+  "lastVerified": "2026-10-31"
+}

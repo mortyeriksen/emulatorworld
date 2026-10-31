@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Denise",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash"], "lacks": ["tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
+    "amiga"
+  ],
+  "description": "A cycle-accurate C64 and Amiga emulator with run-ahead for low input latency, rewind and integrated slang CRT shaders.",
+  "website": "https://deniseemu.sourceforge.io/",
+  "repository": "https://github.com/piciji/denise",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "rewind", "run-ahead", "fast-forward", "crt-shaders", "recording"],
+  "authors": ["PiCiJi"],
+  "mobile": {
+    "support": "none"
+  },
+  "links": {
+    "download": "https://sourceforge.net/projects/deniseemu/files/"
+  },
+  "devTools": ["debugger", "memory-viewer", "disassembler"],
+  "peripherals": ["hard-disk", "ram-expansion", "accelerator-cards"],
+  "video": ["vrr", "hdr", "black-frame-insertion"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "architectures": ["x86", "x86-64", "arm64"],
+  "mediaFormats": ["d64", "g64", "p64", "d71", "d81", "t64", "prg", "crt", "reu", "adf", "dms", "ipf", "hdf", "lha"],
+  "models": ["A1000", "A500", "A500+", "A600"],
+  "uiLanguages": ["en", "de", "fr", "es", "it", "hu", "ja", "eo"],
+  "lastVerified": "2026-10-30"
+}

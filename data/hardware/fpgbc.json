@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "FPGBC",
+  "systems": ["game-boy", "game-boy-color"],
+  "description": "An FPGA re-creation of the Game Boy Color from FunnyPlaying, sold as a DIY kit for a Game Boy Color-style shell or as an assembled console. It plays original cartridges on a built-in screen.",
+  "manufacturer": "FunnyPlaying",
+  "released": 2023,
+  "technology": "fpga",
+  "formFactor": "handheld",
+  "originalMedia": true,
+  "outputs": ["built-in-screen"],
+  "status": "available",
+  "price": {
+    "amount": 69.9,
+    "currency": "USD",
+    "notes": "Launch price of the kit on FunnyPlaying's own store, which prices in US dollars; the shell and buttons cost extra. The assembled FPGBC Console sells for $99."
+  },
+  "website": "https://funnyplaying.com/products/fpgbc-kit",
+  "lastVerified": "2026-10-31"
+}

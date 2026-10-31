@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "PlayStation core",
+  "systems": ["playstation"],
+  "description": "The MiSTer core for the Sony PlayStation, with save states, CUE/BIN and CHD support, multi-disc games, texture filtering, 24-bit rendering and widescreen modes. It needs an SDRAM module and an original BIOS file.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/PSX_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "active",
+  "requires": ["sdram"],
+  "mediaFormats": ["cue", "bin", "chd"],
+  "authors": ["Robert Peip"],
+  "lastVerified": "2026-10-31"
+}

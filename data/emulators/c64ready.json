@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "C64 READY.",
+  "systems": [
+    {"id": "c64", "features": ["true-drive", "pal", "sid-models", "multi-sid", "reu", "freezer", "easyflash", "tape-recordings", "tape-restoration", "sid-player", "assembly64"], "partial": {"drives-1571-1581": "Opens .d71 and .d81 disks at file level, without emulating the drive's own CPU"}, "lacks": ["ntsc", "hardware-sid"]}
+  ],
+  "description": "A browser-based PAL C64 emulator written in JavaScript, with reSID compiled to WebAssembly and a true 1541. Adds a Live Monitor that explains what the hardware is doing, tape recovery from .wav recordings and a 3D/VR \"Retro Vibes\" view.",
+  "website": "https://www.c64ready.com/",
+  "repository": "https://github.com/mortyeriksen/c64ready",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["browser"],
+  "languages": ["JavaScript", "Rust"],
+  "status": "active",
+  "firstRelease": 2026,
+  "accuracy": "high",
+  "features": ["save-states", "crt-shaders", "recording", "themes"],
+  "requiresSystemRoms": true,
+  "authors": ["Morten Eriksen"],
+  "links": {
+    "documentation": "https://www.c64ready.com/docs/"
+  },
+  "devTools": ["memory-viewer", "disassembler", "command-line"],
+  "peripherals": ["printer", "modem", "ram-expansion"],
+  "input": ["gamepad", "touch-controls", "mouse", "symbolic-keyboard", "native-keyboard"],
+  "firmware": "original-required",
+  "mediaFormats": ["d64", "g64", "nbz", "d71", "d81", "t64", "tap", "wav", "dmp", "prg", "crt", "reu", "sid"],
+  "models": ["C64", "C64C"],
+  "mobile": {
+    "support": "full",
+    "features": ["mobile-browser", "touch-controls", "native-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "lacks": ["official-app", "on-screen-keyboard"],
+    "notes": "Installable web app with portrait and landscape layouts, a touch joystick and the device's own keyboard for typing."
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "c64ready.png",
+    "credit": "Morten Eriksen",
+    "license": "GPL-3.0-or-later (project repository)",
+    "source": "https://github.com/mortyeriksen/c64ready/blob/main/public/screens/c64rdy-emulator-v7.png"
+  }
+}

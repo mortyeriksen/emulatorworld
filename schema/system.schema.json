@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://emulatorworld.org/schema/system.schema.json",
+  "title": "System",
+  "description": "A computer, console or other platform that emulators target. The file name (without .json) is the system id, e.g. c64.json -> \"c64\".",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "shortName",
+    "manufacturer",
+    "type",
+    "released",
+    "description"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Full name, e.g. \"Commodore 64\"."
+    },
+    "shortName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16,
+      "description": "Short label used on chips and filters, e.g. \"C64\"."
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 2
+    },
+    "type": {
+      "enum": [
+        "computer",
+        "console",
+        "handheld",
+        "arcade"
+      ]
+    },
+    "released": {
+      "type": "integer",
+      "minimum": 1950,
+      "maximum": 2100,
+      "description": "Year of first release."
+    },
+    "cpu": {
+      "type": "string",
+      "description": "Main CPU and clock speed."
+    },
+    "variants": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Models covered by this system entry."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 400
+    },
+    "wikipedia": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "accentColor": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "description": "Brand-ish colour used for this system on the website."
+    },
+    "aliases": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Other names people search for, e.g. \"Sega Genesis\"."
+    },
+    "discontinued": {
+      "type": "integer",
+      "minimum": 1950,
+      "maximum": 2100,
+      "description": "Year production ended."
+    },
+    "bits": {
+      "enum": [
+        8,
+        16,
+        32,
+        64
+      ],
+      "description": "The generation shorthand people browse by."
+    },
+    "family": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Id of the parent system, e.g. atari-st for the Falcon."
+    },
+    "region": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      },
+      "description": "Where it was mainly sold, for regional machines."
+    },
+    "mediaFormats": {
+      "type": "object",
+      "description": "Known file formats for this system: extension -> short description.",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 80
+      }
+    },
+    "features": {
+      "type": "object",
+      "description": "Features specific to this system that people choose emulators by (key -> label and description). Emulators tick them per system in systems[].features.",
+      "propertyNames": {
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 40
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 200
+          }
+        }
+      }
+    },
+    "image": {
+      "$ref": "#/$defs/image",
+      "description": "A photo of the machine. Put the file in data/images/systems/."
+    }
+  },
+  "$defs": {
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "credit",
+        "license",
+        "source"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*\\.(png|jpg|webp)$",
+          "description": "File name in data/images/<kind>/, named after the entry, e.g. vice.png."
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Who made the image."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Must start with a free license, e.g. \"CC BY-SA 4.0\", \"Public domain\" or \"GPL-2.0 (project repository)\". Only freely licensed images are accepted."
+        },
+        "source": {
+          "type": "string",
+          "format": "uri",
+          "description": "Where the image came from, so the license can be checked."
+        }
+      }
+    }
+  }
+}

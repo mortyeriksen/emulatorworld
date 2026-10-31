@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PCSX-Redux",
+  "systems": [
+    {"id": "playstation", "features": ["memory-card-editor"]}
+  ],
+  "description": "A PCSX fork aimed at PlayStation development and reverse engineering, with an extensive Dear ImGui debugger and Lua scripting. The project also maintains OpenBIOS, a free replacement BIOS.",
+  "website": "https://pcsx-redux.consoledev.net/",
+  "repository": "https://github.com/pcsx-redux/pcsx-redux",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "features": ["save-states"],
+  "authors": ["Nicolas Noble", "PCSX-Redux contributors"],
+  "devTools": ["debugger", "memory-viewer", "disassembler", "trace-logger", "scripting", "command-line"],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "documentation": "https://pcsx-redux.consoledev.net/",
+    "discord": "https://discord.gg/KG5uCqw"
+  }
+}

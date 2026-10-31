@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari Falcon030",
+  "shortName": "Falcon",
+  "manufacturer": "Atari Corporation",
+  "type": "computer",
+  "released": 1992,
+  "cpu": "Motorola 68030 @ 16 MHz, Motorola 56001 DSP @ 32 MHz",
+  "bits": 32,
+  "family": "atari-st",
+  "description": "Atari's last computer, a 68030 machine with a DSP, 16-bit audio and true-colour graphics. It was discontinued after about a year but kept a following among musicians and demo coders.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atari_Falcon",
+  "accentColor": "#5b6770",
+  "image": {
+    "file": "atari-falcon.jpg",
+    "credit": "LosHawlos",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari_Falcon_030_(white_bg).jpg"
+  }
+}

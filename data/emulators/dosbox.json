@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "DOSBox",
+  "systems": ["dos"],
+  "description": "The original DOS emulator that made running old PC games on modern systems easy. It emulates a DOS-era PC with Sound Blaster, AdLib and Gravis Ultrasound, and spawned many forks.",
+  "website": "https://www.dosbox.com/",
+  "repository": "https://sourceforge.net/projects/dosbox/",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos"],
+  "languages": ["C++"],
+  "status": "inactive",
+  "firstRelease": 2002,
+  "features": ["recording"],
+  "requiresSystemRoms": false,
+  "libretroCore": "dosbox_svn",
+  "authors": ["The DOSBox Team"],
+  "peripherals": ["midi", "networking", "modem"],
+  "input": ["gamepad", "mouse"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "dosbox.jpg",
+    "credit": "Rafael Siqueira Telles Vieira",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dosbox.jpg"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "VIC-20 core",
+  "systems": ["vic-20"],
+  "description": "The MiSTer core for the Commodore VIC-20.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/VIC20_MiSTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

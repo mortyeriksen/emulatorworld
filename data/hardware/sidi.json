@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "SiDi",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-st", "bbc-micro", "c64", "game-boy", "mega-drive", "nes", "snes", "vic-20", "zx-spectrum", "msx", "dos", "game-boy-color"],
+  "description": "A low-cost MiST-compatible FPGA board designed by Manuel Fernández Higueras, with a Cyclone IV FPGA, USB ports for controllers and VGA output. MiST cores are resynthesised for it.",
+  "manufacturer": "ManuFerHi",
+  "released": 2019,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["analog-video"],
+  "status": "discontinued",
+  "website": "https://github.com/ManuFerHi/SiDi-FPGA",
+  "lastVerified": "2026-10-31"
+}

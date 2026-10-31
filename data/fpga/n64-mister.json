@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "N64 core",
+  "systems": ["n64"],
+  "description": "The MiSTer core for the Nintendo 64.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/N64_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "authors": ["MiSTer-devel community"],
+  "lastVerified": "2026-10-30"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "86Box",
+  "systems": ["dos"],
+  "description": "A low-level emulator of real IBM PC-compatible motherboards, from the 8088 to the Pentium II era. It runs DOS, Windows 3.x/9x and OS/2 on period-correct hardware.",
+  "website": "https://86box.net/",
+  "repository": "https://github.com/86Box/86Box",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "accuracy": "high",
+  "models": ["IBM PC 5150", "PC/XT", "PC/AT", "Tandy 1000", "386/486 clones", "Pentium-era PCs"],
+  "mediaFormats": ["img", "ima", "iso", "cue", "vhd"],
+  "input": ["gamepad", "mouse"],
+  "peripherals": ["hard-disk", "midi", "printer", "networking"],
+  "requiresSystemRoms": true,
+  "firmware": "original-required",
+  "basedOn": "pcem",
+  "authors": ["The 86Box team"],
+  "architectures": ["x86-64", "arm64"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "86box.png",
+    "credit": "Raulshc",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:86Box_during_machine_boot.png"
+  }
+}

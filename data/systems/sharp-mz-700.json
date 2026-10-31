@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sharp MZ-700",
+  "shortName": "MZ-700",
+  "manufacturer": "Sharp",
+  "type": "computer",
+  "released": 1982,
+  "cpu": "Sharp LH0080A (Z80A) @ about 3.5 MHz",
+  "variants": ["MZ-711", "MZ-721", "MZ-731"],
+  "bits": 8,
+  "region": ["Japan", "Europe"],
+  "description": "A Z80 home computer from Sharp's MZ line, largely compatible with the MZ-80K. Like other MZ machines it loads its language from tape, and models could include a built-in cassette drive and plotter.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sharp_MZ",
+  "accentColor": "#3d5a80",
+  "mediaFormats": {
+    "mzt": "Tape image",
+    "mzf": "Tape file",
+    "m12": "Tape file"
+  },
+  "image": {
+    "file": "sharp-mz-700.jpg",
+    "credit": "Bilby",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sharp_MZ-700_(cropped).jpg"
+  }
+}

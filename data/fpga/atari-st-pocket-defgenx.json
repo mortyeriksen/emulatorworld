@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "openFPGA Atari ST",
+  "systems": ["atari-st"],
+  "description": "An Analogue Pocket port of MiSTery, Gyorgy Szombathelyi's Atari ST/STE core, with ST, STE and Mega STE modes. It is an early pre-release.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/defgenx/openfpga-AtariST",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "status": "active",
+  "mediaFormats": ["st"],
+  "authors": ["Alexandre Del Vecchio (defgenx)"],
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Exodus",
+  "systems": ["mega-drive"],
+  "description": "A Windows emulation platform with a modular, heavily synchronised design aimed at cycle-accurate Mega Drive emulation. It is known for its extensive CPU, graphics and audio debugging tools.",
+  "website": "http://www.exodusemulator.com/",
+  "repository": "https://github.com/RogerSanders/Exodus",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["windows"],
+  "languages": ["C++"],
+  "status": "inactive",
+  "firstRelease": 2013,
+  "features": ["save-states"],
+  "devTools": ["debugger", "disassembler"],
+  "authors": ["Roger Sanders"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30"
+}

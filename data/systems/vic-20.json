@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Commodore VIC-20",
+  "shortName": "VIC-20",
+  "manufacturer": "Commodore",
+  "type": "computer",
+  "released": 1980,
+  "cpu": "MOS 6502 @ 1.108 MHz (PAL) / 1.023 MHz (NTSC)",
+  "variants": ["VIC-1001", "VIC-20", "VC 20"],
+  "bits": 8,
+  "discontinued": 1985,
+  "description": "Commodore's first colour home computer and the first to sell a million units. Its 5 KB of RAM and 22-column screen were stretched with cartridges and memory expansions.",
+  "wikipedia": "https://en.wikipedia.org/wiki/VIC-20",
+  "accentColor": "#b08d57",
+  "mediaFormats": {
+    "prg": "Program file",
+    "tap": "Tape signal image",
+    "d64": "1541 disk image",
+    "crt": "Cartridge image"
+  },
+  "image": {
+    "file": "vic-20.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Commodore-VIC-20-FL.jpg"
+  }
+}

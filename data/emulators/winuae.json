@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "WinUAE",
+  "systems": ["amiga"],
+  "description": "The reference Amiga emulator for Windows. It covers every model from the A1000 to the A4000 and CD32, with cycle-exact chipset emulation, accelerator boards and RTG graphics cards.",
+  "website": "https://www.winuae.net/",
+  "repository": "https://github.com/tonioni/WinUAE",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["windows"],
+  "languages": ["C++", "C"],
+  "status": "active",
+  "accuracy": "cycle-exact",
+  "features": ["save-states", "fast-forward", "crt-shaders", "recording"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "devTools": ["debugger", "disassembler"],
+  "peripherals": ["hard-disk", "midi", "printer", "networking", "ram-expansion", "accelerator-cards"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "authors": ["Toni Wilen"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "winuae.png",
+    "credit": "Diceman (English Wikipedia)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amiga_decrunching.png"
+  },
+  "models": ["A1000", "A500", "A500+", "A2000", "A600", "A1200", "A3000", "A4000"],
+  "mediaFormats": ["adf", "ipf", "dms", "adz", "hdf", "lha"],
+  "architectures": ["x86-64", "x86"],
+  "links": {
+    "download": "https://www.winuae.net/download/",
+    "forum": "https://eab.abime.net/forumdisplay.php?f=5"
+  }
+}

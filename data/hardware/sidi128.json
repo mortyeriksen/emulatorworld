@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "SiDi128",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-st", "bbc-micro", "c64", "game-boy", "game-boy-advance", "mega-drive", "nes", "snes", "vic-20", "zx-spectrum", "msx", "playstation", "dos", "game-boy-color"],
+  "description": "The successor to the SiDi, a MiST-family FPGA board with a larger Cyclone 10 LP FPGA and two SDRAM chips, adding HDMI, optical audio and joystick ports.",
+  "manufacturer": "ManuFerHi",
+  "released": 2024,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "available",
+  "website": "https://manuferhi.com/p/sidi128",
+  "lastVerified": "2026-10-31"
+}

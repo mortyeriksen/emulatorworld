@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "ModRetro M64",
+  "systems": ["n64"],
+  "description": "An FPGA console for original Nintendo 64 cartridges and controllers, with HDMI output up to 4K, CRT-style filters and overclocking modes.",
+  "manufacturer": "ModRetro",
+  "released": 2026,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "price": {
+    "amount": 229.99,
+    "currency": "USD",
+    "notes": "US price on ModRetro's own store, where shipping began on 28 July 2026. The Trident controller costs $89.99 extra."
+  },
+  "website": "https://modretro.com/products/m64",
+  "lastVerified": "2026-10-31"
+}

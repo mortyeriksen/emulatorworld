@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "SkyEmu",
+  "systems": ["game-boy", "game-boy-color", "game-boy-advance"],
+  "description": "A low-level Game Boy, Game Boy Color, Game Boy Advance and DS emulator with highly accurate GBA emulation, long rewind and builds for desktop, mobile and the web.",
+  "website": "https://github.com/skylersaleh/SkyEmu",
+  "repository": "https://github.com/skylersaleh/SkyEmu",
+  "licenseType": "open-source",
+  "license": "MIT",
+  "platforms": ["windows", "macos", "linux", "bsd", "ios", "android", "browser"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2022,
+  "features": ["save-states", "rewind", "fast-forward", "cheats"],
+  "requiresSystemRoms": false,
+  "authors": ["Skyler Saleh"],
+  "links": {
+    "discord": "https://discord.gg/tnUEtmJgA5"
+  },
+  "devTools": ["debugger", "memory-viewer", "scripting"],
+  "input": ["gamepad", "touch-controls"],
+  "firmware": "open-replacement-bundled",
+  "mediaFormats": ["gb", "gbc", "gba"],
+  "uiLanguages": ["hy", "zh", "da", "nl", "en", "de", "el", "it", "pl", "ru"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "mobile-browser", "touch-controls", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "notes": "Installable web app with on-screen controls. APK and IPA builds are on GitHub, not in app stores, and iOS needs sideloading."
+  },
+  "lastVerified": "2026-10-30"
+}

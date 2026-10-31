@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Mega Drive Mini",
+  "systems": ["mega-drive"],
+  "description": "Sega's miniature Mega Drive, sold as the Genesis Mini in North America, with 42 games emulated by M2. The game selection differs between regions.",
+  "manufacturer": "Sega",
+  "released": 2019,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "includedGames": 42,
+  "originalMedia": false,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "discontinued",
+  "price": {
+    "amount": 6980,
+    "currency": "JPY",
+    "notes": "Japanese launch price, before consumption tax."
+  },
+  "lastVerified": "2026-10-30",
+  "image": {
+    "file": "mega-drive-mini.jpg",
+    "credit": "Verdel",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega_Mega_Drive_Mini.jpg"
+  }
+}

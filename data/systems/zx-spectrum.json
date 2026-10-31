@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sinclair ZX Spectrum",
+  "shortName": "Spectrum",
+  "manufacturer": "Sinclair Research",
+  "type": "computer",
+  "released": 1982,
+  "cpu": "Zilog Z80A @ 3.5 MHz",
+  "variants": ["16K", "48K", "Spectrum+", "128K", "+2", "+2A", "+3"],
+  "bits": 8,
+  "discontinued": 1992,
+  "aliases": ["Speccy"],
+  "description": "Sinclair's rubber-keyed home computer, which brought computing to millions of UK and European homes and launched a huge bedroom-coder games industry.",
+  "wikipedia": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+  "accentColor": "#00b3c7",
+  "mediaFormats": {
+    "tap": "Tape image",
+    "tzx": "Tape image, keeps turbo loaders",
+    "z80": "Snapshot",
+    "sna": "Snapshot",
+    "szx": "Snapshot",
+    "dsk": "+3 disk image",
+    "rzx": "Input recording"
+  },
+  "image": {
+    "file": "zx-spectrum.jpg",
+    "credit": "Bill Bertram",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg"
+  }
+}

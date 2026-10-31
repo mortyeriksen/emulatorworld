@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari Jaguar",
+  "shortName": "Jaguar",
+  "manufacturer": "Atari Corporation",
+  "type": "console",
+  "released": 1993,
+  "cpu": "Motorola 68000 @ 13.3 MHz, plus two custom RISC processors (Tom and Jerry) @ 26.6 MHz",
+  "variants": ["Jaguar", "Jaguar CD"],
+  "bits": 64,
+  "discontinued": 1996,
+  "description": "Atari's last home console, marketed as the first 64-bit system. Its multi-processor design was hard to program and it sold poorly, but it is remembered for Tempest 2000, Alien vs Predator and a lively homebrew scene.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atari_Jaguar",
+  "accentColor": "#c62828",
+  "mediaFormats": {
+    "j64": "Cartridge image",
+    "jag": "Program file",
+    "cdi": "Jaguar CD image"
+  },
+  "image": {
+    "file": "atari-jaguar.png",
+    "credit": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-Jaguar-Console-Set.png"
+  }
+}

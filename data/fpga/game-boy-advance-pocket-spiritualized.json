@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "Spiritualized GBA",
+  "systems": ["game-boy-advance"],
+  "description": "An Analogue Pocket core first released in July 2022 that plays Game Boy Advance ROMs, with link port and rumble support. It is distributed as binaries only.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/spiritualized1997/openFPGA-GBA",
+  "licenseType": "freeware",
+  "license": "Binary-only release, no source published",
+  "status": "inactive",
+  "authors": ["Spiritualized"],
+  "lastVerified": "2026-10-31"
+}

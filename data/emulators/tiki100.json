@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "TIKI-100 Emulator (RetroCoreLabs)",
+  "systems": ["tiki-100"],
+  "description": "A 2026 cross-platform continuation of TIKI-100_emul with an SDL2 front end, hard disk and Hayes-modem-over-TCP serial emulation, and a WebAssembly build that runs in the browser.",
+  "website": "https://retrocorelabs.github.io/tiki100/",
+  "repository": "https://github.com/RetroCoreLabs/tiki100",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "platforms": ["windows", "macos", "linux", "raspberry-pi", "browser"],
+  "languages": ["C"],
+  "status": "active",
+  "firstRelease": 2026,
+  "input": ["keyboard-overlay"],
+  "requiresSystemRoms": false,
+  "basedOn": "tiki-100-emul",
+  "authors": ["Ronny Hansen", "RetroCoreLabs"],
+  "peripherals": ["hard-disk", "modem", "printer"],
+  "firmware": "original-bundled",
+  "architectures": ["x86-64", "x86", "arm64", "arm32", "wasm"],
+  "mobile": {
+    "support": "partial",
+    "features": ["mobile-browser", "on-screen-keyboard"],
+    "lacks": ["official-app", "touch-controls", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
+    "notes": "Runs in a phone browser, with a TIKI-100 virtual keyboard, but the desktop window layout overflows the screen."
+  },
+  "lastVerified": "2026-10-30"
+}

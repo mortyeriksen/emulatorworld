@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "jsbeeb",
+  "systems": ["bbc-micro"],
+  "description": "Matt Godbolt's JavaScript emulator of the BBC Micro Model B and Master 128, derived from B-em. It runs in the browser and as an Electron desktop app, with a debugger, save states and rewind.",
+  "website": "https://bbc.xania.org/",
+  "repository": "https://github.com/mattgodbolt/jsbeeb",
+  "licenseType": "open-source",
+  "license": "GPL-3.0-or-later",
+  "platforms": ["browser", "windows", "linux"],
+  "languages": ["JavaScript"],
+  "status": "active",
+  "features": ["save-states", "rewind"],
+  "input": ["gamepad", "positional-keyboard", "symbolic-keyboard", "keyboard-overlay"],
+  "devTools": ["debugger"],
+  "peripherals": ["printer", "networking"],
+  "basedOn": "b-em",
+  "authors": ["Matt Godbolt"],
+  "mediaFormats": ["ssd", "dsd", "uef"],
+  "models": ["Model B", "Master 128"],
+  "mobile": {
+    "support": "full",
+    "features": ["mobile-browser", "on-screen-keyboard", "gamepad", "portrait-layout"],
+    "lacks": ["official-app", "touch-controls", "installable", "offline"],
+    "notes": "Phone layout with an on-screen BBC keyboard in portrait. On a landscape phone the keyboard is hidden. No touch joystick."
+  },
+  "lastVerified": "2026-10-30"
+}

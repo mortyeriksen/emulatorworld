@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo 64",
+  "shortName": "N64",
+  "manufacturer": "Nintendo",
+  "type": "console",
+  "released": 1996,
+  "cpu": "NEC VR4300 @ 93.75 MHz",
+  "variants": ["Nintendo 64", "64DD"],
+  "bits": 64,
+  "aliases": ["Nintendo 64"],
+  "description": "Nintendo's cartridge-based 3D console, with an analogue-stick controller and a Silicon Graphics-designed graphics chip. Home of Super Mario 64, Ocarina of Time and GoldenEye 007.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nintendo_64",
+  "accentColor": "#1e8f3a",
+  "mediaFormats": {
+    "z64": "Cartridge image (big-endian)",
+    "n64": "Cartridge image (little-endian)",
+    "v64": "Cartridge image (byte-swapped)",
+    "ndd": "64DD disk image"
+  },
+  "image": {
+    "file": "n64.jpg",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg"
+  }
+}

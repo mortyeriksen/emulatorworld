@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Polymega",
+  "systems": ["nes", "snes", "mega-drive", "n64"],
+  "description": "A modular console that installs games from original discs and cartridges and runs them in software emulation. The base unit reads CD-based games; Element Modules, sold separately, add NES, SNES, Mega Drive, N64 and other cartridge slots.",
+  "manufacturer": "Playmaji",
+  "released": 2021,
+  "technology": "software-emulation",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "website": "https://polymega.com/",
+  "lastVerified": "2026-10-31"
+}

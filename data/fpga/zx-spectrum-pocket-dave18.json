@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "OpenFPGA ZX Spectrum",
+  "systems": ["zx-spectrum"],
+  "description": "A port of the MiSTer ZX Spectrum core to the Analogue Pocket, with a virtual keyboard and keys that can be mapped to the Pocket's buttons.",
+  "boards": ["analogue-pocket"],
+  "repository": "https://github.com/dave18/OpenFPGA_ZX-Spectrum",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "inactive",
+  "authors": ["David Douglas (dave18)"],
+  "lastVerified": "2026-10-31"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "MSX core",
+  "systems": ["msx"],
+  "description": "The MiSTer port of KdL's OCM-PLD core, an MSX2+ compatible machine with PSG, MSX-MUSIC and SCC sound, turbo modes and VHD hard disk images. It boots the OCM BIOS from a FAT16 SD card or VHD image prepared with the included sdcreate tool.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/MSX_MiSTer",
+  "licenseType": "source-available",
+  "license": "ESE MSX System license (non-commercial)",
+  "status": "active",
+  "requires": ["sdram"],
+  "models": ["MSX2", "MSX2+"],
+  "authors": ["KdL (OCM-PLD)", "Sorgelig (MiSTer port)"],
+  "lastVerified": "2026-10-31"
+}

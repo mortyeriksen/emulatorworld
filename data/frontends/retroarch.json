@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/frontend.schema.json",
+  "name": "RetroArch",
+  "kind": "frontend",
+  "description": "The reference libretro frontend: one interface that runs hundreds of emulator cores, with shaders, run-ahead, netplay and RetroAchievements shared across them.",
+  "website": "https://www.retroarch.com/",
+  "repository": "https://github.com/libretro/RetroArch",
+  "licenseType": "open-source",
+  "license": "GPL-3.0",
+  "platforms": ["windows", "macos", "linux", "bsd", "android", "ios", "raspberry-pi"],
+  "status": "active",
+  "stores": [
+    {"store": "steam", "url": "https://store.steampowered.com/app/1118310/RetroArch/"},
+    {"store": "flathub", "url": "https://flathub.org/apps/org.libretro.RetroArch"}
+  ],
+  "authors": ["libretro"],
+  "lastVerified": "2026-10-30"
+}

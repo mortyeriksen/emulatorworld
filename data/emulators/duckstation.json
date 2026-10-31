@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "DuckStation",
+  "systems": [
+    {"id": "playstation", "features": ["pgxp", "texture-filtering", "true-color", "texture-replacement", "memory-card-editor", "multitap"]}
+  ],
+  "description": "A PlayStation emulator focused on playability, speed and long-term maintainability, with upscaling, PGXP geometry correction and a fullscreen TV interface. Since 2024 its source is published under a non-commercial, no-derivatives licence.",
+  "website": "https://www.duckstation.org/",
+  "repository": "https://github.com/stenzek/duckstation",
+  "licenseType": "source-available",
+  "license": "CC-BY-NC-ND-4.0",
+  "platforms": ["windows", "macos", "linux", "android"],
+  "languages": ["C++"],
+  "status": "active",
+  "features": ["save-states", "rewind", "run-ahead", "crt-shaders", "recording", "cheats", "achievements"],
+  "requiresSystemRoms": true,
+  "firmware": "original-required",
+  "authors": ["Connor McLaughlin (stenzek)"],
+  "devTools": ["debugger", "memory-viewer"],
+  "video": ["internal-resolution", "widescreen-hacks"],
+  "input": ["gamepad", "light-gun", "mouse"],
+  "stores": [
+    {"store": "google-play", "url": "https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation"}
+  ],
+  "architectures": ["x86-64", "arm64", "arm32"],
+  "mediaFormats": ["cue", "bin", "img", "iso", "chd", "ecm", "mds", "ccd", "pbp", "exe", "psf"],
+  "retroAchievements": true,
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad"],
+    "notes": "Official Android app on Google Play, with an editable on-screen controller layout and external controller support."
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "download": "https://github.com/stenzek/duckstation/releases",
+    "discord": "https://www.duckstation.org/discord.html"
+  }
+}

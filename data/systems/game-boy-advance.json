@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo Game Boy Advance",
+  "shortName": "GBA",
+  "manufacturer": "Nintendo",
+  "type": "handheld",
+  "released": 2001,
+  "cpu": "ARM7TDMI @ 16.78 MHz, plus a Sharp SM83 for Game Boy compatibility",
+  "variants": ["Game Boy Advance", "Game Boy Advance SP", "Game Boy Micro"],
+  "bits": 32,
+  "family": "game-boy",
+  "description": "Nintendo's 32-bit handheld, with sprite and tile graphics often compared to the SNES. It also plays Game Boy and Game Boy Color games and has a large homebrew library.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+  "accentColor": "#3f51b5",
+  "mediaFormats": {
+    "gba": "Cartridge image"
+  },
+  "image": {
+    "file": "game-boy-advance.png",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Advance-Purple-FL.png"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "SharpMZ core",
+  "systems": ["sharp-mz-700"],
+  "description": "The MiSTer core for the Sharp MZ series, originally written by Philip Smart. It covers models from the MZ-80K to the MZ-1500, including the MZ-700.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/SharpMZ_MiSTer",
+  "licenseType": "source-available",
+  "license": "No license file",
+  "status": "active",
+  "mediaFormats": ["mzf", "mzt"],
+  "authors": ["Philip Smart", "MiSTer-devel community"],
+  "lastVerified": "2026-10-31"
+}

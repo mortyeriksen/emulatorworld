@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/fpga.schema.json",
+  "name": "MSX1 core",
+  "systems": ["msx"],
+  "description": "A MiSTer core modelled on the Philips VG8020 MSX1, with automatic cartridge mapper detection, an emulated VY0010 floppy drive and cassette loading. It runs without SDRAM, with larger cartridge sizes when SDRAM is fitted.",
+  "boards": ["mister"],
+  "repository": "https://github.com/MiSTer-devel/MSX1_MiSTer",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "status": "inactive",
+  "models": ["MSX"],
+  "mediaFormats": ["rom", "dsk", "cas"],
+  "authors": ["Molekula"],
+  "lastVerified": "2026-10-31"
+}

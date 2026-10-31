@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "MiSTer Multisystem 2",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-jaguar", "atari-st", "bbc-micro", "c64", "dos", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive", "msx", "n64", "nes", "playstation", "sharp-mz-700", "snes", "vic-20", "zx-spectrum"],
+  "description": "A ready-built console from Heber that runs the open-source MiSTer FPGA project, with 128 MB SDRAM on board so it plays all standard MiSTer cores. The Analogue model adds RGB and VGA outputs and a cartridge expansion slot.",
+  "manufacturer": "Heber",
+  "released": 2025,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "ownFiles": true,
+  "outputs": ["hdmi", "analog-video"],
+  "status": "available",
+  "price": {
+    "amount": 210,
+    "currency": "GBP",
+    "notes": "UK pre-order price of the Analogue model in May 2025, excluding VAT; the HDMI-only Digital model, since discontinued, was £170. Heber's shop now lists the Analogue model at £276 including VAT."
+  },
+  "website": "https://shop.heber.co.uk/mister-multisystem2-fpga-analogue-console-system-black-enclosure/",
+  "lastVerified": "2026-10-31"
+}

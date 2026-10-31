@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Beetle PSX",
+  "systems": [
+    {"id": "playstation", "features": ["pgxp", "texture-filtering", "true-color", "texture-replacement", "multitap"]}
+  ],
+  "description": "The libretro port of Mednafen's PlayStation module. It adds OpenGL and Vulkan renderers with upscaling, PGXP, texture replacement, CHD and PBP support, and boots without a BIOS file using OpenBIOS.",
+  "website": "https://docs.libretro.com/library/beetle_psx_hw/",
+  "repository": "https://github.com/libretro/beetle-psx-libretro",
+  "licenseType": "open-source",
+  "license": "GPL-2.0",
+  "platforms": ["other"],
+  "languages": ["C", "C++"],
+  "status": "active",
+  "features": ["save-states", "rewind", "cheats", "achievements"],
+  "requiresSystemRoms": false,
+  "firmware": "open-replacement-bundled",
+  "libretroCore": "mednafen_psx_hw",
+  "basedOn": "mednafen",
+  "authors": ["Mednafen team", "libretro contributors"],
+  "video": ["internal-resolution", "hdr"],
+  "mediaFormats": ["cue", "bin", "toc", "m3u", "ccd", "exe", "pbp", "chd"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-31"
+}

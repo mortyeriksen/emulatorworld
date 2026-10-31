@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "FCEUX",
+  "systems": ["nes"],
+  "description": "A long-running NES/Famicom emulator popular with ROM hackers and speedrunners for its debugger, PPU viewer, Lua scripting and movie recording.",
+  "website": "https://fceux.com/",
+  "repository": "https://github.com/TASEmulators/fceux",
+  "licenseType": "open-source",
+  "license": "GPL-2.0-or-later",
+  "platforms": ["windows", "macos", "linux"],
+  "languages": ["C++"],
+  "status": "active",
+  "firstRelease": 2008,
+  "features": ["save-states", "rewind", "fast-forward", "recording", "cheats"],
+  "input": ["gamepad", "light-gun"],
+  "devTools": ["debugger", "memory-viewer", "trace-logger", "scripting"],
+  "authors": ["The FCEUX team"],
+  "mediaFormats": ["nes", "unf", "fds", "nsf"],
+  "models": ["Famicom", "NES", "Famicom Disk System"],
+  "mobile": {
+    "support": "none"
+  },
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "fceux.png",
+    "credit": "JureLc",
+    "license": "GPL-2.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:Fceux_GUI.png"
+  }
+}

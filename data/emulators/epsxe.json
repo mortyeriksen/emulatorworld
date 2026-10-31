@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ePSXe",
+  "systems": ["playstation"],
+  "description": "A long-running closed-source PlayStation emulator for Windows, with older Linux and macOS builds and a paid Android version on Google Play.",
+  "website": "https://www.epsxe.com/",
+  "licenseType": "freeware",
+  "platforms": ["windows", "linux", "macos", "android"],
+  "status": "active",
+  "features": ["save-states", "cheats"],
+  "input": ["gamepad", "touch-controls"],
+  "stores": [
+    {"store": "google-play", "url": "https://play.google.com/store/apps/details?id=com.epsxe.ePSXe"}
+  ],
+  "price": {
+    "amount": 3.75,
+    "currency": "USD",
+    "notes": "(Android app on Google Play; the desktop versions are free)"
+  },
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad"],
+    "notes": "Paid Android app with a virtual touchscreen pad, external gamepad support and a two-player split-screen mode."
+  },
+  "lastVerified": "2026-10-31",
+  "links": {
+    "download": "https://www.epsxe.com/download.php"
+  }
+}
