@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "vAmigaWeb",
-  "systems": ["amiga"],
+  "systems": [
+    {"id": "amiga", "features": ["hdf"]}
+  ],
   "description": "vAmiga compiled to WebAssembly. Runs in the browser and installs as a PWA, with touch controls for phones and tablets.",
   "website": "https://vamigaweb.github.io/",
   "repository": "https://github.com/vAmigaWeb/vAmigaWeb",
@@ -26,5 +28,11 @@
   "requiresSystemRoms": false,
   "firmware": "open-replacement-bundled",
   "mediaFormats": ["adf", "adz", "dms", "hdf"],
-  "architectures": ["wasm"]
+  "architectures": ["wasm"],
+  "screenshot": {
+    "file": "vamigaweb.png",
+    "credit": "mithrendal, Dirk W. Hoffmann",
+    "license": "GPL-3.0 (emulator interface)",
+    "source": "https://vamigaweb.github.io/"
+  }
 }

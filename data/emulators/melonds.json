@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "melonDS",
+  "systems": ["nintendo-ds"],
+  "description": "A Nintendo DS emulator with configurable screen layouts, microphone input and local wireless multiplayer. DSi mode needs additional firmware.",
+  "website": "https://melonds.kuribo64.net/",
+  "repository": "https://github.com/melonDS-emu/melonDS",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux"],
+  "status": "active",
+  "mediaFormats": ["nds"],
+  "features": ["save-states", "cheats"],
+  "input": ["gamepad", "mouse"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-3.0",
+  "latestRelease": {
+    "version": "1.1",
+    "date": "2025-11-18",
+    "url": "https://github.com/melonDS-emu/melonDS/releases/tag/1.1"
+  }
+}

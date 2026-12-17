@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Nestopia UE",
-  "systems": ["nes"],
+  "systems": [
+    {"id": "nes", "features": ["fds", "nsf", "unf"]}
+  ],
   "description": "The Undead Edition of Nestopia, a highly accurate NES/Famicom emulator, maintained since the original author stopped development. Since version 2.0 its cross-platform GUI is built on the Jolly Good Emulation project's Qt frontend.",
   "website": "http://0ldsk00l.ca/nestopia/",
   "repository": "https://github.com/0ldsk00l/nestopia",

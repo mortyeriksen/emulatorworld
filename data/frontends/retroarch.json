@@ -14,5 +14,10 @@
     {"store": "flathub", "url": "https://flathub.org/apps/org.libretro.RetroArch"}
   ],
   "authors": ["libretro"],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "1.22.2",
+    "date": "2025-11-20",
+    "url": "https://github.com/libretro/RetroArch/releases/tag/v1.22.2"
+  }
 }

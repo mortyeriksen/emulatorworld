@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PPSSPP",
+  "systems": ["psp"],
+  "description": "A PSP emulator for phones and computers. It can upscale 3D games and move saved games between a real PSP and the emulator.",
+  "website": "https://www.ppsspp.org/",
+  "repository": "https://github.com/hrydgard/ppsspp",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux", "android", "ios"],
+  "status": "active",
+  "mediaFormats": ["iso", "cso", "pbp"],
+  "requiresSystemRoms": false,
+  "firmware": "not-needed",
+  "video": ["internal-resolution"],
+  "features": ["save-states", "cheats", "achievements"],
+  "input": ["gamepad", "touch-controls"],
+  "mobile": {
+    "support": "full",
+    "features": ["official-app", "touch-controls", "gamepad"]
+  },
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0-or-later",
+  "latestRelease": {
+    "version": "2.0.1",
+    "date": "2026-12-16",
+    "url": "https://github.com/hrydgard/ppsspp/releases/tag/v2.0.1"
+  }
+}

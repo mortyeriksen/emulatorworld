@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "QMTECH MiSTer",
+  "systems": ["acorn-archimedes", "amiga", "amstrad-cpc", "arcade", "atari-jaguar", "atari-st", "bbc-micro", "c64", "dos", "game-boy", "game-boy-color", "game-boy-advance", "mega-drive", "msx", "n64", "nes", "playstation", "sharp-mz-700", "snes", "vic-20", "zx-spectrum"],
+  "description": "A MiSTer-compatible Cyclone V board with 128 MB of onboard SDRAM. Check the board revision when choosing an I/O expansion or case.",
+  "manufacturer": "QMTECH",
+  "released": 2024,
+  "technology": "fpga",
+  "formFactor": "mini",
+  "originalMedia": false,
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "website": "https://retrorgb.com/mister-fpga-news-cd-i-core-qmtech-full-mister-kit.html",
+  "lastVerified": "2026-12-17"
+}

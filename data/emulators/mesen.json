@@ -1,7 +1,15 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Mesen",
-  "systems": ["nes", "snes", "game-boy", "game-boy-color", "game-boy-advance"],
+  "systems": [
+    {"id": "nes", "features": ["fds", "nsf", "unf"]},
+    {"id": "snes", "features": ["bs", "spc", "sgb"]},
+    "game-boy",
+    "game-boy-color",
+    "game-boy-advance",
+    "master-system",
+    "pc-engine"
+  ],
   "description": "A multi-system emulator best known for its accurate NES core and deep debugging tools, also covering SNES, Game Boy, GBA, PC Engine, SMS/Game Gear and WonderSwan. Sour's repository is now an archive of version 2.1.1 (mid-2025); development continues as Mesen CE.",
   "website": "https://www.mesen.ca/",
   "repository": "https://github.com/SourMesen/Mesen2",
@@ -16,7 +24,7 @@
   "devTools": ["debugger", "memory-viewer", "disassembler", "profiler", "trace-logger", "scripting"],
   "input": ["gamepad", "light-gun", "mouse"],
   "onlinePlay": ["delay"],
-  "mediaFormats": ["nes", "unf", "fds", "nsf", "sfc", "smc", "bs", "spc", "gb", "gbc", "gba"],
+  "mediaFormats": ["nes", "unf", "fds", "nsf", "sfc", "smc", "bs", "spc", "gb", "gbc", "gba", "sms", "pce"],
   "models": ["Famicom", "NES", "Famicom Disk System", "Super Game Boy"],
   "mobile": {
     "support": "none"

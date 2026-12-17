@@ -29,5 +29,10 @@
     "credit": "Raulshc",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:86Box_during_machine_boot.png"
+  },
+  "latestRelease": {
+    "version": "6.0",
+    "date": "2026-05-31",
+    "url": "https://github.com/86Box/86Box/releases/tag/v6.0"
   }
 }

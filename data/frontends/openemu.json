@@ -10,5 +10,10 @@
   "platforms": ["macos"],
   "status": "inactive",
   "authors": ["The OpenEmu team"],
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-10-31",
+  "latestRelease": {
+    "version": "2.4.1",
+    "date": "2023-12-30",
+    "url": "https://github.com/OpenEmu/OpenEmu/releases/tag/v2.4.1"
+  }
 }

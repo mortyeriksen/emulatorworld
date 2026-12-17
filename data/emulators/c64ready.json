@@ -2,9 +2,9 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "C64 READY.",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "sid-models", "multi-sid", "reu", "freezer", "easyflash", "tape-recordings", "tape-restoration", "sid-player", "assembly64"], "partial": {"drives-1571-1581": "Opens .d71 and .d81 disks at file level, without emulating the drive's own CPU"}, "lacks": ["ntsc", "hardware-sid"]}
+    {"id": "c64", "features": ["true-drive", "pal", "sid-models", "multi-sid", "reu", "freezer", "easyflash", "tape-recordings", "tape-restoration", "sid-player", "assembly64", "two-drives", "tape-writing", "device-plugins", "frame-inspection"], "partial": {"drives-1571-1581": "D71 and D81 use a virtual drive without drive CPU emulation. D71 supports saving, formatting and export."}, "lacks": ["ntsc", "hardware-sid"], "notes": "Live Monitor (beta) replays raster events and SID writes from a paused frame. Virtual Breadbin includes Studio mode for screenshots and MP4 recording.", "sources": ["https://c64ready.com/docs/features", "https://c64ready.com/docs/guide-monitor", "https://c64ready.com/docs/device-plugins"]}
   ],
-  "description": "A browser-based PAL C64 emulator written in JavaScript, with reSID compiled to WebAssembly and a true 1541. Adds a Live Monitor that explains what the hardware is doing, tape recovery from .wav recordings and a 3D/VR \"Retro Vibes\" view.",
+  "description": "A PAL C64 in your browser with true 1541 drive emulation and multi-SID audio. Watch the chips at work in Live Monitor, recover tapes from WAV recordings, browse Assembly64 demos or earn achievements. Virtual Breadbin offers five 3D scenes and experimental VR and AR.",
   "website": "https://www.c64ready.com/",
   "repository": "https://github.com/mortyeriksen/c64ready",
   "licenseType": "open-source",
@@ -14,15 +14,15 @@
   "status": "active",
   "firstRelease": 2026,
   "accuracy": "high",
-  "features": ["save-states", "crt-shaders", "recording", "themes"],
+  "features": ["save-states", "crt-shaders", "recording", "achievements", "themes", "high-scores", "chat", "3d-view", "webxr"],
   "requiresSystemRoms": true,
   "authors": ["Morten Eriksen"],
   "links": {
-    "documentation": "https://www.c64ready.com/docs/"
+    "documentation": "https://c64ready.com/docs/features"
   },
   "devTools": ["memory-viewer", "disassembler", "command-line"],
   "peripherals": ["printer", "modem", "ram-expansion"],
-  "input": ["gamepad", "touch-controls", "mouse", "symbolic-keyboard", "native-keyboard"],
+  "input": ["gamepad", "touch-controls", "mouse", "symbolic-keyboard", "native-keyboard", "paddles"],
   "firmware": "original-required",
   "mediaFormats": ["d64", "g64", "nbz", "d71", "d81", "t64", "tap", "wav", "dmp", "prg", "crt", "reu", "sid"],
   "models": ["C64", "C64C"],
@@ -30,13 +30,24 @@
     "support": "full",
     "features": ["mobile-browser", "touch-controls", "native-keyboard", "gamepad", "portrait-layout", "landscape-layout", "installable", "offline"],
     "lacks": ["official-app", "on-screen-keyboard"],
-    "notes": "Installable web app with portrait and landscape layouts, a touch joystick and the device's own keyboard for typing."
+    "notes": "Installable web app with portrait and landscape layouts, a touch joystick and the device’s own keyboard. The emulator and saved media work offline. Assembly64 searches and chat need a connection."
   },
-  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "2026.12.2",
+    "date": "2026-12-15",
+    "url": "https://c64ready.com/docs/whats-new"
+  },
+  "lastVerified": "2026-12-18",
+  "cardImage": {
+    "file": "c64ready.webp",
+    "credit": "Morten Eriksen",
+    "license": "GPL-3.0-or-later (project repository)",
+    "source": "https://github.com/mortyeriksen/c64ready/blob/v2026.12.2/public/screens/splash-vibes.webp"
+  },
   "screenshot": {
     "file": "c64ready.png",
     "credit": "Morten Eriksen",
     "license": "GPL-3.0-or-later (project repository)",
-    "source": "https://github.com/mortyeriksen/c64ready/blob/main/public/screens/c64rdy-emulator-v7.png"
+    "source": "https://github.com/mortyeriksen/c64ready/blob/v2026.12.2/public/screens/c64rdy-emulator-v9.png"
   }
 }

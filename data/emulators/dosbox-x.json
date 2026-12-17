@@ -26,5 +26,10 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "2026.12.01",
+    "date": "2026-12-01",
+    "url": "https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01"
+  }
 }

@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: Emulator finder
+description: Choose a classic machine, your device and the features you want to find a suitable emulator.
+---
+<section class="page-head">
+  <div class="wrap">
+    <h1>Find an emulator</h1>
+    <p class="lede">Choose a machine, tell us where you’ll play and pick what matters most.</p>
+  </div>
+</section>
+<section class="section"><div class="wrap">
+  <form class="filters finder" action="/emulators/" id="finder">
+    <label>1. What do you want to emulate?
+      <select name="systems" required><option value="">Choose a system</option>
+        {% for s in systems %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>2. Where will you play?
+      <select name="platforms" required><option value="">Choose a platform</option>
+        {% for key, name in labels.platforms %}{% if key != "other" %}<option value="{{ key }}">{{ name }}</option>{% endif %}{% endfor %}
+      </select>
+    </label>
+    <label>3. What matters most?
+      <select name="goal">
+        <option value="general">Everyday play</option>
+        <option value="browser">Play in a browser</option>
+        <option value="firmware">No separate system ROMs</option>
+        <option value="accuracy">High accuracy</option>
+        <option value="touch">Touch controls</option>
+        <option value="achievements">Achievements</option>
+        <option value="debugger">Debugging</option>
+        <option value="netplay">Online multiplayer</option>
+      </select>
+    </label>
+    <button type="submit" class="button">Show recommendations</button>
+  </form>
+  <p class="small muted">We check active projects for system and device support, then look for your chosen feature. Full system support and native apps rank first. Ties are alphabetical.</p>
+  <noscript>JavaScript is off. Submitting opens the catalog filtered by system and platform.</noscript>
+  <section id="picks" hidden aria-labelledby="summary">
+    <h2 class="section__title" id="summary" tabindex="-1"></h2>
+    <div class="finder-list"></div>
+    <a id="browse-all">Browse all options for this machine</a>
+  </section>
+  <template id="candidates">
+    {% for e in emulators %}{% if e.status == "active" %}
+    <article data-native="{{ e.platforms | join(' ') }}" data-platforms="{{ e.platforms | effectivePlatforms | join(' ') }}"
+      data-systems="{{ e.systemDetails | json | escape }}" data-tools="{{ (e.devTools or []) | join(' ') }}"
+      data-features="{{ (e.features or []) | join(' ') }}" data-input="{{ (e.input or []) | join(' ') }}"
+      data-accuracy="{{ e.accuracy }}" data-roms="{{ e.requiresSystemRoms }}" data-mobile="{{ e.mobile.support }}">
+      <h3><a href="/emulators/{{ e.slug }}/">{{ e.name }}</a></h3>
+      <p class="reason"></p>
+      <p>{{ e.description }}</p>
+    </article>
+    {% endif %}{% endfor %}
+  </template>
+</div></section>
+<script src="/assets/finder.js" defer></script>

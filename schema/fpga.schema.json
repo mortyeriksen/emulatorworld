@@ -167,8 +167,13 @@
         "version",
         "date"
       ],
-      "description": "Latest release. Filled in automatically from GitHub releases at build time; set it by hand only for projects not on GitHub.",
+      "description": "Latest release. Filled in automatically from GitHub releases at build time; a verified version can also be stored for offline builds and projects without GitHub Releases.",
       "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
         "version": {
           "type": "string"
         },

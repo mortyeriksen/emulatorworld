@@ -1,12 +1,13 @@
 {%- set firstSystem = systems | findBy("id", hw.systems[0]) -%}
-<article class="emu-card hardware-card" id="{{ hw.slug }}" style="--accent: {{ firstSystem.accentColor or 'var(--brand)' }}">
+<article class="emu-card hardware-card" id="{{ hw.slug }}"
+  data-item data-images="{{ 'yes' if hw.image else 'no' }}" data-systems="{{ hw.systems | join(' ') }}" data-status="{{ hw.status }}"
+  data-technology="{{ hw.technology }}" data-original="{{ hw.originalMedia }}" data-outputs="{{ (hw.outputs or []) | join(' ') }}"
+  data-search="{{ hw | searchTerms(systems) | escape }}" style="--accent: {{ firstSystem.accentColor or 'var(--brand)' }}">
+  {% if hw.image %}
   <figure class="shot emu-card__shot hardware-card__photo">
-    {%- if hw.image %}
     <img src="{{ hw.image.src }}" srcset="{{ hw.image.srcset }}" sizes="(min-width: 760px) 360px, 100vw" width="{{ hw.image.width }}" height="{{ hw.image.height }}" alt="{{ hw.name }}" loading="lazy" decoding="async">
-    {%- else %}
-    <span class="shot__empty"><svg class="shot__icon" aria-hidden="true" viewBox="0 0 24 24"><use href="/assets/icons.svg#missing-photo"/></svg><span class="sr-only">No photo yet</span></span>
-    {%- endif %}
   </figure>
+  {% endif %}
   {%- if hw.image %}
   <p class="credit hardware-card__credit">Photo: {{ hw.image.credit }} · {{ hw.image.license | licenseLink | safe }} · <a href="{{ hw.image.source }}">source</a></p>
   {%- endif %}
@@ -27,6 +28,8 @@
   </ul>
   <p class="emu-card__desc">{{ hw.description }}</p>
   <dl class="emu-card__specs">
+    {% if hw.outputs %}<div class="spec"><dt>Output</dt><dd>{% for output in hw.outputs %}{{ output | label(labels.outputs) }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}
+    {% if hw.ownFiles === true %}<div class="spec"><dt>File support</dt><dd>Load your own</dd></div>{% endif %}
     <div class="spec"><dt>{{ "Due" if hw.status == "upcoming" else "Released" }}</dt><dd>{{ hw.released }}</dd></div>
     {%- if hw.includedGames is defined %}<div class="spec"><dt>Built-in games</dt><dd>{{ hw.includedGames }}</dd></div>{% endif %}
     {%- if hw.price and hw.price.amount is defined %}<div class="spec"><dt>Launch price</dt><dd>{{ hw.price.amount }} {{ hw.price.currency }}</dd></div>{% endif %}

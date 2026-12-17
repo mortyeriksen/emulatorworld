@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sony PlayStation Portable",
+  "shortName": "PSP",
+  "manufacturer": "Sony",
+  "type": "handheld",
+  "released": 2004,
+  "accentColor": "#4b51ad",
+  "description": "Sony’s first PlayStation handheld plays games from Universal Media Discs and Memory Stick storage.",
+  "mediaFormats": {
+    "iso": "UMD image",
+    "cso": "Compressed UMD image",
+    "pbp": "PSP executable package"
+  },
+  "image": {
+    "file": "psp.webp",
+    "credit": "Evan-Amos and Alphathon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PSP-1000.png"
+  }
+}

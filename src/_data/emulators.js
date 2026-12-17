@@ -1,5 +1,6 @@
 import { readCollection } from "../../scripts/load.js";
 import { responsiveImage } from "../../scripts/images.js";
+import { readyRelease } from "../../scripts/c64ready.js";
 import { withGithub } from "../../scripts/github.js";
 
 // "Hoxs64: Commodore 64 emulator", "VICE: C64 and VIC-20 emulator"; long lists become "multi-system".
@@ -35,7 +36,12 @@ export default async function () {
     return { slug: id, path, ...data, systems: systemDetails.map((s) => s.id), systemDetails, frontends: [...frontends] };
   });
   await withGithub(emulators);
-  await Promise.all(emulators.map(async (e) => (e.screenshot = await responsiveImage("emulators", e.screenshot, [480, 960]))));
+  const ready = emulators.find(e => e.slug === "c64ready");
+  if (ready) ready.latestRelease = await readyRelease(ready.latestRelease);
+  await Promise.all(emulators.map(async (e) => {
+    e.screenshot = await responsiveImage("emulators", e.screenshot, [480, 960]);
+    if (e.cardImage) e.cardImage = await responsiveImage("emulators", e.cardImage, [480, 960]);
+  }));
   for (const e of emulators) {
     e.derived = emulators.filter((other) => other.basedOn === e.slug).map((other) => other.slug);
     e.metaTitle = metaTitle(e, systemNames, systemShortNames);

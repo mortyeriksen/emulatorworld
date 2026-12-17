@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Stella",
+  "systems": ["atari-2600"],
+  "description": "A cross-platform Atari 2600 emulator with a cartridge launcher, debugger and support for joystick and paddle games.",
+  "website": "https://stella-emu.github.io/",
+  "repository": "https://github.com/stella-emu/stella",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux"],
+  "status": "active",
+  "mediaFormats": ["a26", "bin"],
+  "devTools": ["debugger"],
+  "features": ["save-states", "rewind"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0",
+  "latestRelease": {
+    "version": "7.0",
+    "date": "2024-10-05",
+    "url": "https://github.com/stella-emu/stella/releases/tag/7.0"
+  },
+  "screenshot": {
+    "file": "stella.png",
+    "credit": "Stella team",
+    "license": "GPL-2.0 (emulator interface)",
+    "source": "https://stella-emu.github.io/docs/graphics/options_video.png"
+  }
+}

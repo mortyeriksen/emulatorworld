@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Altirra",
+  "systems": ["atari-800", "atari-5200"],
+  "description": "A Windows emulator for Atari computers and the 5200 with a debugger and extensive options for drives and expansion hardware. It includes replacement firmware for Atari computers.",
+  "website": "https://www.virtualdub.org/altirra.html",
+  "licenseType": "open-source",
+  "platforms": ["windows"],
+  "status": "active",
+  "mediaFormats": ["atr", "xex", "car", "cas"],
+  "devTools": ["debugger"],
+  "features": ["save-states"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0",
+  "repository": "https://www.virtualdub.org/altirra.html"
+}

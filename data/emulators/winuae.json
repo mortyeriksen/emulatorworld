@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "WinUAE",
-  "systems": ["amiga"],
+  "systems": [
+    {"id": "amiga", "features": ["a1200", "ipf", "hdf", "lha"]}
+  ],
   "description": "The reference Amiga emulator for Windows. It covers every model from the A1000 to the A4000 and CD32, with cycle-exact chipset emulation, accelerator boards and RTG graphics cards.",
   "website": "https://www.winuae.net/",
   "repository": "https://github.com/tonioni/WinUAE",

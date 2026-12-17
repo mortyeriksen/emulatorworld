@@ -8,11 +8,13 @@ permalink: /hardware/
 <section class="page-head">
   <div class="wrap">
     <h1>Hardware</h1>
-    <p class="lede">Things you can plug into a TV: mini consoles that run an emulator inside a small box, and FPGA hardware that rebuilds the original chips in logic. Each one is listed under the systems it plays.</p>
+    <p class="lede">Explore mini consoles, full-size replicas, handhelds and FPGA boards. Filter by system, video output or support for original media. Availability describes the product’s release status. Retail stock varies.</p>
   </div>
 </section>
+{% set products = hardware %}{% set category = "hardware" %}
+{% include "catalog-filters.njk" %}
 {% for tech, techName in labels.hardwareTech %}{% set group = hardware | where("technology", tech) %}{% if group | length %}
-<section class="section">
+<section class="section" data-group>
   <div class="wrap">
     <h2 class="section__title">{{ "Mini consoles and replicas" if tech == "software-emulation" else "FPGA hardware" }}</h2>
     <div class="emu-grid">
@@ -22,5 +24,5 @@ permalink: /hardware/
 </section>
 {% endif %}{% endfor %}
 {% if not hardware | length %}
-<section class="section"><div class="wrap"><p class="empty">No hardware listed yet. <a href="/contribute/#add-hardware">Add a product</a>.</p></div></section>
+<section class="section" data-group><div class="wrap"><p class="empty">No hardware listed yet. <a href="/contribute/#add-hardware">Add a product</a>.</p></div></section>
 {% endif %}

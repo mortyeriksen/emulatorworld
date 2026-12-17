@@ -2,8 +2,8 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "Denise",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash"], "lacks": ["tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
-    "amiga"
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "two-drives", "tape-writing"], "lacks": ["tape-recordings", "tape-restoration", "sid-player", "assembly64", "device-plugins"], "partial": {"frame-inspection": "The Logic Viewer shows DMA activity and the debugger steps VIC-II cycles. A full frame of recorded chip writes is not available for replay."}, "sources": ["https://sourceforge.net/projects/deniseemu/files/v3.0/", "https://github.com/piciji/denise/blob/HEAD/emulation/libc64/tape/write.cpp", "https://github.com/piciji/denise/blob/HEAD/program/debugger/dmaDebugger.cpp"]},
+    {"id": "amiga", "features": ["ipf", "hdf", "lha"]}
   ],
   "description": "A cycle-accurate C64 and Amiga emulator with run-ahead for low input latency, rewind and integrated slang CRT shaders.",
   "website": "https://deniseemu.sourceforge.io/",
@@ -27,8 +27,19 @@
   "video": ["vrr", "hdr", "black-frame-insertion"],
   "input": ["gamepad", "light-gun", "mouse"],
   "architectures": ["x86", "x86-64", "arm64"],
-  "mediaFormats": ["d64", "g64", "p64", "d71", "d81", "t64", "prg", "crt", "reu", "adf", "dms", "ipf", "hdf", "lha"],
+  "mediaFormats": ["d64", "g64", "p64", "d71", "d81", "t64", "prg", "crt", "reu", "adf", "dms", "ipf", "hdf", "lha", "tap"],
   "models": ["A1000", "A500", "A500+", "A600"],
   "uiLanguages": ["en", "de", "fr", "es", "it", "hu", "ja", "eo"],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-12-18",
+  "screenshot": {
+    "file": "denise.png",
+    "credit": "PiCiJi",
+    "license": "GPL-3.0-or-later (emulator interface)",
+    "source": "https://a.fsdn.com/con/app/proj/deniseemu/screenshots/68000_debugger-744232dc.png"
+  },
+  "latestRelease": {
+    "version": "3.0",
+    "date": "2026-12-11",
+    "url": "https://github.com/piciji/denise/releases/tag/v3.0"
+  }
 }

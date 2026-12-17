@@ -27,5 +27,10 @@
     "lacks": ["official-app", "touch-controls", "portrait-layout", "installable", "offline"],
     "notes": "The web build is the desktop Dear ImGui front end. It loads on a phone, but has no touch controls or mobile layout."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "1.6.13.1",
+    "date": "2026-12-05",
+    "url": "https://github.com/Clownacy/clownmdemu-frontend/releases/tag/v1.6.13.1"
+  }
 }

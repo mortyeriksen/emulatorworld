@@ -11,7 +11,7 @@
     "game-boy-color",
     "game-boy-advance",
     "amiga",
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "easyflash"], "lacks": ["multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "easyflash"], "lacks": ["multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64", "two-drives", "tape-writing", "device-plugins", "frame-inspection"], "sources": ["https://github.com/TASEmulators/BizHawk/blob/HEAD/src/BizHawk.Emulation.Cores/Computers/Commodore64/C64.Motherboard.cs", "https://github.com/TASEmulators/BizHawk/blob/HEAD/src/BizHawk.Emulation.Cores/Computers/Commodore64/Cassette/TapeDrive.cs", "https://github.com/TASEmulators/BizHawk/blob/HEAD/src/BizHawk.Emulation.Cores/Computers/Commodore64/C64.IEmulator.cs"]},
     "zx-spectrum",
     "dos",
     "arcade",
@@ -35,11 +35,16 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30",
+  "lastVerified": "2026-12-18",
   "screenshot": {
     "file": "bizhawk.png",
     "credit": "YoshiRulz (EmuHawk running the GPL homebrew game µCity)",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:GBC_homebrew_on_GSE_in_EmuHawk.png"
+  },
+  "latestRelease": {
+    "version": "2.11.1",
+    "date": "2026-05-01",
+    "url": "https://github.com/TASEmulators/BizHawk/releases/tag/2.11.1"
   }
 }

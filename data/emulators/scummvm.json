@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "ScummVM",
+  "systems": [
+    {"id": "dos", "support": "partial", "notes": "Supported games only. Check the compatibility list."},
+    {"id": "amiga", "support": "partial", "notes": "Supported games only. Check the compatibility list."}
+  ],
+  "description": "Reimplements the engines of supported adventure and role-playing games. Add the original game data folder to the launcher. Only listed games work.",
+  "website": "https://www.scummvm.org/",
+  "repository": "https://github.com/scummvm/scummvm",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux", "android", "ios"],
+  "status": "active",
+  "requiresSystemRoms": false,
+  "firmware": "not-needed",
+  "links": {
+    "documentation": "https://www.scummvm.org/compatibility/"
+  },
+  "lastVerified": "2026-12-17",
+  "license": "GPL-3.0",
+  "screenshot": {
+    "file": "scummvm.png",
+    "credit": "Lothar Serra Mari for the ScummVM Team",
+    "license": "GPL-3.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:The_ScummVM_GUI_with_the_%22modern_remastered%22_skin.png"
+  },
+  "latestRelease": {
+    "version": "2026.4.0",
+    "date": "2026-10-11",
+    "url": "https://github.com/scummvm/scummvm/releases/tag/v2026.4.0"
+  }
+}

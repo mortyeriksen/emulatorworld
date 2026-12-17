@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo GameCube",
+  "shortName": "GameCube",
+  "manufacturer": "Nintendo",
+  "type": "console",
+  "released": 2001,
+  "accentColor": "#4b51ad",
+  "description": "Nintendo’s compact disc console has four controller sockets and optional links to Game Boy Advance handhelds.",
+  "mediaFormats": {
+    "iso": "Disc image",
+    "gcm": "GameCube disc image",
+    "rvz": "Compressed Dolphin disc image"
+  },
+  "aliases": ["GCN", "NGC"],
+  "image": {
+    "file": "gamecube.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:GameCube-Console-Set.png"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Emulicious",
-  "systems": ["game-boy", "game-boy-color", "msx"],
+  "systems": ["game-boy", "game-boy-color", "msx", "master-system"],
   "description": "A free Java-based emulator for the Game Boy, Game Boy Color, Master System, Game Gear and MSX, popular with homebrew developers for its debugger with reverse stepping, profiler and VS Code integration.",
   "website": "https://emulicious.net/",
   "licenseType": "freeware",
@@ -11,7 +11,7 @@
   "features": ["save-states", "fast-forward"],
   "authors": ["Calindro"],
   "devTools": ["debugger", "disassembler", "profiler", "memory-viewer", "trace-logger"],
-  "mediaFormats": ["gb", "gbc"],
+  "mediaFormats": ["gb", "gbc", "sms"],
   "models": ["MSX"],
   "mobile": {
     "support": "none"

@@ -13,7 +13,7 @@ export async function responsiveImage(kind, image, widths) {
     formats: ["webp"],
     outputDir: join(root, "_site", "img", kind),
     urlPath: `/img/${kind}/`,
-    filenameFormat: (id, src, width, format) => `${stem}-${width}.${format}`,
+    filenameFormat: (id, src, width, format) => `${stem}-${id}-${width}.${format}`,
   });
   const versions = metadata.webp;
   const largest = versions.at(-1);
@@ -22,7 +22,7 @@ export async function responsiveImage(kind, image, widths) {
     formats: ["jpeg"],
     outputDir: join(root, "_site", "img", kind),
     urlPath: `/img/${kind}/`,
-    filenameFormat: (id, src, width, format) => `${stem}-share.${format}`,
+    filenameFormat: (id, src, width, format) => `${stem}-${id}-share.${format}`,
   });
   const og = share.jpeg[0];
   return {

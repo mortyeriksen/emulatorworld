@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Apple II",
+  "shortName": "Apple II",
+  "manufacturer": "Apple",
+  "type": "computer",
+  "released": 1977,
+  "accentColor": "#386e49",
+  "description": "The Apple II family brought colour graphics and expansion cards to homes and classrooms. Check which model and disk controller your software needs.",
+  "mediaFormats": {
+    "dsk": "Floppy disk image",
+    "woz": "Disk image with track timing",
+    "po": "ProDOS disk image"
+  },
+  "aliases": ["Apple 2", "Apple IIe"],
+  "image": {
+    "file": "apple-ii.webp",
+    "credit": "Rama & Musée Bolo",
+    "license": "CC BY-SA 2.0 FR",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_II-IMG_7064.jpg"
+  }
+}

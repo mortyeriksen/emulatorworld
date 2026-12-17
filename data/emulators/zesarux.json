@@ -2,9 +2,10 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "ZEsarUX",
   "systems": [
-    "zx-spectrum",
+    {"id": "zx-spectrum", "features": ["128k", "plus3", "tzx", "rzx"]},
     "amstrad-cpc",
-    {"id": "msx", "notes": "MSX1 only."}
+    {"id": "msx", "notes": "MSX1 only."},
+    "master-system"
   ],
   "description": "A ZX machines emulator covering the ZX80/81, every Spectrum model, the QL, Z88, Spectrum Next and many clones, plus the Amstrad CPC, MSX and Sega Master System, with a very extensive debugger.",
   "website": "https://github.com/chernandezba/zesarux",
@@ -31,5 +32,11 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "zesarux.png",
+    "credit": "César Hernández Bañó",
+    "license": "GPL-3.0-or-later (emulator interface)",
+    "source": "https://raw.githubusercontent.com/chernandezba/zesarux/main/screenshots/screenshot_zxdesktop_default.png"
+  }
 }

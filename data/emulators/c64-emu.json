@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "C64.emu",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "drives-1571-1581", "reu", "easyflash"], "lacks": ["multi-sid", "hardware-sid", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]},
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "drives-1571-1581", "reu", "easyflash", "two-drives", "tape-writing"], "lacks": ["multi-sid", "hardware-sid", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64", "device-plugins", "frame-inspection"], "sources": ["https://github.com/Rakashazi/emu-ex-plus-alpha/blob/HEAD/C64.emu/src/main/EmuMenuViews.cc", "https://github.com/Rakashazi/emu-ex-plus-alpha/blob/HEAD/C64.emu/src/main/resources.cc"]},
     "vic-20"
   ],
   "description": "A VICE-based Commodore emulator for Android, part of the EmuEx family, with modules for the C64, C128, VIC-20, Plus/4 and PET, configurable on-screen controls and Bluetooth/USB gamepad support.",
@@ -27,5 +27,6 @@
     "lacks": ["mobile-browser"],
     "notes": "Paid Android app for phones, tablets and Android TV, with configurable on-screen controls and a C64 virtual keyboard."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-12-18",
+  "mediaFormats": ["tap", "d64"]
 }

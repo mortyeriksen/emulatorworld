@@ -1,5 +1,7 @@
 {%- set firstSystem = systems | findBy("id", emu.systems[0]) -%}
+{%- set shot = emu.cardImage or emu.screenshot -%}
 <article class="emu-card" style="--accent: {{ firstSystem.accentColor or 'var(--brand)' }}"
+  data-images="{{ 'yes' if shot else 'no' }}"
   data-name="{{ emu.name | lower }}"
   data-systems="{{ emu.systems | join(' ') }}"
   data-platforms="{{ (emu.platforms | effectivePlatforms) | join(' ') }}{% if 'browser' in emu.platforms %} browser{% endif %}"
@@ -10,14 +12,12 @@
   data-mobile="{{ emu.mobile.support if emu.mobile else 'unknown' }}"
   data-stars="{{ emu.github.stars if emu.github else -1 }}"
   data-year="{{ emu.firstRelease or '' }}"
-  data-search="{{ [emu.name, emu.description, (emu.authors or []) | join(' '), (emu.languages or []) | join(' ')] | join(' ') | lower }}">
+  data-search="{{ emu | searchTerms(systems) | escape }}">
+  {% if shot %}
   <figure class="shot emu-card__shot">
-    {%- if emu.screenshot %}
-    <img src="{{ emu.screenshot.src }}" srcset="{{ emu.screenshot.srcset }}" sizes="(min-width: 760px) 360px, 100vw" width="{{ emu.screenshot.width }}" height="{{ emu.screenshot.height }}" alt="Screenshot of {{ emu.name }}" loading="lazy" decoding="async">
-    {%- else %}
-    <span class="shot__empty"><svg class="shot__icon" aria-hidden="true" viewBox="0 0 24 24"><use href="/assets/icons.svg#missing-photo"/></svg><span class="sr-only">No screenshot yet</span></span>
-    {%- endif %}
+    <img src="{{ shot.src }}" srcset="{{ shot.srcset }}" sizes="(min-width: 760px) 360px, 100vw" width="{{ shot.width }}" height="{{ shot.height }}" alt="Screenshot of {{ emu.name }}" loading="lazy" decoding="async">
   </figure>
+  {% endif %}
   <header class="emu-card__head">
     <h3 class="emu-card__title"><a href="/emulators/{{ emu.slug }}/">{{ emu.name }}</a></h3>
     <span class="status status--{{ emu.status }}">{{ emu.status | label(labels.status) }}</span>
@@ -37,7 +37,9 @@
     <div class="spec spec--accuracy"><dt>Accuracy</dt><dd><span class="meter" aria-hidden="true">{% for i in range(1, 5) %}<i{% if i <= level %} class="on"{% endif %}></i>{% endfor %}</span> {{ emu.accuracy | label(labels.accuracy) }}</dd></div>
     {%- endif %}
     <div class="spec"><dt>License</dt><dd>{{ emu.licenseType | label(labels.licenseType) }}</dd></div>
-    {%- if emu.firstRelease %}
+    {%- if emu.latestRelease %}
+    <div class="spec"><dt>Release</dt><dd>{{ emu.latestRelease.version | escape }}</dd></div>
+    {%- elif emu.firstRelease %}
     <div class="spec"><dt>Since</dt><dd>{{ emu.firstRelease }}</dd></div>
     {%- endif %}
   </dl>

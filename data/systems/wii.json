@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo Wii",
+  "shortName": "Wii",
+  "manufacturer": "Nintendo",
+  "type": "console",
+  "released": 2006,
+  "accentColor": "#4b51ad",
+  "description": "The Wii pairs motion-sensitive remotes with a sensor bar. Check how an emulator maps motion controls before choosing a game.",
+  "mediaFormats": {
+    "iso": "Disc image",
+    "wbfs": "Wii disc data",
+    "rvz": "Compressed Dolphin disc image"
+  },
+  "image": {
+    "file": "wii.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Wii-Console.png"
+  }
+}

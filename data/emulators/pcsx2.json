@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "PCSX2",
+  "systems": ["ps2"],
+  "description": "A PlayStation 2 emulator with per-game settings, virtual memory cards and adjustable rendering resolution. Setup requires the BIOS from your console.",
+  "website": "https://pcsx2.net/",
+  "repository": "https://github.com/PCSX2/pcsx2",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux"],
+  "status": "active",
+  "mediaFormats": ["iso", "chd"],
+  "requiresSystemRoms": true,
+  "firmware": "original-required",
+  "video": ["internal-resolution"],
+  "features": ["save-states", "cheats", "achievements"],
+  "input": ["gamepad"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-3.0",
+  "screenshot": {
+    "file": "pcsx2.png",
+    "credit": "TheTechnician27",
+    "license": "GPL-3.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:PCSX2_2.0.0.png"
+  },
+  "latestRelease": {
+    "version": "2.8.2",
+    "date": "2026-09-04",
+    "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.8.2"
+  }
+}

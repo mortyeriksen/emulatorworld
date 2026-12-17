@@ -22,5 +22,10 @@
     "lacks": ["official-app"],
     "notes": "Has a soft keyboard and per-game touch controls, but its README calls mobile support in v8 a work in progress."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "8.5.4",
+    "date": "2026-11-12",
+    "url": "https://github.com/caiiiycuk/js-dos/releases/tag/v8.5.4"
+  }
 }

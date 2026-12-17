@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "vc64web",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "easyflash"], "lacks": ["hardware-sid", "drives-1571-1581", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "easyflash", "two-drives"], "lacks": ["hardware-sid", "drives-1571-1581", "freezer", "tape-recordings", "tape-restoration", "sid-player", "assembly64", "tape-writing", "device-plugins", "frame-inspection"], "sources": ["https://vc64web.github.io/doc/", "https://github.com/vc64web/virtualc64web/blob/HEAD/Emulator/Peripherals/Datasette/Datasette.cpp", "https://github.com/vc64web/virtualc64web/blob/HEAD/mainsdl.cpp"]}
   ],
   "description": "VirtualC64 compiled to WebAssembly. Runs in the browser and installs as a PWA on desktops, tablets and phones, with touch joystick support.",
   "website": "https://vc64web.github.io/",
@@ -24,7 +24,7 @@
     "lacks": ["official-app"],
     "notes": "Installable web app that works offline, with a touch joystick, a touch mouse and a C64 keyboard overlay."
   },
-  "lastVerified": "2026-10-30",
+  "lastVerified": "2026-12-18",
   "devTools": ["scripting"],
   "requiresSystemRoms": false,
   "firmware": "open-replacement-bundled",

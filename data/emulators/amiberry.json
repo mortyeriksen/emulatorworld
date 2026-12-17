@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Amiberry",
-  "systems": ["amiga"],
+  "systems": [
+    {"id": "amiga", "features": ["a1200", "ipf", "hdf", "lha"]}
+  ],
   "description": "An Amiga emulator built on the WinUAE core and tuned for ARM boards such as the Raspberry Pi, with builds for Linux, macOS, Windows, FreeBSD and Haiku.",
   "website": "https://amiberry.com/",
   "repository": "https://github.com/BlitterStudio/amiberry",
@@ -30,5 +32,10 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "8.5.0",
+    "date": "2026-10-27",
+    "url": "https://github.com/BlitterStudio/amiberry/releases/tag/v8.5.0"
+  }
 }

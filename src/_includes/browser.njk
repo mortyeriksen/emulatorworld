@@ -1,9 +1,9 @@
 {# Expects: list (emulators), showSystemFilter (bool), optional defaultStatus ("active") #}
-<div class="browser" data-browser>
+<div class="browser" id="emulator-filters" data-browser>
   <form class="filters" data-filters hidden role="search" aria-label="Filter emulators">
     <label class="filters__search">
       <span class="sr-only">Search</span>
-      <input type="search" name="q" placeholder="Search by name, author, language…" autocomplete="off">
+      <input type="search" name="q" placeholder="Name, system, author, .d64…" autocomplete="off">
     </label>
     {% if showSystemFilter %}
     <label><span class="sr-only">System</span>
@@ -42,6 +42,13 @@
         {% for v in list | presentValues("mobileSupport", labels.mobileSupport) %}<option value="{{ v }}">Mobile: {{ v | label(labels.mobileSupport) | lower }}</option>{% endfor %}
       </select>
     </label>
+    <label><span class="sr-only">Screenshots</span>
+      <select name="images">
+        <option value="">All entries</option>
+        <option value="yes">With screenshots</option>
+        <option value="no">Missing screenshots</option>
+      </select>
+    </label>
     <label><span class="sr-only">Sort</span>
       <select name="sort">
         <option value="name">Sort: Name</option>
@@ -52,8 +59,11 @@
     </label>
   </form>
   <p class="results mono" data-results aria-live="polite">{{ list | length }} emulators</p>
+  {% if archive.length %}
+  <p class="archive-link"><a href="#archive" data-archive-link>Inactive and discontinued emulators ({{ archive.length }}) ↓</a></p>
+  {% endif %}
   <div class="emu-grid" data-grid>
-    {% for emu in list %}{% include "card.njk" %}{% endfor %}
+    {% for emu in (activeList or list) %}{% include "card.njk" %}{% endfor %}
   </div>
   <p class="empty" data-empty hidden>Nothing matches those filters. Know one we're missing? <a href="/contribute/">Add it</a>.</p>
 </div>

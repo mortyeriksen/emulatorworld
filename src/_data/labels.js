@@ -37,6 +37,10 @@ export default {
     recording: "A/V recording",
     cheats: "Cheats",
     achievements: "Achievements",
+    "high-scores": "High scores",
+    chat: "Community chat",
+    "3d-view": "3D machine view",
+    webxr: "WebXR (VR and AR)",
     themes: { label: "Themes", description: "Change the look of the interface with built-in or custom themes." },
   },
   devTools: {
@@ -68,6 +72,7 @@ export default {
   },
   input: {
     gamepad: "Gamepad",
+    paddles: "Paddle controls",
     "touch-controls": "Touch controls",
     "light-gun": "Light gun",
     mouse: "Mouse",
@@ -118,6 +123,6 @@ export default {
   hardwareTech: { "software-emulation": "Software emulation", fpga: "FPGA" },
   formFactor: { mini: "Mini", "full-size": "Full size", handheld: "Handheld" },
   outputs: { hdmi: "HDMI", "analog-video": "Analog video", "built-in-screen": "Built-in screen" },
-  hardwareStatus: { upcoming: "Pre-order", available: "Available", discontinued: "Discontinued" },
+  hardwareStatus: { upcoming: "Upcoming", available: "Available", discontinued: "Discontinued" },
   frontendKind: { frontend: "Frontend", launcher: "Launcher", installer: "Installer", distribution: "Distribution" },
 };

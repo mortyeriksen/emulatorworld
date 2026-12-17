@@ -10,5 +10,10 @@
   "status": "active",
   "mediaFormats": ["mzf", "mzt"],
   "authors": ["Philip Smart", "MiSTer-devel community"],
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-10-31",
+  "latestRelease": {
+    "version": "Build 20261102",
+    "date": "2026-11-02",
+    "url": "https://github.com/MiSTer-devel/SharpMZ_MiSTer/tree/HEAD/releases"
+  }
 }

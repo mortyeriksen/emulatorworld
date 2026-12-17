@@ -24,5 +24,10 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "b2-20260325-012804-2cd8e53",
+    "date": "2026-11-08",
+    "url": "https://github.com/tom-seddon/b2/releases/tag/b2-20260325-012804-2cd8e53"
+  }
 }

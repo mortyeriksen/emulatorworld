@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Snes9x",
-  "systems": ["snes"],
+  "systems": [
+    {"id": "snes", "features": ["bs"]}
+  ],
   "description": "A fast, portable SNES emulator that has been developed since the 1990s. Lighter on hardware than cycle-accurate emulators and widely ported.",
   "website": "https://www.snes9x.com/",
   "repository": "https://github.com/snes9xgit/snes9x",

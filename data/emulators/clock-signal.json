@@ -30,5 +30,16 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "clock-signal.png",
+    "credit": "Thomas Harte",
+    "license": "MIT (emulator interface)",
+    "source": "https://raw.githubusercontent.com/TomHarte/CLK/main/READMEImages/NaiveElectron.png"
+  },
+  "latestRelease": {
+    "version": "2026-12-17",
+    "date": "2026-12-17",
+    "url": "https://github.com/TomHarte/CLK/releases/tag/2026-12-17"
+  }
 }

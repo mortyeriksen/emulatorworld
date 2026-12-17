@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari 2600",
+  "shortName": "Atari 2600",
+  "manufacturer": "Atari",
+  "type": "console",
+  "released": 1977,
+  "accentColor": "#a83430",
+  "description": "The Atari Video Computer System popularised interchangeable cartridges and uses joystick and paddle controllers.",
+  "mediaFormats": {
+    "a26": "Cartridge image",
+    "bin": "Raw cartridge dump"
+  },
+  "aliases": ["Atari VCS"],
+  "image": {
+    "file": "atari-2600.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.png"
+  }
+}

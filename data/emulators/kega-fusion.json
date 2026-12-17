@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Kega Fusion",
-  "systems": ["mega-drive"],
+  "systems": ["mega-drive", "master-system"],
   "description": "A closed-source Sega emulator by Steve Snake covering the SG-1000, Master System, Game Gear, Mega Drive, Mega-CD and 32X. Long a popular choice for Sega games, it has not been updated since version 3.64.",
   "website": "https://www.carpeludum.com/kega-fusion/",
   "licenseType": "freeware",

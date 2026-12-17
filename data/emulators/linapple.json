@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "LinApple",
+  "systems": ["apple-ii"],
+  "description": "An Apple IIe emulator derived from AppleWin for Unix-like desktops. It uses SDL for display, sound and input.",
+  "website": "https://github.com/linappleii/linapple",
+  "repository": "https://github.com/linappleii/linapple",
+  "licenseType": "open-source",
+  "platforms": ["linux"],
+  "status": "active",
+  "mediaFormats": ["dsk"],
+  "basedOn": "applewin",
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0"
+}

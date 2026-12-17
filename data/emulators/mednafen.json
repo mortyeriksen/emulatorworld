@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Mednafen",
-  "systems": ["playstation", "nes", "snes", "mega-drive", "game-boy", "game-boy-color", "game-boy-advance"],
+  "systems": ["playstation", "nes", "snes", "mega-drive", "game-boy", "game-boy-color", "game-boy-advance", "apple-ii", "master-system", "pc-engine"],
   "description": "A command-line multi-system emulator whose PlayStation, Saturn and PC Engine modules aim for high accuracy. It also covers Nintendo and Sega consoles and handhelds, the Atari Lynx, Virtual Boy and Apple II.",
   "website": "https://mednafen.github.io/",
   "repository": "https://mednafen.github.io/releases/",
@@ -26,5 +26,6 @@
     "credit": "Damian Yerrick (luminesweeper) and the Mednafen Team",
     "license": "GPL-2.0-or-later",
     "source": "https://commons.wikimedia.org/wiki/File:Mednafen.png"
-  }
+  },
+  "mediaFormats": ["sms", "pce"]
 }

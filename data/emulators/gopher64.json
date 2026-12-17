@@ -33,5 +33,10 @@
     "lacks": ["mobile-browser", "portrait-layout"],
     "notes": "Free Android app (Android 13+, Vulkan). Touch controls arrived in October 2026 and only show in landscape."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "1.2.4",
+    "date": "2026-11-28",
+    "url": "https://github.com/gopher64/gopher64/releases/tag/v1.2.4"
+  }
 }

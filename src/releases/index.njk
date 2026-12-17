@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Latest releases
+description: Recent emulator, FPGA core and frontend versions with links to release notes.
+---
+<section class="page-head"><div class="wrap">
+  <p class="eyebrow">Emulators · FPGA cores · Frontends</p>
+  <h1>Latest releases</h1>
+  <p class="lede">The latest published version we have for each project, newest first. Follow a version to its release notes or project website.</p>
+</div></section>
+<section class="section"><div class="wrap">
+  <ol class="release-list">
+    {% for r in emulators | releaseList(fpga, frontends) %}
+    <li>
+      <time datetime="{{ r.date }}">{{ r.date }}</time>
+      <div><span class="small muted">{{ r.kind }}</span><h2><a href="{{ r.path }}">{{ r.name }}</a></h2></div>
+      <a class="release-version" href="{{ r.source | escape }}">{{ r.version | escape }} ↗</a>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="muted small">We check GitHub Releases at build time and include verified versions from project changelogs and dated builds from the <a href="https://github.com/MiSTer-devel/Distribution_MiSTer">MiSTer distribution</a>. <a href="/contribute/">Report a missing version</a>.</p>
+</div></section>

@@ -27,5 +27,10 @@
     {"store": "flathub", "url": "https://flathub.org/apps/io.github.dosbox-staging"},
     {"store": "homebrew", "url": "https://formulae.brew.sh/formula/dosbox-staging"}
   ],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "0.83.1",
+    "date": "2026-11-14",
+    "url": "https://github.com/dosbox-staging/dosbox-staging/releases/tag/v0.83.1"
+  }
 }

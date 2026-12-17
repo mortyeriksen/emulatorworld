@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "VICE",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "sid-player"], "lacks": ["tape-recordings", "tape-restoration", "assembly64"]},
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "hardware-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "sid-player", "two-drives", "tape-writing"], "lacks": ["tape-recordings", "tape-restoration", "assembly64", "device-plugins"], "sources": ["https://vice-emu.sourceforge.io/vice_1.html", "https://github.com/VICE-Team/svn-mirror/blob/HEAD/vice/src/datasette/datasette.c", "https://vice-emu.sourceforge.io/vice_12.html"]},
     "vic-20"
   ],
   "description": "The Versatile Commodore Emulator. It covers the C64, C128, VIC-20, PET, Plus/4 and CBM-II, with true drive emulation, a built-in monitor and a large set of peripherals.",
@@ -33,7 +33,7 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-31",
+  "lastVerified": "2026-12-18",
   "links": {
     "documentation": "https://vice-emu.sourceforge.io/vice_toc.html",
     "download": "https://vice-emu.sourceforge.io/index.html#download"
@@ -43,5 +43,10 @@
     "credit": "DASHBot (English Wikipedia)",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Vice-c64.png"
+  },
+  "latestRelease": {
+    "version": "3.10.0",
+    "date": "2025-12-24",
+    "url": "https://github.com/VICE-Team/svn-mirror/releases/tag/3.10.0"
   }
 }

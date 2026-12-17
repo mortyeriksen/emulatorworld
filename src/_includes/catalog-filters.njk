@@ -1,0 +1,32 @@
+{% macro choice(key, prompt, options, list) %}
+<label><span class="sr-only">{{ prompt }}</span>
+  <select name="{{ key }}"><option value="">{{ prompt }}</option>
+    {% for value in list | presentValues(key, options) %}<option value="{{ value }}">{{ value | label(options) }}</option>{% endfor %}
+  </select>
+</label>
+{% endmacro %}
+<div class="wrap catalog-tools" hidden data-catalog="{{ category }}">
+  <form class="filters" role="search" aria-label="Filter {{ category }}">
+    <label><span class="sr-only">Search</span><input type="search" name="q" placeholder="Search {{ category }}…"></label>
+    <label><span class="sr-only">System</span><select name="systems"><option value="">All systems</option>
+      {% for s in systems | listedSystems(products) %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}
+    </select></label>
+    {% if category == "hardware" %}
+      <label><span class="sr-only">Photos</span><select name="images">
+        <option value="">All products</option><option value="yes">With photos</option><option value="no">Missing photos</option>
+      </select></label>
+      {{ choice("technology", "Any technology", labels.hardwareTech, products) }}
+      {{ choice("status", "Any availability", labels.hardwareStatus, products) }}
+      {{ choice("outputs", "Any output", labels.outputs, products) }}
+      <label><span class="sr-only">Original media</span><select name="original">
+        <option value="">Any media</option><option value="true">Plays original media</option><option value="false">No original media</option>
+      </select></label>
+    {% else %}
+      {{ choice("boards", "Any board", labels.boards, products) }}
+      {{ choice("requires", "Required accessory", labels.fpgaRequires, products) }}
+      {{ choice("status", "Any status", labels.status, products) }}
+    {% endif %}
+    <button type="reset" class="button button--ghost">Reset</button>
+  </form>
+  <p class="results" aria-live="polite"></p>
+</div>

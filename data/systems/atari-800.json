@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari 8-bit computers",
+  "shortName": "Atari 8-bit",
+  "manufacturer": "Atari",
+  "type": "computer",
+  "released": 1979,
+  "accentColor": "#95683d",
+  "description": "The Atari 400 and 800 introduced a family that grew into the XL and XE models. Software spans cartridges, cassettes and floppy disks.",
+  "mediaFormats": {
+    "atr": "Floppy disk image",
+    "xex": "Executable",
+    "car": "Cartridge image",
+    "cas": "Cassette image"
+  },
+  "aliases": ["Atari 400", "Atari 800", "Atari XL", "Atari XE"],
+  "image": {
+    "file": "atari-800.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-800-Computer-FL.jpg"
+  }
+}

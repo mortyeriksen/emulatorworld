@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari 7800",
+  "shortName": "Atari 7800",
+  "manufacturer": "Atari",
+  "type": "console",
+  "released": 1986,
+  "accentColor": "#a83430",
+  "description": "The 7800 adds the MARIA graphics chip and plays many Atari 2600 cartridges as well as its own games.",
+  "mediaFormats": {
+    "a78": "Cartridge with header",
+    "bin": "Raw cartridge dump"
+  },
+  "aliases": ["Atari ProSystem"],
+  "image": {
+    "file": "atari-7800.webp",
+    "credit": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-7800-Console-Set.jpg"
+  }
+}

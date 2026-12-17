@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sony PlayStation 2",
+  "shortName": "PS2",
+  "manufacturer": "Sony",
+  "type": "console",
+  "released": 2000,
+  "accentColor": "#4b51ad",
+  "description": "Sony’s second PlayStation uses CDs and DVDs. Emulation usually requires a BIOS dump from your own console.",
+  "mediaFormats": {
+    "iso": "Disc image",
+    "chd": "Compressed disc image"
+  },
+  "aliases": ["PS2", "PlayStation 2"],
+  "image": {
+    "file": "ps2.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PS2-Versions.jpg"
+  }
+}

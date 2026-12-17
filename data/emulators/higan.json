@@ -23,5 +23,10 @@
     "credit": "Computer program: byuu et al.; screenshot: SolarStarSpire",
     "license": "GPL-3.0-or-later",
     "source": "https://commons.wikimedia.org/wiki/File:Library_menu_in_the_higan_emulator.png"
+  },
+  "latestRelease": {
+    "version": "110",
+    "date": "2020-03-20",
+    "url": "https://github.com/higan-emu/higan/releases/tag/v110"
   }
 }

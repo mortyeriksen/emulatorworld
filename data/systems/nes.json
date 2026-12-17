@@ -23,5 +23,19 @@
     "credit": "Evan-Amos",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg"
+  },
+  "features": {
+    "fds": {
+      "label": "Famicom Disk System",
+      "description": "Loads FDS disk images."
+    },
+    "nsf": {
+      "label": "NSF music",
+      "description": "Plays NES music files."
+    },
+    "unf": {
+      "label": "UNIF cartridges",
+      "description": "Reads UNIF cartridge dumps."
+    }
   }
 }

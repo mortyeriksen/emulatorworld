@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "THE400 Mini",
+  "systems": ["atari-800", "atari-5200"],
+  "description": "A half-size Atari 400 replica with a USB joystick. It runs Atari 8-bit computer and 5200 software and can load files from a USB drive.",
+  "manufacturer": "Retro Games Ltd",
+  "released": 2024,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "originalMedia": false,
+  "ownFiles": true,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "website": "https://retrogames.biz/products/the400-mini/",
+  "lastVerified": "2026-12-17",
+  "includedGames": 25
+}

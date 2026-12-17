@@ -18,7 +18,7 @@
     "build": "npm run validate && eleventy",
     "dev": "eleventy --serve",
     "start": "eleventy --serve",
-    "test": "npm run validate"
+    "test": "npm run validate && node --test"
   },
   "engines": {
     "node": ">=20"

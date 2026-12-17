@@ -24,5 +24,11 @@
     "lacks": ["official-app", "touch-controls", "installable", "offline"],
     "notes": "Phone layout with an on-screen BBC keyboard in portrait. On a landscape phone the keyboard is hidden. No touch joystick."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "jsbeeb.png",
+    "credit": "Matt Godbolt",
+    "license": "GPL-3.0-or-later (emulator interface)",
+    "source": "https://bbc.xania.org/"
+  }
 }

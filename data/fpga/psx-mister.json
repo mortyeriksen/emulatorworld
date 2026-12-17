@@ -11,5 +11,10 @@
   "requires": ["sdram"],
   "mediaFormats": ["cue", "bin", "chd"],
   "authors": ["Robert Peip"],
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-10-31",
+  "latestRelease": {
+    "version": "Build 20260807",
+    "date": "2026-08-07",
+    "url": "https://github.com/MiSTer-devel/PSX_MiSTer/tree/HEAD/releases"
+  }
 }

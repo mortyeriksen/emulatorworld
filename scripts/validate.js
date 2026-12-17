@@ -112,10 +112,11 @@ for (const { path, data: c } of valid(fpga)) {
 }
 
 // Images live in data/images/<kind>/ and are named after the entry. Systems should all have
-// one; the rest show a missing-photo icon until someone finds a freely licensed image.
+// one; the other collections allow text-only cards.
 const IMAGES = [
   ["systems", "image", true],
   ["emulators", "screenshot", false],
+  ["emulators", "cardImage", false],
   ["fpga", "screenshot", false],
   ["hardware", "image", false],
   ["frontends", "screenshot", false],
@@ -128,7 +129,7 @@ for (const [kind, key, expected] of IMAGES) {
     const image = d[key];
     if (!image) {
       if (expected) warn(path, `no ${key} yet. Add data/images/${kind}/${id}.png (or .jpg/.webp) and a "${key}" entry.`);
-      else if (kind === "emulators" || kind === "hardware") imageless++;
+      else if ((kind === "emulators" && key === "screenshot" && !d.cardImage) || kind === "hardware") imageless++;
       continue;
     }
     if (!image.file?.startsWith(`${id}.`)) fail(path, `${key}.file should be named ${id}.png, ${id}.jpg or ${id}.webp`);

@@ -5,7 +5,7 @@
     "arcade",
     "amstrad-cpc",
     "bbc-micro",
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "tape-recordings"], "lacks": ["hardware-sid", "sid-player", "assembly64"]},
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "drives-1571-1581", "reu", "freezer", "easyflash", "tape-recordings", "two-drives", "tape-writing"], "lacks": ["hardware-sid", "sid-player", "assembly64"], "sources": ["https://github.com/mamedev/mame/blob/HEAD/src/mame/commodore/c64.cpp", "https://github.com/mamedev/mame/blob/HEAD/src/devices/bus/pet/c2n.cpp", "https://github.com/mamedev/mame/blob/HEAD/src/devices/imagedev/cassette.cpp"]},
     "dos",
     "game-boy",
     "game-boy-color",
@@ -42,11 +42,12 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30",
+  "lastVerified": "2026-12-18",
   "screenshot": {
     "file": "mame.png",
     "credit": "FrakogeneX",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:MAME_0.262_2024-11-02.png"
-  }
+  },
+  "mediaFormats": ["wav"]
 }

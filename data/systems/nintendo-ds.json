@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Nintendo DS",
+  "shortName": "DS",
+  "manufacturer": "Nintendo",
+  "type": "handheld",
+  "released": 2004,
+  "accentColor": "#4b51ad",
+  "description": "The DS combines two screens with a stylus, microphone and wireless play. Screen placement and touch mapping make a difference when emulating it.",
+  "mediaFormats": {
+    "nds": "DS cartridge image"
+  },
+  "aliases": ["NDS"],
+  "image": {
+    "file": "nintendo-ds.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-DS-Fat-Blue.png"
+  }
+}

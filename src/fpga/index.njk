@@ -10,19 +10,22 @@ permalink: /fpga/
     <p class="lede">Not emulators in software: an FPGA core rebuilds the original chips as hardware logic on a board such as MiSTer. They need the board itself, and some need add-ons like an SDRAM module.</p>
   </div>
 </section>
-<section class="section">
+{% set products = fpga %}{% set category = "cores" %}
+{% include "catalog-filters.njk" %}
+<section class="section" data-group>
   <div class="wrap table-scroll">
     <table class="compare">
-      <thead><tr><th scope="col">Core</th><th scope="col">System</th><th scope="col">Boards</th><th scope="col">Needs</th><th scope="col">License</th><th scope="col">Latest</th><th scope="col">Status</th></tr></thead>
+      <thead><tr><th scope="col">Core</th><th scope="col">System</th><th scope="col">Boards</th><th scope="col">Needs</th><th scope="col">License</th><th scope="col">Latest release</th><th scope="col">Status</th></tr></thead>
       <tbody>
       {% for c in fpga %}
-        <tr id="{{ c.slug }}">
+        <tr id="{{ c.slug }}" data-item data-systems="{{ c.systems | join(' ') }}" data-boards="{{ c.boards | join(' ') }}"
+          data-requires="{{ (c.requires or []) | join(' ') }}" data-status="{{ c.status }}" data-search="{{ c | searchTerms(systems) | escape }}">
           <th scope="row"><a href="{{ c.repository or c.website }}">{{ c.name }}</a><br><span class="muted small" style="font-weight:400">{{ c.description }}</span></th>
           <td>{% for id in c.systems %}{% set s = systems | findBy("id", id) %}<a href="/systems/{{ id }}/">{{ s.shortName }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</td>
           <td>{% for b in c.boards %}{{ b | label(labels.boards) }}{% if not loop.last %}, {% endif %}{% endfor %}</td>
           <td>{% if c.requires %}{% for r in c.requires %}{{ r | label(labels.fpgaRequires) }}{% if not loop.last %}, {% endif %}{% endfor %}{% else %}<span class="muted">–</span>{% endif %}</td>
           <td>{{ c.licenseType | label(labels.licenseType) }}{% if c.license %}<br><span class="muted small">{{ c.license }}</span>{% endif %}</td>
-          <td>{% if c.latestRelease %}{{ c.latestRelease.date | monthYear }}{% elif c.github %}{{ c.github.pushedAt | monthYear }}{% else %}<span class="muted">–</span>{% endif %}</td>
+          <td>{% if c.latestRelease %}{{ c.latestRelease.date | monthYear }}{% else %}<span class="muted">–</span>{% endif %}</td>
           <td><span class="status status--{{ c.status }}">{{ c.status | label(labels.status) }}</span></td>
         </tr>
       {% endfor %}

@@ -10,5 +10,10 @@
   "platforms": ["raspberry-pi", "other"],
   "status": "active",
   "authors": ["libretro"],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "6.1",
+    "date": "2026-02-21",
+    "url": "https://github.com/libretro/Lakka-LibreELEC/releases/tag/v6.1"
+  }
 }

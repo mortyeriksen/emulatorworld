@@ -9,5 +9,10 @@
   "license": "No license file",
   "status": "active",
   "authors": ["MiSTer-devel community"],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "Build 20260603",
+    "date": "2026-06-03",
+    "url": "https://github.com/MiSTer-devel/Gameboy_MiSTer/tree/HEAD/releases"
+  }
 }

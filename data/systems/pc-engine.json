@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "NEC PC Engine",
+  "shortName": "PC Engine",
+  "manufacturer": "NEC and Hudson Soft",
+  "type": "console",
+  "released": 1987,
+  "accentColor": "#a9461e",
+  "description": "Known in North America as the TurboGrafx-16, the PC Engine uses card-sized cartridges called HuCards. A CD add-on expanded the library to optical discs.",
+  "mediaFormats": {
+    "pce": "HuCard image",
+    "cue": "CD track layout",
+    "chd": "Compressed CD image"
+  },
+  "aliases": ["TurboGrafx-16", "TG16", "PCE"],
+  "image": {
+    "file": "pc-engine.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:PC-Engine-Console-Set.jpg"
+  }
+}

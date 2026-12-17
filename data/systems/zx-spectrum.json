@@ -27,5 +27,23 @@
     "credit": "Bill Bertram",
     "license": "CC BY-SA 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg"
+  },
+  "features": {
+    "128k": {
+      "label": "Spectrum 128K",
+      "description": "Supports the banked memory of the 128K machine."
+    },
+    "plus3": {
+      "label": "Spectrum +3",
+      "description": "Emulates the disk-based +3 model."
+    },
+    "tzx": {
+      "label": "TZX tapes",
+      "description": "Reads tape images with custom loading signals."
+    },
+    "rzx": {
+      "label": "RZX recordings",
+      "description": "Accepts recorded input sessions."
+    }
   }
 }

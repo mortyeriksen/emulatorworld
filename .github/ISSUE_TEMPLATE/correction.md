@@ -10,4 +10,6 @@ labels: correction
 
 **What it should be:**
 
-**Source** (required: a link to the project's own website, README, docs, changelog or code that shows the correct value):
+**Source** (required)
+
+<!-- Link to the project, manufacturer, documentation, changelog or code supporting the correction. If the project is silent, explain why you used another reference. -->

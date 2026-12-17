@@ -45,17 +45,15 @@ eleventyComputed:
     </div>
   </header>
 
+  {% if emu.screenshot %}
   <div class="wrap">
     <figure class="shot detail__shot">
-      {%- if emu.screenshot %}
       <img src="{{ emu.screenshot.src }}" srcset="{{ emu.screenshot.srcset }}" sizes="(min-width: 1160px) 1100px, 100vw" width="{{ emu.screenshot.width }}" height="{{ emu.screenshot.height }}" alt="Screenshot of {{ emu.name }}">
       <figcaption class="credit">{{ emu.screenshot.credit }} · {{ emu.screenshot.license | licenseLink | safe }} · <a href="{{ emu.screenshot.source }}">source</a></figcaption>
-      {%- else %}
-      <span class="shot__empty"><svg class="shot__icon" aria-hidden="true" viewBox="0 0 24 24"><use href="/assets/icons.svg#missing-photo"/></svg><span>No screenshot yet. <a href="{{ site.repo }}/blob/{{ site.branch }}/CONTRIBUTING.md#images">Add one</a></span></span>
-      {%- endif %}
     </figure>
   </div>
 
+  {% endif %}
   <div class="wrap detail__body">
     <section>
       <h2 class="section__title">Facts</h2>
@@ -78,7 +76,7 @@ eleventyComputed:
         {% if emu.retroAchievements %}<div><dt>RetroAchievements</dt><dd>Built in</dd></div>{% endif %}
         {% if emu.models %}<div><dt>Models</dt><dd>{{ emu.models | join(", ") }}</dd></div>{% endif %}
         {% if emu.mediaFormats %}<div><dt>Opens</dt><dd class="formats">{% for f in emu.mediaFormats %}<code>.{{ f }}</code>{% if not loop.last %} {% endif %}{% endfor %}</dd></div>{% endif %}
-        {% if emu.latestRelease %}<div><dt>Latest release</dt><dd>{% if emu.latestRelease.url %}<a href="{{ emu.latestRelease.url }}">{{ emu.latestRelease.version }}</a>{% else %}{{ emu.latestRelease.version }}{% endif %} <span class="muted">({{ emu.latestRelease.date | monthYear }})</span></dd></div>{% endif %}
+        {% if emu.latestRelease %}<div><dt>Latest release</dt><dd>{% if emu.latestRelease.url %}<a href="{{ emu.latestRelease.url }}">{{ emu.latestRelease.version | escape }}</a>{% else %}{{ emu.latestRelease.version | escape }}{% endif %} <span class="muted">({{ emu.latestRelease.date | monthYear }})</span></dd></div>{% endif %}
         {% if emu.languages %}<div><dt>Written in</dt><dd>{{ emu.languages | join(", ") }}</dd></div>{% endif %}
         {% if emu.firstRelease %}<div><dt>First release</dt><dd>{{ emu.firstRelease }}</dd></div>{% endif %}
         {% if emu.authors %}<div><dt>Authors</dt><dd>{{ emu.authors | join(", ") }}</dd></div>{% endif %}

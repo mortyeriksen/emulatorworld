@@ -1,7 +1,15 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Mesen CE",
-  "systems": ["nes", "snes", "game-boy", "game-boy-color", "game-boy-advance"],
+  "systems": [
+    {"id": "nes", "features": ["fds", "nsf", "unf"]},
+    {"id": "snes", "features": ["bs", "spc", "sgb"]},
+    "game-boy",
+    "game-boy-color",
+    "game-boy-advance",
+    "master-system",
+    "pc-engine"
+  ],
   "description": "The community-maintained continuation of Mesen, run by the NESdev community, with the same multi-system cores and debugging tools.",
   "website": "https://www.mesen.ca/",
   "repository": "https://github.com/nesdev-org/MesenCE",
@@ -19,10 +27,15 @@
   "input": ["gamepad", "light-gun", "mouse"],
   "onlinePlay": ["delay"],
   "architectures": ["x86-64", "arm64"],
-  "mediaFormats": ["nes", "unf", "fds", "nsf", "sfc", "smc", "bs", "spc", "gb", "gbc", "gba"],
+  "mediaFormats": ["nes", "unf", "fds", "nsf", "sfc", "smc", "bs", "spc", "gb", "gbc", "gba", "sms", "pce"],
   "models": ["Famicom", "NES", "Famicom Disk System", "Super Game Boy"],
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "2.2.1",
+    "date": "2026-06-05",
+    "url": "https://github.com/nesdev-org/MesenCE/releases/tag/2.2.1"
+  }
 }

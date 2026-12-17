@@ -24,5 +24,16 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "0.9.1",
+    "date": "2026-11-04",
+    "url": "https://github.com/Rosalie241/RMG/releases/tag/v0.9.1"
+  },
+  "screenshot": {
+    "file": "rmg.png",
+    "credit": "Rosalie Wanders",
+    "license": "GPL-3.0 (emulator interface)",
+    "source": "https://raw.githubusercontent.com/Rosalie241/RMG/master/Package/Screenshots/InputSettings.png"
+  }
 }

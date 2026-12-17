@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Atari 5200",
+  "shortName": "Atari 5200",
+  "manufacturer": "Atari",
+  "type": "console",
+  "released": 1982,
+  "accentColor": "#a83430",
+  "description": "The 5200 shares much of its hardware with Atari’s 8-bit computers but uses different cartridges and analogue controllers.",
+  "mediaFormats": {
+    "a52": "Cartridge image",
+    "car": "Cartridge with header"
+  },
+  "aliases": ["Atari SuperSystem"],
+  "image": {
+    "file": "atari-5200.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Atari-5200-Console-Set.jpg"
+  }
+}

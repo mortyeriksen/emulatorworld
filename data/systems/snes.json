@@ -23,5 +23,19 @@
     "credit": "Evan-Amos",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:SNES-Mod1-Console-Set.jpg"
+  },
+  "features": {
+    "bs": {
+      "label": "Satellaview images",
+      "description": "Loads BS cartridge dumps. Live broadcasts are separate."
+    },
+    "spc": {
+      "label": "SPC music",
+      "description": "Plays sound processor dumps."
+    },
+    "sgb": {
+      "label": "Super Game Boy",
+      "description": "Emulates the Super Game Boy adapter."
+    }
   }
 }

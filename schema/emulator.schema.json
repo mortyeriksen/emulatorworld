@@ -89,6 +89,17 @@
               "notes": {
                 "type": "string",
                 "maxLength": 160
+              },
+              "sources": {
+                "description": "Project documentation or source files used to check this system’s features.",
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                }
               }
             }
           }
@@ -191,7 +202,11 @@
           "recording",
           "cheats",
           "achievements",
-          "themes"
+          "themes",
+          "chat",
+          "high-scores",
+          "3d-view",
+          "webxr"
         ]
       },
       "description": "Player-facing features. Developer tools go in devTools, emulated add-on hardware in peripherals."
@@ -302,6 +317,7 @@
       "items": {
         "enum": [
           "gamepad",
+          "paddles",
           "touch-controls",
           "light-gun",
           "mouse",
@@ -461,8 +477,13 @@
         "version",
         "date"
       ],
-      "description": "Latest release. Filled in automatically from GitHub releases at build time; set it by hand only for projects not on GitHub.",
+      "description": "Latest release. Filled in automatically from GitHub releases at build time; a verified version can also be stored for offline builds and projects without GitHub Releases.",
       "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
         "version": {
           "type": "string"
         },
@@ -536,6 +557,10 @@
           "maxLength": 200
         }
       }
+    },
+    "cardImage": {
+      "$ref": "#/$defs/image",
+      "description": "Optional alternate screenshot for listing cards and the homepage."
     },
     "screenshot": {
       "$ref": "#/$defs/image",

@@ -25,5 +25,23 @@
     "credit": "Bill Bertram",
     "license": "CC BY-SA 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Amiga500_system.jpg"
+  },
+  "features": {
+    "a1200": {
+      "label": "Amiga 1200",
+      "description": "Emulates the A1200 model."
+    },
+    "ipf": {
+      "label": "IPF preservation disks",
+      "description": "Reads disk images that preserve special track layouts."
+    },
+    "hdf": {
+      "label": "Hard disk images",
+      "description": "Mounts virtual Amiga hard drives."
+    },
+    "lha": {
+      "label": "LHA archives",
+      "description": "Accepts LHA archives, often used for WHDLoad titles."
+    }
   }
 }

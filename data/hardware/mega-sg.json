@@ -1,7 +1,7 @@
 {
   "$schema": "../../schema/hardware.schema.json",
   "name": "Mega Sg",
-  "systems": ["mega-drive"],
+  "systems": ["mega-drive", "master-system"],
   "description": "An FPGA console for Mega Drive and Genesis cartridges with HDMI output. A bundled adapter plays Master System cartridges. Analogue announced the Mega Sg+ as its successor in 2026.",
   "manufacturer": "Analogue",
   "released": 2019,

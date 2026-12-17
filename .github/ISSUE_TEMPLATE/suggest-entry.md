@@ -1,5 +1,5 @@
 ---
-name: Suggest an emulator, system or hardware
+name: Suggest a catalog entry
 about: Something that should be listed but isn't
 labels: suggestion
 ---

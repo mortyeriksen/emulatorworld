@@ -10,5 +10,10 @@
   "platforms": ["linux"],
   "status": "active",
   "authors": ["The RetroDECK team"],
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "0.10.10b",
+    "date": "2026-10-03",
+    "url": "https://github.com/RetroDECK/RetroDECK/releases/tag/0.10.10b"
+  }
 }

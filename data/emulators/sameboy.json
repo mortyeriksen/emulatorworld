@@ -31,5 +31,10 @@
     "lacks": ["mobile-browser"],
     "notes": "Free iOS app for iPhone and iPad with dedicated portrait and landscape layouts, controller support and Files integration."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "1.0.5",
+    "date": "2026-11-02",
+    "url": "https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5"
+  }
 }

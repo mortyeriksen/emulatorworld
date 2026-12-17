@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "A7800",
+  "systems": ["atari-7800"],
+  "description": "A MAME-derived Atari 7800 emulator with a debugger for homebrew development and support for enhanced cartridges.",
+  "website": "https://github.com/7800-devtools/a7800",
+  "repository": "https://github.com/7800-devtools/a7800",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux"],
+  "status": "active",
+  "mediaFormats": ["a78"],
+  "basedOn": "mame",
+  "devTools": ["debugger"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0",
+  "latestRelease": {
+    "version": "5.2",
+    "date": "2022-06-26",
+    "url": "https://github.com/7800-devtools/a7800/releases/tag/v5.2"
+  }
+}

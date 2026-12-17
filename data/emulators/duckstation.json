@@ -34,5 +34,10 @@
   "links": {
     "download": "https://github.com/stenzek/duckstation/releases",
     "discord": "https://www.duckstation.org/discord.html"
+  },
+  "latestRelease": {
+    "version": "Stable build",
+    "date": "2026-12-12",
+    "url": "https://github.com/stenzek/duckstation/releases/tag/latest"
   }
 }

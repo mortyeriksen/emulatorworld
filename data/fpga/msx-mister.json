@@ -11,5 +11,10 @@
   "requires": ["sdram"],
   "models": ["MSX2", "MSX2+"],
   "authors": ["KdL (OCM-PLD)", "Sorgelig (MiSTer port)"],
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-10-31",
+  "latestRelease": {
+    "version": "Build 20261212",
+    "date": "2026-12-12",
+    "url": "https://github.com/MiSTer-devel/MSX_MiSTer/tree/HEAD/releases"
+  }
 }

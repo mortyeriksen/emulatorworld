@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "ZSNES",
-  "systems": ["snes"],
+  "systems": [
+    {"id": "snes", "features": ["bs"]}
+  ],
   "description": "The SNES emulator that defined late-90s emulation, written largely in x86 assembly and known for its distinctive interface and early netplay. Long discontinued and inaccurate by today's standards.",
   "website": "https://www.zsnes.com/old",
   "repository": "https://sourceforge.net/projects/zsnes/",

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "AppleWin",
+  "systems": ["apple-ii"],
+  "description": "An Apple II emulator for Windows with a built-in debugger, disk drives and a choice of Apple II models.",
+  "website": "https://github.com/AppleWin/AppleWin",
+  "repository": "https://github.com/AppleWin/AppleWin",
+  "licenseType": "open-source",
+  "platforms": ["windows"],
+  "status": "active",
+  "mediaFormats": ["dsk", "woz", "po"],
+  "devTools": ["debugger"],
+  "features": ["save-states"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0",
+  "screenshot": {
+    "file": "applewin.png",
+    "credit": "Mike O'Brien",
+    "license": "GPL-2.0-or-later",
+    "source": "https://commons.wikimedia.org/wiki/File:Applewin_splash.png"
+  },
+  "latestRelease": {
+    "version": "1.32.1.0",
+    "date": "2026-10-04",
+    "url": "https://github.com/AppleWin/AppleWin/releases/tag/v1.32.1.0"
+  }
+}

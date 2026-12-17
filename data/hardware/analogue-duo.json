@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Analogue Duo",
+  "systems": ["pc-engine"],
+  "description": "An FPGA console with a HuCard slot and built-in optical drive for original PC Engine and TurboGrafx games, including CD titles.",
+  "manufacturer": "Analogue",
+  "released": 2023,
+  "technology": "fpga",
+  "formFactor": "full-size",
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "website": "https://www.analogue.co/duo",
+  "lastVerified": "2026-12-17"
+}

@@ -11,12 +11,12 @@
   "originalMedia": false,
   "ownFiles": true,
   "outputs": ["hdmi"],
-  "status": "upcoming",
+  "status": "available",
   "price": {
     "amount": 149.99,
     "currency": "GBP",
-    "notes": "Announced price (October 2025); some retailers now list £169.95. Launching 4 December 2026, pre-orders open."
+    "notes": "UK price announced in October 2025. Retro Games Ltd launched THEA1200 on 15 December 2026."
   },
   "website": "https://retrogames.biz/products/thea1200/",
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-12-18"
 }

@@ -15,8 +15,29 @@ layout: base.njk
     </ul>
     <p class="hero__cta">
       <a class="button" href="/emulators/">Browse emulators</a>
-      <a class="button button--ghost" href="/contribute/">Submit an emulator</a>
+      <a class="button button--ghost" href="/finder/">Find my emulator</a>
     </p>
+  </div>
+</section>
+
+<section class="section" id="screenshots">
+  <div class="wrap">
+    <div class="gallery-head">
+      <h2 class="section__title">Emulator screenshots</h2>
+      <a href="/emulators/?images=yes&amp;status=any">See all screenshots →</a>
+    </div>
+    <div class="gallery">
+      {% for slug in ["c64ready", "jsbeeb", "pcsx2", "stella"] %}
+        {% set e = emulators | findBy("slug", slug) %}
+        {% set shot = e.cardImage or e.screenshot %}
+        {% if shot %}
+        <a href="/emulators/{{ slug }}/">
+          <img src="{{ shot.src }}" srcset="{{ shot.srcset }}" sizes="(max-width: 680px) 46vw, 270px" width="{{ shot.width }}" height="{{ shot.height }}" alt="">
+          <span>{{ e.name }}</span>
+        </a>
+        {% endif %}
+      {% endfor %}
+    </div>
   </div>
 </section>
 
@@ -36,7 +57,7 @@ layout: base.njk
       {% endfor %}
       <li class="system-card system-card--add">
         <a href="/contribute/#add-a-system">
-          <span class="system-card__meta">Master System, PC Engine, Apple II, Atari 800…</span>
+          <span class="system-card__meta">Dreamcast, Saturn, Atari Lynx…</span>
           <span class="system-card__name">Add a system</span>
           <span class="system-card__count">Help us add your favourite machine</span>
         </a>

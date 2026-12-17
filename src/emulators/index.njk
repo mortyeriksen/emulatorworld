@@ -8,6 +8,7 @@ permalink: /emulators/
 <section class="section catalog">
   <div class="wrap">
     <h1 class="catalog__title">Emulators</h1>
+    <p>The default filter shows active projects. <a href="/emulators/?status=any">Browse all {{ emulators | length }} emulators</a>, including inactive and discontinued projects.</p>
     {% set list = emulators %}{% set showSystemFilter = true %}{% set defaultStatus = "active" %}
     {% include "browser.njk" %}
   </div>

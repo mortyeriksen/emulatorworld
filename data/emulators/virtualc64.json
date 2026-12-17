@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "VirtualC64",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "freezer", "easyflash"], "lacks": ["hardware-sid", "drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "multi-sid", "reu", "freezer", "easyflash", "two-drives"], "lacks": ["hardware-sid", "drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64", "tape-writing", "device-plugins"], "partial": {"frame-inspection": "The inspector shows DMA activity from a previous frame as an image. It does not replay the sequence of chip writes."}, "sources": ["https://github.com/dirkwhoffmann/virtualc64/blob/HEAD/GUI/MediaManager.swift", "https://github.com/dirkwhoffmann/virtualc64/blob/HEAD/VCCore/Peripherals/Datasette/Datasette.cpp", "https://github.com/dirkwhoffmann/virtualc64/blob/HEAD/GUI/Inspector/DmaView.swift"]}
   ],
   "description": "A native macOS C64 emulator with a Metal-based renderer, built-in debugger and snapshot browser. Its core is shared with the vc64web browser port.",
   "website": "https://dirkwhoffmann.github.io/VirtualC64/",
@@ -21,7 +21,7 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30",
+  "lastVerified": "2026-12-18",
   "requiresSystemRoms": false,
   "firmware": "open-replacement-bundled",
   "mediaFormats": ["d64", "g64", "t64", "tap", "prg", "p00", "crt"]

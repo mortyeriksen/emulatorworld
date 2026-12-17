@@ -4,7 +4,8 @@
   "systems": [
     "zx-spectrum",
     "amstrad-cpc",
-    {"id": "msx", "notes": "MSX1 only, PAL and NTSC."}
+    {"id": "msx", "notes": "MSX1 only, PAL and NTSC."},
+    "master-system"
   ],
   "description": "A polished emulator for the ZX Spectrum, Amstrad CPC (including the Plus range and GX4000), MSX-1, ColecoVision, SG-1000 and Master System, with a modern interface and display effects. Version 2.0, still offered for developers, has an integrated debugger.",
   "website": "https://retrovirtualmachine.org/",

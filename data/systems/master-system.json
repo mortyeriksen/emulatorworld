@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/system.schema.json",
+  "name": "Sega Master System",
+  "shortName": "Master System",
+  "manufacturer": "Sega",
+  "type": "console",
+  "released": 1985,
+  "accentColor": "#bd2826",
+  "description": "Sega launched this 8-bit platform in Japan as the Mark III. Both cartridges and slim Sega Cards carried games.",
+  "mediaFormats": {
+    "sms": "Cartridge image"
+  },
+  "aliases": ["SMS", "Sega Mark III"],
+  "image": {
+    "file": "master-system.webp",
+    "credit": "Evan-Amos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.png"
+  }
+}

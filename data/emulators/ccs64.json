@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "CCS64",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "hardware-sid", "reu", "freezer", "easyflash"], "lacks": ["drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64"]}
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "sid-models", "reu", "freezer", "easyflash", "two-drives"], "lacks": ["drives-1571-1581", "tape-recordings", "tape-restoration", "sid-player", "assembly64"], "partial": {"hardware-sid": "HardSID output requires the 32-bit version of CCS64."}, "sources": ["https://ccs64.com/ccs64.html"]}
   ],
   "description": "One of the longest-running C64 emulators for Windows. It began as a university thesis in 1995 and is still updated.",
   "website": "https://www.ccs64.com/",
@@ -32,5 +32,5 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-12-18"
 }

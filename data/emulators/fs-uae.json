@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "FS-UAE",
-  "systems": ["amiga"],
+  "systems": [
+    {"id": "amiga", "features": ["hdf"]}
+  ],
   "description": "A cross-platform Amiga emulator built on WinUAE's emulation core, with a gamepad-friendly fullscreen interface, a launcher and netplay.",
   "website": "https://fs-uae.net/",
   "repository": "https://github.com/FrodeSolheim/fs-uae",
@@ -27,5 +29,10 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "3.2.35",
+    "date": "2025-09-07",
+    "url": "https://github.com/FrodeSolheim/fs-uae/releases/tag/v3.2.35"
+  }
 }

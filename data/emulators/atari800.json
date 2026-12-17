@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/emulator.schema.json",
+  "name": "Atari800",
+  "systems": ["atari-800", "atari-5200"],
+  "description": "A portable emulator for Atari 8-bit computers and the 5200 console. Choose a machine model and load cartridge, cassette or disk images.",
+  "website": "https://github.com/atari800/atari800",
+  "repository": "https://github.com/atari800/atari800",
+  "licenseType": "open-source",
+  "platforms": ["windows", "macos", "linux"],
+  "status": "active",
+  "mediaFormats": ["atr", "car", "xex", "cas"],
+  "features": ["save-states"],
+  "lastVerified": "2026-12-17",
+  "license": "GPL-2.0",
+  "latestRelease": {
+    "version": "7.3.1",
+    "date": "2026-12-13",
+    "url": "https://github.com/atari800/atari800/releases/tag/ATARI800_7_3_1"
+  }
+}

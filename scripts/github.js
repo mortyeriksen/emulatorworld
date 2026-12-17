@@ -21,6 +21,8 @@ export async function githubStats(repository) {
   }
   try {
     const release = await api(`repos/${repo}/releases/latest`);
+    // Some repositories use the releases feed for nightly builds or bootloaders.
+    if (/^uboot-|nightly/i.test(release.tag_name) || /nightly/i.test(release.name ?? "")) return stats;
     stats.latestRelease = { version: release.tag_name.replace(/^v(?=\d)/, ""), date: release.published_at.slice(0, 10), url: release.html_url };
   } catch {
     // No published releases (404) is common; keep whatever the data file says.
@@ -28,12 +30,13 @@ export async function githubStats(repository) {
   return stats;
 }
 
-// Adds GitHub stats to each entry and prefers the fetched release over a hand-written one.
+// Adds GitHub stats to each entry and keeps the newest known release, including during cache fallback.
 export async function withGithub(entries) {
   await Promise.all(
     entries.map(async (entry) => {
       entry.github = await githubStats(entry.repository);
-      if (entry.github?.latestRelease) entry.latestRelease = entry.github.latestRelease;
+      const release = entry.github?.latestRelease;
+      if (release && (!entry.latestRelease || release.date > entry.latestRelease.date)) entry.latestRelease = release;
     }),
   );
   return entries;

@@ -22,5 +22,11 @@
     "lacks": ["official-app", "touch-controls", "on-screen-keyboard", "installable", "offline"],
     "notes": "The page fits a phone screen, but there is no touch keyboard or on-screen controls, and RISC OS needs a mouse and keyboard."
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "screenshot": {
+    "file": "archimedes-live.png",
+    "credit": "Paul Stone",
+    "license": "GPL-2.0 (emulator interface)",
+    "source": "https://archi.medes.live/"
+  }
 }

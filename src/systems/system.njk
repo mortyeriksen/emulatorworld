@@ -7,11 +7,15 @@ pagination:
   alias: system
 permalink: "/systems/{{ system.id }}/"
 eleventyComputed:
-  title: "{{ system.name }} emulators compared"
-  description: "Compare {{ emulators | whereIncludes('systems', system.id) | length }} {{ system.name }} emulators side by side: accuracy, features, platforms and mobile support, plus FPGA cores and hardware."
+  title: "{{ system.name }} emulators"
+  description: "Browse emulators for {{ system.name }} by platform, features and mobile support. Find file formats, FPGA cores and hardware where available."
   ogImageAlt: "{{ system.name }}"
 ---
 {% set list = emulators | whereIncludes("systems", system.id) %}
+{% set activeList = list | where("status", "active") %}
+{% set inactive = list | where("status", "inactive") %}
+{% set discontinued = list | where("status", "discontinued") %}
+{% set archive = inactive.concat(discontinued) %}
 <section class="page-head" style="--accent: {{ system.accentColor or 'var(--brand)' }}">
   <div class="wrap page-head__split">
     <div>
@@ -19,6 +23,7 @@ eleventyComputed:
     <h1>{{ system.name }} emulators</h1>
     {% if system.aliases %}<p class="muted">Also known as {{ system.aliases | join(", ") }}</p>{% endif %}
     <p class="lede">{{ system.description }}</p>
+    {% if system.features %}<a href="#compare">Jump to {{ system.shortName }} features ↓</a>{% endif %}
     <dl class="facts facts--inline">
       <div><dt>Manufacturer</dt><dd>{{ system.manufacturer }}</dd></div>
       <div><dt>{{ "Years" if system.discontinued else "Released" }}</dt><dd>{{ system.released }}{% if system.discontinued %}–{{ system.discontinued }}{% endif %}</dd></div>
@@ -46,12 +51,12 @@ eleventyComputed:
   </div>
 </section>
 {% if system.features %}
-{% set rated = [] %}{% for e in list %}{% for d in e.systemDetails %}{% if d.id == system.id and (d.features or d.lacks or d.partial) %}{% set rated = (rated.push(e), rated) %}{% endif %}{% endfor %}{% endfor %}
+{% set sourced = [] %}{% set rated = [] %}{% for e in list %}{% for d in e.systemDetails %}{% if d.id == system.id and (d.features or d.lacks or d.partial) %}{% set rated = (rated.push(e), rated) %}{% if d.sources %}{% set sourced = (sourced.push(e), sourced) %}{% endif %}{% endif %}{% endfor %}{% endfor %}
 {% if rated | length %}
 <section class="section" id="compare">
   <div class="wrap">
     <h2 class="section__title">Compare {{ system.shortName }} features</h2>
-    <div class="table-scroll">
+    <div class="table-scroll" tabindex="0" role="region" aria-label="{{ system.shortName }} feature table">
       <table class="compare">
         <thead><tr><th scope="col">Feature</th>{% for e in rated %}<th scope="col"><a href="/emulators/{{ e.slug }}/">{{ e.name }}</a></th>{% endfor %}</tr></thead>
         <tbody>
@@ -59,7 +64,7 @@ eleventyComputed:
           <tr><th scope="row" title="{{ f.description }}">{{ f.label }}</th>
           {% for e in rated %}{% set d = e.systemDetails | findBy("id", system.id) %}
             {%- if d.features and key in d.features %}<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only">Has it</span></td>
-            {%- elif d.partial and d.partial[key] %}<td class="partial" title="{{ d.partial[key] }}"><span aria-hidden="true">◐</span><span class="sr-only">Partly: {{ d.partial[key] }}</span></td>
+            {%- elif d.partial and d.partial[key] %}<td class="partial"><details><summary><span aria-hidden="true">◐</span><span class="sr-only">Partial support</span></summary>{{ d.partial[key] }}</details></td>
             {%- elif d.lacks and key in d.lacks %}<td class="lacks"><span aria-hidden="true">✗</span><span class="sr-only">Doesn't have it</span></td>
             {%- else %}<td class="unknown"><span aria-hidden="true">?</span><span class="sr-only">Not known yet</span></td>{% endif %}
           {% endfor %}</tr>
@@ -67,7 +72,26 @@ eleventyComputed:
         </tbody>
       </table>
     </div>
-    <p class="legend small"><span class="yes">Has it</span> <span class="partial">Partly (hover for details)</span> <span class="lacks">Doesn't have it</span> <span class="unknown">Not known yet</span></p>
+    <p class="legend small"><span class="yes">Has it</span> <span class="partial">Partly (select for details)</span> <span class="lacks">Doesn't have it</span> <span class="unknown">Not known yet</span></p>
+    <details class="comparison-notes">
+      <summary>What each feature means</summary>
+      <dl class="facts">{% for key, f in system.features %}
+        <div><dt>{{ f.label }}</dt><dd>{{ f.description }}</dd></div>
+      {% endfor %}</dl>
+    </details>
+    {% if sourced.length %}
+    <details class="comparison-notes">
+      <summary>Sources for {{ system.shortName }} features</summary>
+      <dl class="facts">
+        {% for e in sourced %}{% set d = e.systemDetails | findBy("id", system.id) %}
+        <div>
+          <dt>{{ e.name }}</dt>
+          <dd>{% for source in d.sources %}<a href="{{ source | escape }}">{{ source | sourceLabel }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+    </details>
+    {% endif %}
     <p class="muted small">Only emulators with {{ system.shortName }} feature data are shown. Know the answer to a “?”? <a href="/contribute/#system-features">Fill it in</a>.</p>
   </div>
 </section>
@@ -105,6 +129,18 @@ eleventyComputed:
       <thead><tr><th scope="col">Format</th><th scope="col">What it is</th></tr></thead>
       <tbody>{% for ext, desc in system.mediaFormats %}<tr><td><code>.{{ ext }}</code></td><td>{{ desc }}</td></tr>{% endfor %}</tbody>
     </table>
+  </div>
+</section>
+{% endif %}
+
+{% if archive.length %}
+<section class="section" id="archive" aria-labelledby="archive-title">
+  <div class="wrap">
+    <h2 class="section__title" id="archive-title">Inactive and discontinued emulators</h2>
+    <p>Older projects for {{ system.shortName }}. The <a href="#emulator-filters">emulator filters</a> also apply here.</p>
+    <div class="emu-grid" data-archive-grid>
+      {% for emu in archive %}{% include "card.njk" %}{% endfor %}
+    </div>
   </div>
 </section>
 {% endif %}

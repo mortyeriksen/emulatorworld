@@ -14,6 +14,28 @@ export default function (eleventyConfig) {
     const entry = labels?.[value];
     return entry?.label ?? entry ?? value;
   });
+  eleventyConfig.addFilter("searchTerms", (entry, systems) => {
+    const names = systems.filter(s => entry.systems.includes(s.id))
+      .flatMap(s => [s.id, s.name, s.shortName, ...(s.aliases ?? [])]);
+    return [entry.name, entry.description, entry.manufacturer, ...names,
+      ...(entry.features ?? []).map(key => labels.features[key]?.label ?? labels.features[key]),
+      ...(entry.systemDetails ?? []).map(detail => detail.notes), ...(entry.authors ?? []),
+      ...(entry.languages ?? []), ...(entry.models ?? []), ...(entry.mediaFormats ?? []).map(ext => "." + ext)]
+      .filter(Boolean).join(" ").toLowerCase();
+  });
+  eleventyConfig.addFilter("listedSystems", (systems, entries) =>
+    systems.filter(s => entries.some(entry => entry.systems.includes(s.id))));
+  eleventyConfig.addFilter("releaseList", (emulators, fpga, frontends) =>
+    [["Emulator", emulators, "/emulators/"], ["FPGA core", fpga, "/fpga/#"], ["Frontend", frontends, "/frontends/#"]]
+      .flatMap(([kind, entries, base]) => entries.filter(e => e.latestRelease).map(e => ({
+        kind, name: e.name, path: base + e.slug + (base.endsWith("/") ? "/" : ""),
+        ...e.latestRelease, source: e.latestRelease.url || e.website || e.repository,
+      }))).sort((a,b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name)));
+  eleventyConfig.addFilter("sourceLabel", (url) => {
+    const { hostname, pathname } = new URL(url);
+    const name = pathname.split("/").filter(Boolean).at(-1);
+    return hostname === "github.com" ? name : hostname.replace(/^www\./, "") + pathname;
+  });
   eleventyConfig.addFilter("findBy", (list, key, value) => list.find((item) => item[key] === value));
   eleventyConfig.addFilter("where", (list, key, value) => list.filter((item) => item[key] === value));
   eleventyConfig.addFilter("whereIncludes", (list, key, value) => list.filter((item) => item[key]?.includes(value)));
@@ -25,6 +47,7 @@ export default function (eleventyConfig) {
   });
   // Image licenses as text, linked to the license itself (CC 2.0-3.0 require the license URI).
   const licenseUrls = [
+    [/^CC BY-SA 2\.0 FR/, () => "https://creativecommons.org/licenses/by-sa/2.0/fr/"],
     [/^CC BY-SA (\d\.\d)/, (v) => `https://creativecommons.org/licenses/by-sa/${v}/`],
     [/^CC BY (\d\.\d)/, (v) => `https://creativecommons.org/licenses/by/${v}/`],
     [/^CC0/, () => "https://creativecommons.org/publicdomain/zero/1.0/"],

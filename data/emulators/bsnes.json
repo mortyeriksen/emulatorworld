@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "bsnes",
-  "systems": ["snes"],
+  "systems": [
+    {"id": "snes", "features": ["bs", "sgb"]}
+  ],
   "description": "A SNES emulator originally by Near, built on the cycle-accurate cores that set the bar for SNES accuracy and now maintained by the community. Adds run-ahead, rewind, HD Mode 7 and Super Game Boy emulation via SameBoy.",
   "website": "https://github.com/bsnes-emu/bsnes",
   "repository": "https://github.com/bsnes-emu/bsnes",
@@ -28,5 +30,10 @@
     "credit": "bsnes project",
     "license": "GPL-3.0-or-later (project repository)",
     "source": "https://github.com/bsnes-emu/bsnes/blob/master/.assets/user-interface.png"
+  },
+  "latestRelease": {
+    "version": "115",
+    "date": "2020-03-20",
+    "url": "https://github.com/bsnes-emu/bsnes/releases/tag/v115"
   }
 }

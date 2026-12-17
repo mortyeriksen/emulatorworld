@@ -11,12 +11,12 @@
   "originalMedia": true,
   "ownFiles": false,
   "outputs": ["hdmi"],
-  "status": "upcoming",
+  "status": "available",
   "price": {
     "amount": 219.99,
     "currency": "USD",
-    "notes": "US dollar price on Analogue's own store. Announced 16 October 2026; pre-orders opened 19 October and units ship in December 2026."
+    "notes": "US store price. Analogue began shipping pre-orders on 14 December 2026."
   },
   "website": "https://www.analogue.co/super-nt",
-  "lastVerified": "2026-10-31"
+  "lastVerified": "2026-12-18"
 }

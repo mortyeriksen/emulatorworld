@@ -52,7 +52,7 @@
     },
     "hardware-sid": {
       "label": "Output to a real SID chip",
-      "description": "Plays sound through a physical SID chip connected over USB (HardSID, SIDBlaster, USBSID-Pico). This is about hardware output, not how the SID is emulated."
+      "description": "Sends sound to a physical SID chip through hardware such as HardSID, SIDBlaster or USBSID-Pico."
     },
     "drives-1571-1581": {
       "label": "1571 and 1581 drives",
@@ -71,7 +71,7 @@
       "description": "The modern cartridge format used for many new releases and conversions."
     },
     "tape-recordings": {
-      "label": "Real cassette recordings",
+      "label": "Load WAV cassettes",
       "description": "Loads .wav recordings of real tapes directly, without converting them first."
     },
     "tape-restoration": {
@@ -85,6 +85,22 @@
     "assembly64": {
       "label": "Assembly64 catalog",
       "description": "Search and start software from the Assembly64 scene database inside the emulator."
+    },
+    "two-drives": {
+      "label": "Two or more disk drives",
+      "description": "Attach two drives at once at device numbers 8 and 9."
+    },
+    "tape-writing": {
+      "label": "Record to tape",
+      "description": "Record the C64’s cassette output to a tape image or audio file. Playback alone does not qualify."
+    },
+    "device-plugins": {
+      "label": "User port and IEC plugins",
+      "description": "Load custom user port and IEC devices at runtime. Built-in peripherals and general scripting alone do not qualify."
+    },
+    "frame-inspection": {
+      "label": "Recorded frame inspection",
+      "description": "Step through recorded chip events within one captured frame. Advancing live execution one frame at a time is different."
     }
   },
   "image": {

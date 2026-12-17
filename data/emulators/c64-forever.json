@@ -2,7 +2,7 @@
   "$schema": "../../schema/emulator.schema.json",
   "name": "C64 Forever",
   "systems": [
-    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "freezer"]},
+    {"id": "c64", "features": ["true-drive", "pal", "ntsc", "freezer", "reu"], "sources": ["https://www.c64forever.com/log/", "https://www.c64forever.com/features/"]},
     "vic-20"
   ],
   "description": "Cloanto's Windows distribution built on VICE, with an integrated player, title editor and single-file RP9 packaging, legal ROMs for the C64 and other Commodore 8-bit machines, and over 200 preinstalled games and demos.",
@@ -30,7 +30,7 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-31",
+  "lastVerified": "2026-12-18",
   "links": {
     "download": "https://www.c64forever.com/download/"
   }

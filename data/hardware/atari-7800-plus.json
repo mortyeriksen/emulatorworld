@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schema/hardware.schema.json",
+  "name": "Atari 7800+",
+  "systems": ["atari-7800", "atari-2600"],
+  "description": "A modern 7800 with a wireless CX78+ gamepad. Its cartridge slot accepts compatible original and newly released 7800 and 2600 games.",
+  "manufacturer": "Atari",
+  "released": 2024,
+  "technology": "software-emulation",
+  "formFactor": "mini",
+  "originalMedia": true,
+  "ownFiles": false,
+  "outputs": ["hdmi"],
+  "status": "available",
+  "website": "https://atari.com/products/atari-7800",
+  "lastVerified": "2026-12-17"
+}

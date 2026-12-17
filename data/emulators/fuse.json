@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "Fuse",
-  "systems": ["zx-spectrum"],
+  "systems": [
+    {"id": "zx-spectrum", "features": ["128k", "plus3", "tzx", "rzx"]}
+  ],
   "description": "The Free Unix Spectrum Emulator: an accurate emulator of the 16K to +3 and many clones and peripherals, packaged by most Linux and BSD distributions.",
   "website": "https://fuse-emulator.sourceforge.net/",
   "repository": "https://sourceforge.net/projects/fuse-emulator/",

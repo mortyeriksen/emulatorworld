@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "vAmiga",
-  "systems": ["amiga"],
+  "systems": [
+    {"id": "amiga", "features": ["hdf"]}
+  ],
   "description": "A native macOS emulator of the Amiga 500, 1000 and 2000 that aims for cycle-exact accuracy, with a built-in debugger and a Metal renderer with CRT effects. Its core also powers vAmigaWeb.",
   "website": "https://dirkwhoffmann.github.io/vAmiga/",
   "repository": "https://github.com/dirkwhoffmann/vAmiga",

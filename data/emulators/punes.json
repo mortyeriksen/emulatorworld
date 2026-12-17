@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "puNES",
-  "systems": ["nes"],
+  "systems": [
+    {"id": "nes", "features": ["fds", "nsf", "unf"]}
+  ],
   "description": "An accurate NES/Famicom emulator and NSF player with very wide mapper and UNIF board support, shader presets, rewind, a cheat editor and a Qt interface.",
   "website": "https://github.com/punesemu/puNES",
   "repository": "https://github.com/punesemu/puNES",

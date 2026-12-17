@@ -1,7 +1,9 @@
 {
   "$schema": "../../schema/emulator.schema.json",
   "name": "JSSpeccy 3",
-  "systems": ["zx-spectrum"],
+  "systems": [
+    {"id": "zx-spectrum", "features": ["128k", "tzx"]}
+  ],
   "description": "A ZX Spectrum emulator for the browser whose core runs as WebAssembly compiled from AssemblyScript, designed to be embedded in web pages, with 48K, 128K and Pentagon models.",
   "website": "https://jsspeccy.zxdemo.org/",
   "repository": "https://github.com/gasman/jsspeccy3",

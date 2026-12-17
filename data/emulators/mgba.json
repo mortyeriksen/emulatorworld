@@ -29,5 +29,10 @@
   "mobile": {
     "support": "none"
   },
-  "lastVerified": "2026-10-30"
+  "lastVerified": "2026-10-30",
+  "latestRelease": {
+    "version": "0.10.5",
+    "date": "2025-03-09",
+    "url": "https://github.com/mgba-emu/mgba/releases/tag/0.10.5"
+  }
 }
