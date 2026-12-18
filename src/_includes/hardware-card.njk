@@ -12,7 +12,7 @@
   <p class="credit hardware-card__credit">Photo: {{ hw.image.credit }} · {{ hw.image.license | licenseLink | safe }} · <a href="{{ hw.image.source }}">source</a></p>
   {%- endif %}
   <header class="emu-card__head">
-    <h3 class="emu-card__title">{% if hw.website %}<a href="{{ hw.website }}">{{ hw.name }}</a>{% else %}{{ hw.name }}{% endif %}</h3>
+    <h3 class="emu-card__title">{% if hw.website %}<a href="{{ hw.website | escape }}"{% if "/referral/" in hw.website %} rel="sponsored"{% endif %}>{{ hw.name }}</a>{% else %}{{ hw.name }}{% endif %}</h3>
     {% set statusClass = {"available": "active", "upcoming": "inactive", "discontinued": "discontinued"} %}<span class="status status--{{ statusClass[hw.status] }}">{{ hw.status | label(labels.hardwareStatus) }}</span>
   </header>
   <ul class="chips" aria-label="Details">
